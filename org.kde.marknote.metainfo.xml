@@ -138,7 +138,7 @@
     <binary>marknote</binary>
   </provides>
   <releases>
-    <release version="1.6.0" date="2026-11-29">
+    <release version="1.7.0" date="2026-11-29">
       <url>https://blogs.kde.org/2026/11/29/marknote-1.7-the-editor-update/</url>
       <description>
         <p>We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering.</p>
