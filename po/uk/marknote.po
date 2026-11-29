@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-08 12:15+0200\n"
+"PO-Revision-Date: 2026-11-28 13:03+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -136,12 +136,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "Підтримка діаграм Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -165,15 +165,14 @@ msgid "Markdown parsing library"
 msgstr "Бібліотека для обробки коду Markdown"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Бібліотека для обробки коду Markdown"
+msgstr "Бібліотека для обробки діаграм"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Бібліотека для обробки математичних формул"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -245,6 +244,8 @@ msgstr "Не вдалося пересунути файл."
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
+"Не вдалося обробити діаграму. Перевірте, чи правильно записано синтаксичні "
+"конструкції Mermaid."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -374,12 +375,12 @@ msgstr "Фрагмент коду з синтаксисом"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "Діаграма Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Блок-схема, послідовність або архітектурна діаграма"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format

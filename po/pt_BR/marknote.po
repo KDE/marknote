@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-08 06:55-0300\n"
-"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"PO-Revision-Date: 2026-11-28 07:17-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@gmail.com>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -140,12 +140,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "Suporte a diagramas Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -169,15 +169,14 @@ msgid "Markdown parsing library"
 msgstr "Biblioteca de análise de Markdown"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Biblioteca de análise de Markdown"
+msgstr "Biblioteca de renderização de diagrama"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Biblioteca para renderização de notação matemática"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -248,7 +247,7 @@ msgstr "Falha ao mover o arquivo."
 #: qml/BlockCode.qml:93
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "Falha na renderização do diagrama. Verifique a sintaxe Mermaid."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -378,12 +377,12 @@ msgstr "Trecho de código com sintaxe"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "Diagrama Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Fluxograma, sequência ou diagrama de arquitetura"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format

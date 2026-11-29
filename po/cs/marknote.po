@@ -136,12 +136,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "Podpora diagramu Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -165,15 +165,14 @@ msgid "Markdown parsing library"
 msgstr "Knihovna pro zpracování Markdownu"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Knihovna pro zpracování Markdownu"
+msgstr "Knihovna pro vykreslování diagramů"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Knihovna pro vykreslování matematických symbolů"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -244,7 +243,7 @@ msgstr "Nelze přesunout soubor."
 #: qml/BlockCode.qml:93
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "Vykreslení diagramu se nezdařilo. Zkontrolujte syntaxi Mermaid."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -374,12 +373,12 @@ msgstr "Úryvek kódu se syntaxí"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "Diagram Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Blokové schéma, sekvenční schéma nebo schéma architektury"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
