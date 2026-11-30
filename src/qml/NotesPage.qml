@@ -787,13 +787,13 @@ Kirigami.ScrollablePage {
             }
 
             contentItem: RowLayout{
-                spacing: Kirigami.Units.smallSpacing
+                spacing: 0
 
                 KTreeView.TreeViewDecoration {
                     Layout.fillHeight: true
                     Layout.topMargin: -delegateItem.topPadding
                     Layout.bottomMargin: -delegateItem.bottomPadding
-
+                    Layout.rightMargin: Kirigami.Units.smallSpacing
 
                     model: notesProxyModel
                     parentDelegate: delegateItem
@@ -903,14 +903,8 @@ Kirigami.ScrollablePage {
                     down: pressed || (menu.opened && menu.delegateItem === delegateItem)
                     display: ToolButton.IconOnly
 
-                    opacity: {Kirigami.Settings.isMobile ? 1 : delegateItem.hovered || down ? 1 : 0 }
-                    Layout.maximumWidth: {Kirigami.Settings.isMobile ? implicitWidth : delegateItem.hovered || down ? implicitWidth : 0 }
-
-                    Behavior on opacity {
-                        PropertyAnimation {
-                            duration: Kirigami.Units.shortDuration
-                        }
-                    }
+                    opacity: {Kirigami.Settings.isMobile ? 1 : (delegateItem.hovered || down) && !renameField.enabled ? 1 : 0 }
+                    Layout.maximumWidth: {Kirigami.Settings.isMobile ? implicitWidth : (delegateItem.hovered || down) && !renameField.enabled  ? implicitWidth : 0 }
 
                     onPressed: openMenu()
                     Keys.onReturnPressed: openMenu()
