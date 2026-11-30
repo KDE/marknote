@@ -24,6 +24,9 @@ SPDX-License-Identifier: LGPL-2.0-or-later
     <entry name="columnWidth" type="Int">
       <default>370</default>
     </entry>
+    <entry name="compactList" type="Bool">
+      <default>false</default>
+    </entry>
     <entry name="storage" type="Path" key="storage">
       <default code="true">QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation) + u'/' + QStringLiteral("Notes")</default>
     </entry>

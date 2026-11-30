@@ -669,6 +669,9 @@ Kirigami.ScrollablePage {
             height: isRelevant ? implicitHeight : 0
             enabled: isRelevant
 
+
+
+
             function updateColor(): void {
                 if (!delegateItem.background || !ApplicationWindow.window) {
                     return;
@@ -802,13 +805,6 @@ Kirigami.ScrollablePage {
                     kDescendantExpanded: delegateItem.kDescendantExpanded
                 }
 
-                // Kirigami.Icon {
-                //     source: delegateItem.kDescendantExpandable || delegateItem.isFolder ? "folder" : "note-symbolic"
-                //     implicitWidth: Kirigami.Units.iconSizes.medium
-                //     implicitHeight: Kirigami.Units.iconSizes.medium
-                //     Layout.alignment: Qt.AlignVCenter
-                // }
-
                 ColumnLayout {
                     Layout.fillWidth: true
                     Layout.fillHeight: true
@@ -896,7 +892,7 @@ Kirigami.ScrollablePage {
                         Layout.fillWidth: true
                         Layout.bottomMargin: Kirigami.Units.smallSpacing
                         elide: Qt.ElideRight
-                        visible: text !== "" && !(delegateItem.kDescendantExpandable || delegateItem.isFolder)
+                        visible: text !== "" && !(delegateItem.kDescendantExpandable || delegateItem.isFolder) && !Config.compactList
                     }
                 }
 
@@ -920,7 +916,7 @@ Kirigami.ScrollablePage {
                     Keys.onReturnPressed: openMenu()
                     Keys.onEnterPressed: openMenu()
 
-                    Layout.alignment: Qt.AlignHCenter
+                    Layout.alignment: Qt.AlignRight
                     Layout.margins: 0
 
                     Accessible.role: Accessible.ButtonMenu
@@ -959,8 +955,10 @@ Kirigami.ScrollablePage {
             }
 
             highlighted: NavigationController.absoluteNotePath === delegateItem.normPath || delegateItem.isDropTarget
-            topPadding: Kirigami.Units.mediumSpacing
-            bottomPadding: Kirigami.Units.mediumSpacing
+            topPadding:    Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing
+            bottomPadding: Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing
+            rightPadding:  (Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing) + delegateItem.rightInset
+
         }
 
         Kirigami.PlaceholderMessage {

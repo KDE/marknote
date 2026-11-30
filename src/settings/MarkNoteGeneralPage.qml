@@ -62,6 +62,7 @@ FormCard.FormCardPage {
         FormCard.FormSwitchDelegate {
             id: translucentSwitch
             text: i18n("Use transparent editor page")
+            description: i18n("The background behind the content is translucent, so you can see the wallpaper and the apps behind the window")
             checked: Config.useTranslucentBackground
             visible: Qt.platform.os === 'linux'
 
@@ -115,6 +116,24 @@ FormCard.FormCardPage {
                 }
             }
         }
+
+        FormCard.FormDelegateSeparator {
+        }
+
+        FormCard.FormSwitchDelegate {
+            id: compactSwitch
+            text: i18n("Use compact notes list")
+            description: i18n("Notes are displayed only with their titles and without dates in the notes list, and the margins are reduced")
+            checked: Config.compactList
+
+            onCheckedChanged: {
+                if (Config.compactList !== checked) {
+                    Config.compactList = checked;
+                    Config.save();
+                }
+            }
+        }
+
     }
 
     FormCard.FormHeader {
@@ -169,6 +188,7 @@ FormCard.FormCardPage {
         FormCard.FormSwitchDelegate {
             id: fullWidthSwitch
             text: i18n("Use full editor width for the content")
+            description: i18n("The entire width of the editor is used for the content of the notes, rather than limiting it to a specific width in the center")
             checked: Config.fullWidth
 
             onCheckedChanged: {
