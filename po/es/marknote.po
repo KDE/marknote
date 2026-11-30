@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-28 01:10+0000\n"
-"PO-Revision-Date: 2026-11-09 01:09+0100\n"
+"PO-Revision-Date: 2026-11-29 02:17+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -137,12 +137,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "Implementación de diagramas Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -166,15 +166,14 @@ msgid "Markdown parsing library"
 msgstr "Biblioteca de análisis de Markdown"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Biblioteca de análisis de Markdown"
+msgstr "Biblioteca de representación de diagramas"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Biblioteca de representación de notación matemática"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -251,6 +250,7 @@ msgstr "No se ha podido mover el archivo."
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
+"El renderizado del diagrama ha fallado. Compruebe la sintaxis de Mermaid."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -380,12 +380,12 @@ msgstr "Fragmento de código con sintaxis"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "Diagrama Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Diagrama de flujo, de secuencia o de arquitectura"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
