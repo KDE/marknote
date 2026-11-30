@@ -142,8 +142,29 @@
       <url>https://blogs.kde.org/2026/11/29/marknote-1.7-the-editor-update/</url>
       <description>
         <p>We now have a fully fletched block editor like you might know from applications like Notion. Each element is now its own block, allowing quick re-aranging of your notes, and more importantly gives us full control over the note rendering.</p>
+        <p xml:lang="ca">Ara tenim un editor de blocs completament desenvolupat com podríeu conèixer d'altres aplicacions com Notion. Cada element és ara el seu propi bloc, que permet una reordenació ràpida de les notes, i el més important, dona un control total sobre la representació de les notes.</p>
+        <p xml:lang="cs">Nyní máme k dispozici plně funkční blokový editor, jaký možná znáte z aplikací jako Notion. Každý prvek je nyní samostatným blokem, což umožňuje rychlé přeskupování poznámek a, co je ještě důležitější, dává nám plnou kontrolu nad zobrazením poznámek.</p>
+        <p xml:lang="ka">ახლა გვაქვს სრულფუნქციური ბლოკის რედაქტორი, რომელიც შეგიძლიათ იცოდეთ ისეთი პროგრამებიდან, როგორიცაა Notion. თითოეულ ელემენტს ახლა საკუთარი ბლოკი აქვს, ამიტომ შეგიძლიათ, სწრაფად გადაალაგოთ თქვენი შენიშვნებ და რაც მთავარია, გვაძლევს სრულ კონტროლს შენიშვნის რენდერზე.</p>
+        <p xml:lang="nl">We beschikken nu over een volwaardige blokbewerker, vergelijkbaar met wat u wellicht kent van toepassingen zoals Notion. Elk element vormt nu een apart blok, waardoor u uw notities snel kunt herschikken. Belangrijker nog: het geeft ons volledige controle over de manier waarop notities worden weergegeven.</p>
+        <p xml:lang="pt-BR">Agora contamos com um editor baseado em blocos completo, semelhante ao que você talvez conheça de aplicativos como o Notion. Cada elemento funciona como um bloco individual, o que permite reorganizar suas anotações rapidamente e, mais importante, nos dá controle total sobre a renderização das notas.</p>
+        <p xml:lang="ru">Теперь в Marknote полноценный блочный редактор, как в Notion и похожих приложениях. Каждый элемент стал отдельным блоком: заметки легко перестраивать, а главное, у нас появился полный контроль над отрисовкой заметок.</p>
+        <p xml:lang="uk">Тепер у нас є повноцінний блоковий редактор — подібний до тих, що ви могли бачити в таких програмах, як Notion. Кожен елемент тут є окремим блоком, що дозволяє швидко змінювати порядок вмісту ваших нотаток, а головне — дає нам повний контроль над тим, як ці нотатки буде показано.</p>
         <p>The new editor offers full Markdown nesting, meaning you can have lists in quotes, code in quotes, code in lists and every possible combination of elements you can think of.</p>
+        <p xml:lang="ca">L'editor nou ofereix una imbricació completa del Markdown, el que significa que podeu tenir llistes amb cometes, codi amb cometes, codi en llistes i totes les combinacions possibles d'elements que pugueu pensar.</p>
+        <p xml:lang="cs">Nový editor podporuje plné vnořování v Markdownu, což znamená, že můžete mít seznamy v uvozovkách, kód v uvozovkách, kód v seznamech a jakoukoli možnou kombinaci prvků, která vás napadne.</p>
+        <p xml:lang="ka">ახალი რედაქტორი საშუალებას გაძლევთ, სრულად გამოიყენოთ Markdown-ის ერთმანეთში ჩასმა, რაც ნიშნავს, რომ შეგიძლიათ, იქონიოთ სიები ციტატაში, კოდი ციტატაში, კოდი სიებში და ყველა შესაძლო კომბინაცია, რაც კი თავში აზრად მოგივათ.</p>
+        <p xml:lang="nl">De nieuwe bewerker biedt volledige ondersteuning voor geneste Markdown; zo kunt u lijsten in citaten plaatsen, code in citaten, code in lijsten, en elke andere denkbare combinatie van elementen.</p>
+        <p xml:lang="pt-BR">O novo editor oferece suporte completo a elementos aninhados em Markdown; isso significa que você pode incluir listas dentro de citações, blocos de código dentro de citações, código dentro de listas e qualquer outra combinação de elementos que você possa imaginar.</p>
+        <p xml:lang="ru">Новый редактор полностью поддерживает вложенность Markdown: списки в цитатах, код в цитатах, код в списках и любые другие сочетания элементов.</p>
+        <p xml:lang="uk">У новій версії редактора передбачено повноцінну підтримку вкладеності у форматі Markdown: ви можете розміщувати списки у цитатах, код у цитатах, код у списках — і будь-які інші можливі комбінації елементів, які тільки можна собі уявити.</p>
         <p>Code blocks now offer syntax highlighting for most languages and allow you to quickly copy their contents.</p>
+        <p xml:lang="ca">Els blocs de codi ara ofereixen ressaltat de sintaxi per a la majoria de llenguatges i us permeten copiar ràpidament el seu contingut.</p>
+        <p xml:lang="cs">Bloky kódu nyní podporují zvýraznění syntaxe pro většinu jazyků a umožňují vám rychle zkopírovat jejich obsah.</p>
+        <p xml:lang="ka">კოდის ბლოკებს ახლა სინტაქსის გამოკვეთის საშუალება აქვს ენების უმრავლესობისთვის და საშუალებას გაძლევთ, სწრაფად დააკოპიროთ მათი შემცველობა.</p>
+        <p xml:lang="nl">Codeblokken bieden nu syntaxis accentuering voor de meeste programmeertalen en maken het mogelijk om de inhoud ervan snel te kopiëren.</p>
+        <p xml:lang="pt-BR">Os blocos de código agora oferecem destaque de sintaxe para a maioria das linguagens e permitem copiar rapidamente o seu conteúdo.</p>
+        <p xml:lang="ru">В блоках кода появилась подсветка синтаксиса для большинства языков и возможность быстро скопировать их содержимое.</p>
+        <p xml:lang="uk">У новій версії у блоках коду передбачено підтримку підсвічування синтаксису для більшості мов і уможливлено швидке копіювання вмісту блоків.</p>
       </description>
     </release>
     <release version="1.6.0" date="2026-05-30">
