@@ -148,6 +148,8 @@
         <p xml:lang="nl">We beschikken nu over een volwaardige blokbewerker, vergelijkbaar met wat u wellicht kent van toepassingen zoals Notion. Elk element vormt nu een apart blok, waardoor u uw notities snel kunt herschikken. Belangrijker nog: het geeft ons volledige controle over de manier waarop notities worden weergegeven.</p>
         <p xml:lang="pt-BR">Agora contamos com um editor baseado em blocos completo, semelhante ao que você talvez conheça de aplicativos como o Notion. Cada elemento funciona como um bloco individual, o que permite reorganizar suas anotações rapidamente e, mais importante, nos dá controle total sobre a renderização das notas.</p>
         <p xml:lang="ru">Теперь в Marknote полноценный блочный редактор, как в Notion и похожих приложениях. Каждый элемент стал отдельным блоком: заметки легко перестраивать, а главное, у нас появился полный контроль над отрисовкой заметок.</p>
+        <p xml:lang="sl">Zdaj imamo na voljo popolnoma razvit blokovni urejevalnik, kakršnega morda poznate iz aplikacij, kot je Notion. Vsak element je zdaj samostojen blok, kar omogoča hitro preurejanje zapiskov, predvsem pa nam daje popoln nadzor nad tem, kako so zapiski upodobljeni.</p>
+        <p xml:lang="tr">Artık Notion gibi uygulamalardan bildiğiniz gibi tam donanımlı bir blok düzenleyicimiz var. Artık her öge kendi blokudur, notlarınızın hızlı bir şekilde yeniden düzenlenmesine olanak tanır ve daha da önemlisi, not oluşturma üzerinde bize tam kontrol sağlar.</p>
         <p xml:lang="uk">Тепер у нас є повноцінний блоковий редактор — подібний до тих, що ви могли бачити в таких програмах, як Notion. Кожен елемент тут є окремим блоком, що дозволяє швидко змінювати порядок вмісту ваших нотаток, а головне — дає нам повний контроль над тим, як ці нотатки буде показано.</p>
         <p>The new editor offers full Markdown nesting, meaning you can have lists in quotes, code in quotes, code in lists and every possible combination of elements you can think of.</p>
         <p xml:lang="ca">L'editor nou ofereix una imbricació completa del Markdown, el que significa que podeu tenir llistes amb cometes, codi amb cometes, codi en llistes i totes les combinacions possibles d'elements que pugueu pensar.</p>
@@ -156,6 +158,8 @@
         <p xml:lang="nl">De nieuwe bewerker biedt volledige ondersteuning voor geneste Markdown; zo kunt u lijsten in citaten plaatsen, code in citaten, code in lijsten, en elke andere denkbare combinatie van elementen.</p>
         <p xml:lang="pt-BR">O novo editor oferece suporte completo a elementos aninhados em Markdown; isso significa que você pode incluir listas dentro de citações, blocos de código dentro de citações, código dentro de listas e qualquer outra combinação de elementos que você possa imaginar.</p>
         <p xml:lang="ru">Новый редактор полностью поддерживает вложенность Markdown: списки в цитатах, код в цитатах, код в списках и любые другие сочетания элементов.</p>
+        <p xml:lang="sl">Novi urejevalnik omogoča popolno gnezdenje v jeziku Markdown; to pomeni, da lahko vključite sezname v citate, kodo v citate, kodo na sezname ter vsako drugo možno kombinacijo elementov, ki si jo lahko zamislite.</p>
+        <p xml:lang="tr">Yeni düzenleyici tam Markdown yerleştirme olanağı sunar; bu, tırnak içinde listeler, tırnak içinde kod, listelerde kod ve aklınıza gelebilecek her türlü öge kombinasyonuna sahip olabileceğiniz anlamına gelir.</p>
         <p xml:lang="uk">У новій версії редактора передбачено повноцінну підтримку вкладеності у форматі Markdown: ви можете розміщувати списки у цитатах, код у цитатах, код у списках — і будь-які інші можливі комбінації елементів, які тільки можна собі уявити.</p>
         <p>Code blocks now offer syntax highlighting for most languages and allow you to quickly copy their contents.</p>
         <p xml:lang="ca">Els blocs de codi ara ofereixen ressaltat de sintaxi per a la majoria de llenguatges i us permeten copiar ràpidament el seu contingut.</p>
@@ -164,6 +168,8 @@
         <p xml:lang="nl">Codeblokken bieden nu syntaxis accentuering voor de meeste programmeertalen en maken het mogelijk om de inhoud ervan snel te kopiëren.</p>
         <p xml:lang="pt-BR">Os blocos de código agora oferecem destaque de sintaxe para a maioria das linguagens e permitem copiar rapidamente o seu conteúdo.</p>
         <p xml:lang="ru">В блоках кода появилась подсветка синтаксиса для большинства языков и возможность быстро скопировать их содержимое.</p>
+        <p xml:lang="sl">Bloki kode zdaj ponujajo označevanje sintakse za večino jezikov in omogočajo hitro kopiranje njihove vsebine.</p>
+        <p xml:lang="tr">Kod blokları artık çoğu dil için söz dizimi vurgulaması sunuyor ve içeriklerini hızlı bir şekilde kopyalamanıza olanak tanıyor.</p>
         <p xml:lang="uk">У новій версії у блоках коду передбачено підтримку підсвічування синтаксису для більшості мов і уможливлено швидке копіювання вмісту блоків.</p>
       </description>
     </release>
