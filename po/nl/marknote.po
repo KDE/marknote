@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-28 15:23+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-01 12:27+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1353,6 +1353,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"De achtergrond van de inhoud is doorzichtig, waardoor u de "
+"achtergrondafbeelding en de toepassingen achter het venster kunt zien"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1370,7 +1372,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Compacte lijst met notities gebruiken"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1378,6 +1380,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Notities worden alleen met hun titel en zonder datum weergegeven in lijst "
+"met notities en de marges zijn verkleind"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1407,6 +1411,9 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"De volledige breedte van de bewerker wordt gebruikt voor de inhoud van de "
+"notities, in plaats van deze te beperken tot een specifieke breedte in het "
+"midden."
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

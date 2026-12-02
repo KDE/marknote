@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-28 13:03+0200\n"
+"PO-Revision-Date: 2026-12-01 13:27+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1359,6 +1359,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"Тло за вмістом вікна напівпрозоре, тому можна бачити шпалери та програми, "
+"розташовані за вікном."
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1376,7 +1378,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Використовувати компактний список нотаток"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1384,6 +1386,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"У списку нотаток буде показано лише їхні заголовки (без дат), а поля будуть "
+"зменшені"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1413,6 +1417,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Для вмісту нотаток використовується вся ширина редактора, замість того щоб "
+"обмежувати його певною шириною за центром"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

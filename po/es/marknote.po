@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-29 02:17+0100\n"
+"PO-Revision-Date: 2026-12-01 22:02+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -1360,6 +1360,9 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"El fondo que hay detrás del contenido es transparente, por lo que se puede "
+"ver el fondo de la pantalla y las aplicaciones que están detrás de la "
+"ventana."
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1377,7 +1380,7 @@ msgstr "%1 %"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Usar lista de notas compacta"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1385,6 +1388,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Las notas se muestran solo con el título y sin fecha en la lista de notas, y "
+"los márgenes están reducidos."
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1414,6 +1419,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Se usa toda la anchura del editor para mostrar el contenido de las notas, en "
+"lugar de limitarlo a una determinada anchura del centro."
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

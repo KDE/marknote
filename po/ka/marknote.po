@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-29 08:51+0100\n"
+"PO-Revision-Date: 2026-12-01 06:47+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1355,6 +1355,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"ფონი შემცველობის მიღმა ნახევრადგამჭვირვალეა, რომ დაინახოთ ფონი და აპები "
+"ფანჯრის მიღმა"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1372,7 +1374,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "შენიშვნების კომპაქტური სიის გამოყენება"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1380,6 +1382,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"შენიშვნები სიაში ნაჩვენებია, მხოლოდ, თავისი სათაურებით და თარიღის გარეშე და "
+"მინდვრები მცირდება"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1409,6 +1413,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"შენიშვნებისთვის შემცველობისთვის ცენტრში, მითითებულ სიგანეზე შეზღუდვის მაგიერ "
+"რედაქტორის სრული სიგანის გამოყენება"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

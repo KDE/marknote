@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-28 09:39+0100\n"
+"PO-Revision-Date: 2026-12-01 09:12+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -1358,6 +1358,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"El fons darrere del contingut és translúcid, de manera que podeu veure el "
+"fons de pantalla i les aplicacions darrere de la finestra"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1375,7 +1377,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Usa una llista compacta de notes"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1383,6 +1385,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Les notes es mostren només amb els seus títols i sense dates a la llista de "
+"notes i els marges es redueixen"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1412,6 +1416,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"S'utilitza tota l'amplada de l'editor per al contingut de les notes, en lloc "
+"de limitar-la a una amplada específica al centre"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

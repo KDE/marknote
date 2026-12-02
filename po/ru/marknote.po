@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-28 15:10+0200\n"
+"PO-Revision-Date: 2026-12-01 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -1360,6 +1360,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"Фон под содержимым полупрозрачный, сквозь него видны обои и приложения, "
+"расположенные за окном"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1377,7 +1379,7 @@ msgstr "%1 %"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Использовать компактный список заметок"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1385,6 +1387,7 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"В списке заметок показываются только заголовки без дат, а отступы уменьшены"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1414,6 +1417,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Содержимое заметок занимает всю ширину редактора, а не ограничивается "
+"областью заданной ширины по центру"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format
