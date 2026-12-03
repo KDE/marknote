@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-12-01 13:40+0100\n"
+"PO-Revision-Date: 2026-12-02 14:17+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -633,7 +633,7 @@ msgstr "podle data"
 #: qml/Main.qml:451
 #, kde-format
 msgid "Collapse Sidebar"
-msgstr "Svinout postranní panel"
+msgstr "Sbalit postranní panel"
 
 #: qml/Main.qml:451
 #, kde-format
@@ -830,12 +830,12 @@ msgstr "Přidat poznámku"
 #: qml/NotesPage.qml:188
 #, kde-format
 msgid "Collapse All"
-msgstr "Svinout vše"
+msgstr "Sbalit vše"
 
 #: qml/NotesPage.qml:188
 #, kde-format
 msgid "Expand All"
-msgstr "Rozvinout vše"
+msgstr "Rozbalit vše"
 
 #: qml/NotesPage.qml:259
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-12 18:47+0900\n"
+"PO-Revision-Date: 2026-12-02 18:02+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -135,12 +135,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "Mermaid 圖表支援"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -164,15 +164,14 @@ msgid "Markdown parsing library"
 msgstr "Markdown 剖析函式庫"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Markdown 剖析函式庫"
+msgstr "圖表算繪函式庫"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "數學記號算繪函式庫"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -243,7 +242,7 @@ msgstr "移動檔案失敗。"
 #: qml/BlockCode.qml:93
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "圖表算繪失敗。請檢查 Mermaid 語法。"
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -373,12 +372,12 @@ msgstr "程式碼片段與語法突顯"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "Mermaid 圖表"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "流程圖、序列，或是架構圖表"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
@@ -1342,7 +1341,7 @@ msgstr "使用透明編輯器頁面"
 msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
-msgstr ""
+msgstr "內容後方使用半透明背景，讓您能看到視窗下面的桌布或是其他應用程式"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1360,14 +1359,14 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "使用簡潔筆記列表"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
 msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
-msgstr ""
+msgstr "筆記列表只顯示各筆記標題，不顯示日期，並且降低間隔"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1396,7 +1395,7 @@ msgstr "為內容使用完整編輯器寬度"
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
-msgstr ""
+msgstr "讓筆記內容使用編輯器的全部寬度，而非限制在中間的一定寬度"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format
