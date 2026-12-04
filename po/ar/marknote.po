@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-11 20:53+0400\n"
+"PO-Revision-Date: 2026-12-03 14:40+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -136,12 +136,12 @@ msgstr "لوران مونتال"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "دعم مخططات Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -165,15 +165,14 @@ msgid "Markdown parsing library"
 msgstr "مكتبة تحليل لغة ماركداون"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "مكتبة تحليل لغة ماركداون"
+msgstr "مكتبة عرض المخططات"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "مكتبة عرض الرموز الرياضية"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -244,7 +243,7 @@ msgstr "فشل نقل الملف."
 #: qml/BlockCode.qml:93
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "فشل عرض المخطط. تحقق من صياغة Mermaid."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -374,12 +373,12 @@ msgstr "مقتطف شفرة مع تلوين نحوي"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "مخطط Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "مخطط انسيابي أو تسلسلي أو معماري"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
@@ -1364,6 +1363,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"الخلفية وراء المحتوى شفافة، لذا يمكنك رؤية خلفية سطح المكتب والتطبيقات خلف "
+"النافذة"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1381,7 +1382,7 @@ msgstr "%1٪"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "استخدم قائمة ملاحظات مدمجة"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1389,6 +1390,7 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"تُعرض الملاحظات بعناوينها فقط دون تواريخ في قائمة الملاحظات، وتُقلَّص الهوامش"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1418,6 +1420,7 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"يُستخدم عرض المحرر بالكامل لمحتوى الملاحظات، بدلًا من حصره في عرض محدد في الوسط"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format

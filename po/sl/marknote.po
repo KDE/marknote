@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-29 20:04+0100\n"
+"PO-Revision-Date: 2026-12-03 11:22+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -1362,6 +1362,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"Ozadje za vsebino je prosojno, zato lahko za oknom vidite ozadje namizja in "
+"aplikacije"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1379,7 +1381,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Uporabi strnjen seznam zapiskov"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1387,6 +1389,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Na seznamu zapiskov so prikazani le naslovi zapiskov (brez datumov), robovi "
+"pa so zmanjšani"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1416,6 +1420,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Za vsebino zapiskov se uporablja celotna širina urejevalnika, namesto da bi "
+"bila omejena na določeno širino na sredini"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format
