@@ -82,16 +82,24 @@ QList<TreeItem *> TreeItem::takeChildren(int startIndex, int count)
     if (count == -1 || startIndex + count > m_children.size()) {
         count = m_children.size() - startIndex;
     }
+    if (count <= 0) {
+        return result;
+    }
 
-    auto block = m_item.dynamicCast<MD::Block>();
-
+    result.reserve(count);
     for (int i = 0; i < count; ++i) {
-        TreeItem *child = m_children.takeAt(startIndex);
+        TreeItem *child = m_children[startIndex + i];
         child->m_parent = nullptr;
         result.append(child);
+    }
+    m_children.remove(startIndex, count);
 
-        if (block && startIndex < block->items().size()) {
-            block->removeItemAt(startIndex);
+    if (auto block = m_item.dynamicCast<MD::Block>()) {
+        auto items = block->items();
+        if (startIndex < items.size()) {
+            const qsizetype removeCount = qMin<qsizetype>(count, items.size() - startIndex);
+            items.remove(startIndex, removeCount);
+            block->setItems(items);
         }
     }
 
@@ -100,6 +108,9 @@ QList<TreeItem *> TreeItem::takeChildren(int startIndex, int count)
 
 void TreeItem::insertChildren(int startIndex, const QList<TreeItem *> &children)
 {
+    if (children.isEmpty()) {
+        return;
+    }
     if (startIndex < 0) {
         startIndex = 0;
     }
@@ -107,21 +118,48 @@ void TreeItem::insertChildren(int startIndex, const QList<TreeItem *> &children)
         startIndex = m_children.size();
     }
 
-    auto block = m_item.dynamicCast<MD::Block>();
-
-    int i = 0;
+    QList<TreeItem *> validChildren;
+    validChildren.reserve(children.size());
     for (TreeItem *child : children) {
-        if (!child)
+        if (!child) {
             continue;
-
-        m_children.insert(startIndex + i, child);
+        }
         child->m_parent = this;
         child->setParent(this);
+        validChildren.append(child);
+    }
+    if (validChildren.isEmpty()) {
+        return;
+    }
 
-        if (block && child->m_item) {
-            block->insertItem(startIndex + i, child->m_item);
+    QList<TreeItem *> newChildren;
+    newChildren.reserve(m_children.size() + validChildren.size());
+    for (int i = 0; i < startIndex; ++i) {
+        newChildren.append(m_children[i]);
+    }
+    newChildren.append(validChildren);
+    for (int i = startIndex; i < m_children.size(); ++i) {
+        newChildren.append(m_children[i]);
+    }
+    m_children = std::move(newChildren);
+
+    if (auto block = m_item.dynamicCast<MD::Block>()) {
+        const auto &oldItems = block->items();
+        const qsizetype insertPos = qMin<qsizetype>(startIndex, oldItems.size());
+        MD::Block::Items newItems;
+        newItems.reserve(oldItems.size() + validChildren.size());
+        for (qsizetype i = 0; i < insertPos; ++i) {
+            newItems.append(oldItems[i]);
         }
-        i++;
+        for (TreeItem *child : validChildren) {
+            if (child->m_item) {
+                newItems.append(child->m_item);
+            }
+        }
+        for (qsizetype i = insertPos; i < oldItems.size(); ++i) {
+            newItems.append(oldItems[i]);
+        }
+        block->setItems(newItems);
     }
 }
 

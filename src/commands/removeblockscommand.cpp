@@ -2,6 +2,8 @@
 // SPDX-License-Identifier: LGPL-3.0-or-later
 
 #include "removeblockscommand.h"
+#include <QSet>
+#include <utility>
 
 RemoveBlocksCommand::RemoveBlocksCommand(const QList<TreeItem *> &blocks, MDTreeModel *model, QUndoCommand *parent)
     : QUndoCommand(parent)
@@ -20,61 +22,65 @@ void RemoveBlocksCommand::redo()
     if (m_firstTime) {
         m_firstTime = false;
 
-        QList<TreeItem *> topLevelBlocks;
-        for (TreeItem *block : m_blocksToRemove) {
-            bool hasAncestor = false;
-            for (TreeItem *other : m_blocksToRemove) {
-                if (block != other && block->isDescendantOf(other)) {
-                    hasAncestor = true;
+        QSet<TreeItem *> selected(m_blocksToRemove.cbegin(), m_blocksToRemove.cend());
+        QSet<TreeItem *> toRemove;
+        for (TreeItem *block : std::as_const(selected)) {
+            if (!block || !block->parent()) {
+                continue;
+            }
+            bool hasSelectedAncestor = false;
+            for (TreeItem *p = block->parent(); p; p = p->parent()) {
+                if (selected.contains(p)) {
+                    hasSelectedAncestor = true;
                     break;
                 }
             }
-            if (!hasAncestor && !topLevelBlocks.contains(block)) {
-                topLevelBlocks.append(block);
+            if (!hasSelectedAncestor) {
+                toRemove.insert(block);
             }
         }
 
         m_model->clearSelection();
 
-        TreeItem *focused = m_model->focusedBlock();
-        if (focused) {
-            for (TreeItem *b : topLevelBlocks) {
-                if (focused == b || focused->isDescendantOf(b)) {
-                    m_model->clearFocus();
-                    break;
-                }
+        for (TreeItem *p = m_model->focusedBlock(); p; p = p->parent()) {
+            if (toRemove.contains(p)) {
+                m_model->clearFocus();
+                break;
             }
         }
 
-        for (TreeItem *block : topLevelBlocks) {
-            TreeItem *current = block;
-            while (current && current->parent()) {
-                TreeItem *parent = current->parent();
-                int index = current->row();
+        while (!toRemove.isEmpty()) {
+            TreeItem *parent = (*toRemove.cbegin())->parent();
+            const QList<TreeItem *> children = parent->children();
 
-                Removal r;
-                r.item = m_model->takeItem(parent, index);
-                r.parent = parent;
-                r.index = index;
-                m_removals.append(r);
-
-                if (parent->type() == MDOptions::ElementType::List) {
-                    m_model->updateListNumbers(parent, false);
+            int runEnd = -1;
+            for (int i = children.size() - 1; i >= 0; --i) {
+                if (toRemove.remove(children[i])) {
+                    if (runEnd == -1) {
+                        runEnd = i;
+                    }
+                } else if (runEnd != -1) {
+                    const int start = i + 1;
+                    m_removals.append({m_model->takeItems(parent, start, runEnd - start + 1), parent, start});
+                    runEnd = -1;
                 }
+            }
+            if (runEnd != -1) {
+                m_removals.append({m_model->takeItems(parent, 0, runEnd + 1), parent, 0});
+            }
 
-                if (parent->childCount() == 0 && parent->parent()) {
-                    current = parent;
-                } else {
-                    break;
-                }
+            if (parent->childCount() == 0 && parent->parent()) {
+                toRemove.insert(parent);
+            } else if (parent->type() == MDOptions::ElementType::List) {
+                m_model->updateListNumbers(parent, false);
             }
         }
     } else {
         m_model->clearSelection();
         for (int i = 0; i < m_removals.size(); ++i) {
             const Removal &r = m_removals[i];
-            m_model->takeItem(r.parent, r.index);
-            if (r.parent->type() == MDOptions::ElementType::List) {
+            m_model->takeItems(r.parent, r.index, r.items.size());
+            if (r.parent->childCount() > 0 && r.parent->type() == MDOptions::ElementType::List) {
                 m_model->updateListNumbers(r.parent, false);
             }
         }
@@ -85,7 +91,7 @@ void RemoveBlocksCommand::undo()
 {
     for (int i = m_removals.size() - 1; i >= 0; --i) {
         const Removal &r = m_removals[i];
-        m_model->insertItem(r.parent, r.index, r.item);
+        m_model->insertItems(r.parent, r.index, r.items);
         if (r.parent->type() == MDOptions::ElementType::List) {
             m_model->updateListNumbers(r.parent, false);
         }

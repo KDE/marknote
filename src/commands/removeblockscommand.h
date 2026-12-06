@@ -19,7 +19,7 @@ public:
 
 private:
     struct Removal {
-        TreeItem *item;
+        QList<TreeItem *> items;
         TreeItem *parent;
         int index;
     };
