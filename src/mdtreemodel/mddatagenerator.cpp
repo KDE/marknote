@@ -58,7 +58,8 @@ void applyIntermediateData(QSharedPointer<MD::Document> to, QSharedPointer<MD::D
         return;
     }
 
-    if ((to->items().isEmpty() || to->items().first()->type() != MD::ItemType::Anchor) && !from->items().isEmpty()) {
+    if ((to->items().isEmpty() || to->items().first()->type() != MD::ItemType::Anchor) && !from->items().isEmpty()
+        && from->items().first()->type() == MD::ItemType::Anchor) {
         to->insertItem(0, from->items().at(0));
     }
 

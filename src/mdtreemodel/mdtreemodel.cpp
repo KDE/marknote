@@ -590,7 +590,10 @@ void MDTreeModel::selectAll()
     if (m_rootItem) {
         int count = m_rootItem->childCount();
         for (int i = 0; i < count; ++i) {
-            allBlocks.append(m_rootItem->child(i));
+            TreeItem *child = m_rootItem->child(i);
+            if (child && child->item() && child->item()->type() != MD::ItemType::Anchor) {
+                allBlocks.append(child);
+            }
         }
     }
 
