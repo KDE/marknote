@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-10-05 13:11+0300\n"
+"PO-Revision-Date: 2026-11-05 13:21+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -34,12 +34,10 @@ msgid "New Notebook"
 msgstr "Uusi muistikirja"
 
 #: application.cpp:43
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Notebook"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New Note or Folder"
-msgstr "Uusi muistikirja"
+msgstr "Uusi muistiinpano tai kansio"
 
 #: application.cpp:59
 #, kde-format
@@ -180,7 +178,7 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Unable to create note. A note already exists with the same name."
 msgstr ""
-"Muistiinpanoa ei voitu luoda. Samanniminen muistiinpano on jo olemassa."
+"Muistiinpanoa ei voitu luoda. Saman niminen muistiinpano on jo olemassa."
 
 #: notesmodel.cpp:207
 #, kde-format
@@ -189,30 +187,22 @@ msgid "Unable to create note: %1"
 msgstr "Ei voitu luoda muistiinpanoa: %1"
 
 #: notesmodel.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Unable to rename note. A note already exists with the same name."
+#, kde-format
 msgctxt "@info:status"
 msgid "Unable to create folder. A folder already exists with the same name."
-msgstr ""
-"Muistiinpanon nimeä ei voida muuttaa. Samanniminen muistiinpano on jo "
-"olemassa."
+msgstr "Kansiota ei voitu luoda. Saman niminen kansio on jo olemassa."
 
 #: notesmodel.cpp:227
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create folder: %1"
-msgstr ""
+msgstr "Ei voitu luoda kansiota: %1"
 
 #: notesmodel.cpp:261
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Unable to rename note. A note already exists with the same name."
+#, kde-format
 msgctxt "@info:status"
 msgid "Unable to rename folder. A folder already exists with the same name."
-msgstr ""
-"Muistiinpanon nimeä ei voida muuttaa. Samanniminen muistiinpano on jo "
-"olemassa."
+msgstr "Kansion nimeä ei voida muuttaa. Saman niminen kansio on jo olemassa."
 
 #: notesmodel.cpp:266
 #, fuzzy, kde-format
@@ -227,7 +217,7 @@ msgstr "Tiedostoa ei voitu siirtää."
 msgctxt "@info:status"
 msgid "Unable to rename note. A note already exists with the same name."
 msgstr ""
-"Muistiinpanon nimeä ei voida muuttaa. Samanniminen muistiinpano on jo "
+"Muistiinpanon nimeä ei voida muuttaa. Saman niminen muistiinpano on jo "
 "olemassa."
 
 #: notesmodel.cpp:282
@@ -461,7 +451,7 @@ msgstr "Etsi muistiinpanosta"
 #: qml/EditPage.qml:325
 #, kde-format
 msgid "Note Style"
-msgstr ""
+msgstr "Muistiinpanon tyyli"
 
 #: qml/EditPage.qml:345
 #, kde-format
@@ -802,11 +792,10 @@ msgstr ""
 "Valinnainen vaihtoehtoinen teksti näytettäväksi muistiinpanon nimen sijaan."
 
 #: qml/NoteMetadataDialog.qml:30
-#, fuzzy, kde-format
-#| msgid "Add note"
+#, kde-format
 msgctxt "@title:window"
 msgid "Add New"
-msgstr "Lisää muistiinpano"
+msgstr "Lisää uusi"
 
 #: qml/NoteMetadataDialog.qml:30
 #, kde-format
@@ -815,21 +804,16 @@ msgid "Edit Note"
 msgstr "Muokkaa muistiinpanoa"
 
 #: qml/NoteMetadataDialog.qml:78
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Note"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Note"
-msgstr "Uusi muistiinpano"
+msgstr "Muistiinpano"
 
 #: qml/NoteMetadataDialog.qml:82
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "%1 folder"
-#| msgid_plural "%1 folders"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Folder"
-msgstr "%1 kansio"
+msgstr "Kansio"
 
 #: qml/NoteMetadataDialog.qml:90
 #, kde-format
@@ -841,7 +825,7 @@ msgstr "Nimi:"
 #, kde-format
 msgctxt "@info"
 msgid "A note or folder with this name already exists."
-msgstr ""
+msgstr "Tämän niminen muistiinpano tai kansio on jo olemassa."
 
 #: qml/NotesPage.qml:116
 #, kde-format
@@ -869,12 +853,10 @@ msgid "Search notes (%1)"
 msgstr "Etsi muistiinpanoista (%1)"
 
 #: qml/NotesPage.qml:318
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Delete Note"
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Folder"
-msgstr "Poista muistiinpano"
+msgstr "Poista kansio"
 
 #: qml/NotesPage.qml:318
 #, kde-format
@@ -883,16 +865,13 @@ msgid "Delete Note"
 msgstr "Poista muistiinpano"
 
 #: qml/NotesPage.qml:348
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to delete the note <b> %1 </b>? This will delete "
-#| "the file <b>%2</b> definitively."
+#, kde-format
 msgid ""
 "Are you sure you want to delete the folder <b> %1 </b>? This will delete all "
 "notes contained in <b>%2</b> definitively."
 msgstr ""
-"Haluatko varmasti poistaa muistiinpanon <b>%1</b>? Tämä poistaa tiedoston <b>"
-"%2</b> pysyvästi."
+"Haluatko varmasti poistaa kansion <b>%1</b>? Tämä poistaa kaikki kansion <b>"
+"%2</b> muistiinpanot pysyvästi."
 
 #: qml/NotesPage.qml:350
 #, kde-format
@@ -1041,58 +1020,54 @@ msgid "%1, %2"
 msgstr "%1, %2"
 
 #: qml/NoteStyleMenu.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Font family:"
+#, kde-format
 msgid "Font Family"
-msgstr "Fonttiperhe:"
+msgstr "Fonttiperhe"
 
 #: qml/NoteStyleMenu.qml:30
 #, kde-format
 msgid "Sans"
-msgstr ""
+msgstr "Groteski"
 
 #: qml/NoteStyleMenu.qml:35
 #, kde-format
 msgid "Serif"
-msgstr ""
+msgstr "Antiikva"
 
 #: qml/NoteStyleMenu.qml:46
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Font size:"
+#, kde-format
 msgid "Font Size"
-msgstr "Fonttikoko:"
+msgstr "Fonttikoko"
 
 #: qml/NoteStyleMenu.qml:54
 #, kde-format
 msgid "Small"
-msgstr ""
+msgstr "Pieni"
 
 #: qml/NoteStyleMenu.qml:59
 #, kde-format
 msgid "Medium"
-msgstr ""
+msgstr "Keskikokoinen"
 
 #: qml/NoteStyleMenu.qml:64
 #, kde-format
 msgid "Large"
-msgstr ""
+msgstr "Suuri"
 
 #: qml/NoteStyleMenu.qml:82
 #, kde-format
 msgid "Text Width"
-msgstr ""
+msgstr "Tekstileveys"
 
 #: qml/NoteStyleMenu.qml:90
 #, kde-format
 msgid "Restricted"
-msgstr ""
+msgstr "Rajattu"
 
 #: qml/NoteStyleMenu.qml:95
 #, kde-format
 msgid "Full"
-msgstr ""
+msgstr "Täysi"
 
 #: qml/RichEditPage.qml:239
 #, kde-format
@@ -1260,12 +1235,12 @@ msgstr "Tyhjennä kangas"
 #: qml/SketchDialog.qml:382
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Peru"
 
 #: qml/SketchDialog.qml:391
 #, kde-format
 msgid "Save"
-msgstr ""
+msgstr "Tallenna"
 
 #: qml/TableDialog.qml:21
 #, kde-format
@@ -1337,7 +1312,7 @@ msgstr "Sisällysluettelo"
 #, kde-format
 msgctxt "@action:button"
 msgid "pin"
-msgstr ""
+msgstr "kiinnitä"
 
 # *** TARKISTA: ”Header” voisi olla myös otsikko tai ylätunniste tai jotakin ihan muuta
 #: qml/TocDrawer.qml:235
@@ -1430,7 +1405,7 @@ msgstr "Fonttikoko:"
 #: settings/MarkNoteGeneralPage.qml:190
 #, kde-format
 msgid "Use full editor width for the content"
-msgstr ""
+msgstr "Käytä sisällölle muokkaimen täyttä leveyttä"
 
 #: settings/MarkNoteGeneralPage.qml:191
 #, kde-format
@@ -1443,14 +1418,14 @@ msgstr ""
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
-msgstr ""
+msgstr "Tekstileveys"
 
 #: settings/MarkNoteGeneralPage.qml:218
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1 gU"
-msgstr ""
+msgstr "%1 gU"
 
 #: settings/MarkNoteSettings.qml:17
 #, kde-format
