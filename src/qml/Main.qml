@@ -124,7 +124,7 @@ StatetfulApp.StatefulWindow {
             NavigationController.notebookPath = path
             pageStack.clear()
             safePush("org.kde.marknote", "NotesPage");
-            safePush("org.kde.marknote", "RichEditPage");
+            safePush("org.kde.marknote", NavigationController.sourceMode ? "RawEditPage" : "RichEditPage");
             bottomDrawer.close()
         }
     }
@@ -273,7 +273,7 @@ StatetfulApp.StatefulWindow {
 
                 // If NotesPage is already loading or present, just append the EditPage
                 if (!hasEditPage) {
-                    safePush("org.kde.marknote", "RichEditPage");
+                    safePush("org.kde.marknote", NavigationController.sourceMode ? "RawEditPage" : "RichEditPage");
                 }
             } else {
                 while (root.pageStack.depth > 1) {
