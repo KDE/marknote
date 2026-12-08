@@ -77,6 +77,7 @@ public:
 
     Q_INVOKABLE void moveToPreviousBlock(TreeItem *block, const QString &currentText, int cursorPosition);
     Q_INVOKABLE void moveToNextBlock(TreeItem *block, const QString &currentText, int cursorPosition);
+    Q_INVOKABLE void moveToPreviousBlockEnd(TreeItem *block);
 
     Q_INVOKABLE void moveToLeftTableCell(TreeItem *block, int row, int column);
     Q_INVOKABLE void moveToRightTableCell(TreeItem *block, int row, int column);

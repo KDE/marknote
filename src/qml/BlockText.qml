@@ -308,6 +308,22 @@ Item {
                 }
             }
 
+            if (event.modifiers === Qt.NoModifier && !textEdit.selectedText) {
+                if (event.key === Qt.Key_Left && textEdit.cursorPosition === 0) {
+                    CommandManager.moveToPreviousBlockEnd(root.block);
+                    flushTimer();
+                    event.accepted = true;
+                    return;
+                }
+
+                if (event.key === Qt.Key_Right && textEdit.cursorPosition === rawText().length) {
+                    CommandManager.moveToNextBlock(root.block, rawText(), 0);
+                    flushTimer();
+                    event.accepted = true;
+                    return;
+                }
+            }
+
             if (event.key === Qt.Key_Up) {
                 let textBeforeCursor = rawText().substring(0, textEdit.cursorPosition);
                 if (textBeforeCursor.indexOf('\n') === -1) {

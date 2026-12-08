@@ -526,6 +526,16 @@ void CommandManager::moveToNextBlock(TreeItem *block, const QString &currentText
     m_model->requestFocus(target, targetPos);
 }
 
+void CommandManager::moveToPreviousBlockEnd(TreeItem *block)
+{
+    TreeItem *target = getPreviousSibling(block);
+    if (target && target->type() != MDOptions::ElementType::Table) {
+        m_model->requestFocus(target, -1);
+    } else {
+        moveToPreviousBlock(block, QString(), 0);
+    }
+}
+
 void CommandManager::moveToLeftTableCell(TreeItem *block, int row, int column)
 {
     if (column > 0) {
