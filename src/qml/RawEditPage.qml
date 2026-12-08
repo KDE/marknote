@@ -143,7 +143,7 @@ EditPage {
                     if (drop.hasUrls) {
                         for (let i = 0; i < drop.urls.length; i++) {
                             const path = drop.urls[i].toString();
-                            textArea.insert(textArea.cursorPosition, "![](" + path + ")");
+                            textArea.insert(textArea.cursorPosition, "![](<" + path + ">)");
                         }
                     }
                 }

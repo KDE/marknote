@@ -244,7 +244,7 @@ EditPage {
         onAccepted: {
             const fileUrl = selectedFile.toString();
             if (fileUrl.length > 0) {
-                let markdownImage = `![](${fileUrl})`;
+                let markdownImage = `![](<${fileUrl}>)`;
                 restoreInsertTargetAndInsert(markdownImage);
             }
         }
@@ -275,7 +275,7 @@ EditPage {
 
         onSaved: imagePath => {
             if (imagePath.toString().length > 0) {
-                let markdownImage = `![](file://${imagePath})`;
+                let markdownImage = `![](<file://${imagePath}>)`;
                 restoreInsertTargetAndInsert(markdownImage);
             }
         }
