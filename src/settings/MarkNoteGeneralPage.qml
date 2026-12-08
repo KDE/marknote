@@ -186,6 +186,18 @@ FormCard.FormCardPage {
         FormCard.FormDelegateSeparator {}
 
         FormCard.FormSwitchDelegate {
+            text: i18nc("@option:check", "Show line numbers in code blocks")
+            checked: Config.codeLineNumbers
+
+            onToggled: {
+                Config.codeLineNumbers = checked;
+                Config.save();
+            }
+        }
+
+        FormCard.FormDelegateSeparator {}
+
+        FormCard.FormSwitchDelegate {
             id: fullWidthSwitch
             text: i18n("Use full editor width for the content")
             description: i18n("The entire width of the editor is used for the content of the notes, rather than limiting it to a specific width in the center")

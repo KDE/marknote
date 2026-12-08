@@ -138,6 +138,7 @@ BlockTemplate {
                 font.pointSize: root.fontSize
                 color: Kirigami.Theme.textColor
                 padding: Kirigami.Units.largeSpacing
+                leftPadding: Config.codeLineNumbers ? padding + lineNumbers.width + Kirigami.Units.largeSpacing : padding
 
                 width: Math.max(implicitWidth, scrollView.width)
                 implicitHeight: Math.max(buttonRow.implicitHeight + buttonRow.anchors.topMargin * 2, contentHeight + topPadding + bottomPadding)
@@ -151,6 +152,20 @@ BlockTemplate {
                                 } else {
                                     Kirigami.Theme.highlightColor
                                 }
+                TextEdit {
+                    id: lineNumbers
+                    visible: Config.codeLineNumbers
+                    x: codeText.padding
+                    y: codeText.topPadding
+                    enabled: false
+                    readOnly: true
+                    textFormat: TextEdit.PlainText
+                    font: codeText.font
+                    color: Kirigami.Theme.disabledTextColor
+                    horizontalAlignment: TextEdit.AlignRight
+                    text: Array.from({ length: codeText.lineCount }, (_, i) => i + 1).join("\n")
+                }
+
                 MouseArea {
                     anchors.fill: parent
                     acceptedButtons: Qt.RightButton
