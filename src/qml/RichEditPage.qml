@@ -500,7 +500,7 @@ EditPage {
         }
 
         let focused = CommandManager.model ? CommandManager.model.focusedBlock() : null;
-        if (!focused || focused.type === MDOptions.ElementType.Code) {
+        if (!focused || focused.data.type === MDOptions.ElementType.Code) {
             slashPopup.close();
             return;
         }
