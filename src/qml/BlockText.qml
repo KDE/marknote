@@ -325,17 +325,17 @@ Item {
             }
 
             if (event.key === Qt.Key_Up) {
-                let textBeforeCursor = rawText().substring(0, textEdit.cursorPosition);
-                if (textBeforeCursor.indexOf('\n') === -1) {
+                if (textEdit.cursorRectangle.y <= textEdit.positionToRectangle(0).y) {
+                    EditorActions.moveUpCursorX = textEdit.cursorRectangle.x;
                     CommandManager.moveToPreviousBlock(root.block, rawText(), textEdit.cursorPosition);
+                    EditorActions.moveUpCursorX = -1;
                     flushTimer();
                     event.accepted = true;
                 }
             }
 
             if (event.key === Qt.Key_Down) {
-                let textAfterCursor = rawText().substring(textEdit.cursorPosition);
-                if (textAfterCursor.indexOf('\n') === -1) {
+                if (textEdit.cursorRectangle.y >= textEdit.positionToRectangle(textEdit.length).y) {
                     CommandManager.moveToNextBlock(root.block, rawText(), textEdit.cursorPosition);
                     flushTimer();
                     event.accepted = true;
@@ -390,6 +390,12 @@ Item {
 
                 if (cursorPosition >= 0) {
                     textEdit.cursorPosition = cursorPosition;
+                }
+
+                // Coming up from the block below, so land on the last wrapped line
+                if (EditorActions.moveUpCursorX >= 0) {
+                    const lastLine = textEdit.positionToRectangle(textEdit.length);
+                    textEdit.cursorPosition = textEdit.positionAt(EditorActions.moveUpCursorX, lastLine.y + lastLine.height / 2);
                 }
 
                 textEdit.forceActiveFocus();

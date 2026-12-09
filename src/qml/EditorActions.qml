@@ -56,6 +56,7 @@ Item {
     }
 
     property var activePopup: null
+    property real moveUpCursorX: -1
 
     function handleKeyEvent(event): bool {
         if (!activePopup || !activePopup.opened) {
