@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:00+0000\n"
-"PO-Revision-Date: 2026-11-12 17:54+0200\n"
+"PO-Revision-Date: 2026-12-07 21:34+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -137,12 +137,12 @@ msgstr "Laurent Montel"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "„Mermaid“ schemų palaikymas"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -166,15 +166,14 @@ msgid "Markdown parsing library"
 msgstr "Markdown nagrinėjimo biblioteka"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "Markdown nagrinėjimo biblioteka"
+msgstr "Schemų atvaizdavimo biblioteka"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Matematinių žymėjimų atvaizdavimo biblioteka"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -245,7 +244,7 @@ msgstr "Nepavyko perkelti failą."
 #: qml/BlockCode.qml:93
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "Nepavyko atvaizduoti schemos. Patikrinkite „Mermaid“ sintaksę."
 
 #: qml/BlockCode.qml:457
 #, kde-format
@@ -375,12 +374,12 @@ msgstr "Kodo fragmentas su sintakse"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "„Mermaid“ schema"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Struktūrinė schema, seka arba architektūrinė schema"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
@@ -1360,6 +1359,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"Už turinio esantis fonas yra pusiau permatomas, todėl galite matyti "
+"darbalaukio foną ir už lango esančias programas"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1377,7 +1378,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Naudoti glaustą užrašų sąrašą"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1385,6 +1386,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Užrašai yra rodomi tik su pavadinimais ir be užrašų sąraše esančių datų, o "
+"paraštės yra sumažintos"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1414,6 +1417,8 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Visas redaktoriaus plotis yra naudojamas užrašų turiniui, o ne ribojamas tam "
+"tikru pločiu centre"
 
 #: settings/MarkNoteGeneralPage.qml:213
 #, kde-format
