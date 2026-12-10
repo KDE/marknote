@@ -119,9 +119,14 @@ Item {
         let bottomPadding = Kirigami.Units.gridUnit * 6;
         
         let minContentY = blockListView.originY;
-        
+        let maxContentY = Math.max(
+            minContentY,
+            blockListView.originY + blockListView.contentHeight + blockListView.bottomMargin - blockListView.height
+        );
+
         if (itemBottom + bottomPadding > viewBottom) {
-            blockListView.contentY = (itemBottom + bottomPadding) - blockListView.height;
+            let targetY = (itemBottom + bottomPadding) - blockListView.height;
+            blockListView.contentY = Math.min(maxContentY, Math.max(minContentY, targetY));
         } else if (itemTop - topPadding < viewTop) {
             blockListView.contentY = Math.max(minContentY, itemTop - topPadding);
         }
