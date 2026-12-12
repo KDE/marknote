@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:00+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-11-08 09:43+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -252,7 +252,7 @@ msgstr "Ha fallat mentre es movia el fitxer."
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
 
-#: qml/BlockCode.qml:457
+#: qml/BlockCode.qml:472
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "S'ha copiat a dins del porta-retalls!"
@@ -1401,25 +1401,31 @@ msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Mida de la lletra:"
 
-#: settings/MarkNoteGeneralPage.qml:190
+#: settings/MarkNoteGeneralPage.qml:189
+#, kde-format
+msgctxt "@option:check"
+msgid "Show line numbers in code blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:202
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Utilitza l'amplària completa de l'editor per al contingut"
 
-#: settings/MarkNoteGeneralPage.qml:191
+#: settings/MarkNoteGeneralPage.qml:203
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:213
+#: settings/MarkNoteGeneralPage.qml:225
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Amplària del text"
 
-#: settings/MarkNoteGeneralPage.qml:218
+#: settings/MarkNoteGeneralPage.qml:230
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

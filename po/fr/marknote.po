@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:00+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-11-09 09:11+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -246,7 +246,7 @@ msgstr "Impossible de déplacer le fichier"
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
 
-#: qml/BlockCode.qml:457
+#: qml/BlockCode.qml:472
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "Copié dans le presse-papier !"
@@ -1398,25 +1398,31 @@ msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Taille de police :"
 
-#: settings/MarkNoteGeneralPage.qml:190
+#: settings/MarkNoteGeneralPage.qml:189
+#, kde-format
+msgctxt "@option:check"
+msgid "Show line numbers in code blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:202
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Utiliser toute la largeur de l'éditeur pour le contenu"
 
-#: settings/MarkNoteGeneralPage.qml:191
+#: settings/MarkNoteGeneralPage.qml:203
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:213
+#: settings/MarkNoteGeneralPage.qml:225
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Largeur de texte"
 
-#: settings/MarkNoteGeneralPage.qml:218
+#: settings/MarkNoteGeneralPage.qml:230
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

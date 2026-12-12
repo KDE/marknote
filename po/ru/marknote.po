@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:00+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-12-01 07:48+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -247,7 +247,7 @@ msgstr "Не удалось переместить файл."
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr "Не удалось отрисовать диаграмму. Проверьте синтаксис Mermaid."
 
-#: qml/BlockCode.qml:457
+#: qml/BlockCode.qml:472
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "Скопировано в буфер обмена"
@@ -1406,12 +1406,18 @@ msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Размер шрифта:"
 
-#: settings/MarkNoteGeneralPage.qml:190
+#: settings/MarkNoteGeneralPage.qml:189
+#, kde-format
+msgctxt "@option:check"
+msgid "Show line numbers in code blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:202
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Использовать для содержимого всю ширину редактора"
 
-#: settings/MarkNoteGeneralPage.qml:191
+#: settings/MarkNoteGeneralPage.qml:203
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1420,13 +1426,13 @@ msgstr ""
 "Содержимое заметок занимает всю ширину редактора, а не ограничивается "
 "областью заданной ширины по центру"
 
-#: settings/MarkNoteGeneralPage.qml:213
+#: settings/MarkNoteGeneralPage.qml:225
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Ширина текста"
 
-#: settings/MarkNoteGeneralPage.qml:218
+#: settings/MarkNoteGeneralPage.qml:230
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

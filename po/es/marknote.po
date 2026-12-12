@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:00+0000\n"
+"POT-Creation-Date: 2026-12-12 01:04+0000\n"
 "PO-Revision-Date: 2026-12-01 22:02+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -252,7 +252,7 @@ msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
 "El renderizado del diagrama ha fallado. Compruebe la sintaxis de Mermaid."
 
-#: qml/BlockCode.qml:457
+#: qml/BlockCode.qml:472
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "Copiado al portapapeles"
@@ -1408,12 +1408,18 @@ msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Tamaño del tipo de letra:"
 
-#: settings/MarkNoteGeneralPage.qml:190
+#: settings/MarkNoteGeneralPage.qml:189
+#, kde-format
+msgctxt "@option:check"
+msgid "Show line numbers in code blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:202
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Usar la anchura completa del editor para el contenido"
 
-#: settings/MarkNoteGeneralPage.qml:191
+#: settings/MarkNoteGeneralPage.qml:203
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1422,13 +1428,13 @@ msgstr ""
 "Se usa toda la anchura del editor para mostrar el contenido de las notas, en "
 "lugar de limitarlo a una determinada anchura del centro."
 
-#: settings/MarkNoteGeneralPage.qml:213
+#: settings/MarkNoteGeneralPage.qml:225
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Anchura del texto"
 
-#: settings/MarkNoteGeneralPage.qml:218
+#: settings/MarkNoteGeneralPage.qml:230
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
