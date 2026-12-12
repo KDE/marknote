@@ -192,7 +192,7 @@ void TreeItem::moveChildren(int sourceRow, int count, TreeItem *destination, int
 
 QList<TreeItem *> TreeItem::fromMarkdown(const QString &markdown, QSharedPointer<MD::Document> doc)
 {
-    if (markdown.isEmpty()) {
+    if (markdown.trimmed().isEmpty()) {
         return {createTreeItem(MDOptions::ElementType::Paragraph, doc)};
     }
 
@@ -219,6 +219,10 @@ QList<TreeItem *> TreeItem::fromMarkdown(const QString &markdown, QSharedPointer
         }
 
         items.append(buildTree(item, doc));
+    }
+
+    if (items.isEmpty()) {
+        return {createTreeItem(MDOptions::ElementType::Paragraph, doc)};
     }
 
     return items;
