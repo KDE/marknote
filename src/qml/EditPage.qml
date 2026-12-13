@@ -252,7 +252,7 @@ Kirigami.Page {
 
         Item {
             visible: root.isWideScreen
-            Layout.preferredWidth: rightHeaderGroup.width - leftHeaderGroup.width
+            Layout.preferredWidth: Math.max(0, rightHeaderGroup.implicitWidth - leftHeaderGroup.implicitWidth)
         }
 
         Item {
