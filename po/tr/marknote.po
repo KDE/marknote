@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-12-05 21:00+0300\n"
+"PO-Revision-Date: 2026-12-12 17:14+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1401,7 +1401,7 @@ msgstr "Yazı tipi puntosu:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "Kod bloklarında satır numaralarını göster"
 
 #: settings/MarkNoteGeneralPage.qml:202
 #, kde-format

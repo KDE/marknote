@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-12-01 09:12+0100\n"
+"PO-Revision-Date: 2026-12-12 11:10+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -1409,7 +1409,7 @@ msgstr "Mida de la lletra:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "Mostra els números de línia en els blocs de codi"
 
 #: settings/MarkNoteGeneralPage.qml:202
 #, kde-format

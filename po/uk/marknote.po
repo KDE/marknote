@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-12-01 13:27+0200\n"
+"PO-Revision-Date: 2026-12-12 11:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1410,7 +1410,7 @@ msgstr "Розмір шрифту:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "Показувати номери рядків у блоках коду"
 
 #: settings/MarkNoteGeneralPage.qml:202
 #, kde-format

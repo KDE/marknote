@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-12-01 06:47+0100\n"
+"PO-Revision-Date: 2026-12-12 06:51+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1406,7 +1406,7 @@ msgstr "ფონტის ზომა:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "ხაზების ნომრების ჩვენება კოდის ბლოკებში"
 
 #: settings/MarkNoteGeneralPage.qml:202
 #, kde-format
