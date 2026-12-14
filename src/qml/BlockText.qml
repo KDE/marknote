@@ -309,6 +309,12 @@ Item {
             }
 
             if (event.modifiers === Qt.NoModifier && !textEdit.selectedText) {
+                if (event.key === Qt.Key_Delete && textEdit.cursorPosition === textEdit.length) {
+                    flushTimer();
+                    event.accepted = CommandManager.joinNextParagraph(root.block, rawText());
+                    return;
+                }
+
                 if (event.key === Qt.Key_Left && textEdit.cursorPosition === 0) {
                     CommandManager.moveToPreviousBlockEnd(root.block);
                     flushTimer();

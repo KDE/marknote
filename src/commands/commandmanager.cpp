@@ -204,6 +204,41 @@ void CommandManager::deleteColumnInTable(TreeItem *block, int col)
     pushCommand(new RemoveColumnFromTableCommand(block, col, m_model));
 }
 
+bool CommandManager::joinNextParagraph(TreeItem *block, const QString &text)
+{
+    auto stack = currentUndoStack();
+    if (!stack || !block || block->type() != MDOptions::ElementType::Paragraph) {
+        return false;
+    }
+    using Type = MDOptions::ElementType;
+    auto parent = block->parent();
+    auto next = parent->child(block->row() + 1);
+    if (!next && parent->type() == Type::ListItem) {
+        auto list = parent->parent();
+        auto sibling = list->child(parent->row() + 1);
+        if (sibling) {
+            // Do not orphan nested lists or change their indentation.
+            if (sibling->childCount() != 1) {
+                return false;
+            }
+            next = sibling->child(0);
+        } else {
+            next = list->parent()->child(list->row() + 1);
+        }
+    }
+    if (!next || next->type() != Type::Paragraph) {
+        return false;
+    }
+
+    const int pos = text.size();
+    stack->beginMacro(QString());
+    editText(block, text, text + getBlockText(next), pos, pos);
+    removeBlocks({next});
+    stack->endMacro();
+    m_model->requestFocus(block, pos);
+    return true;
+}
+
 void CommandManager::mergeWithPreviousBlock(TreeItem *block, const QString &text)
 {
     if (!block || !block->parent()) {

@@ -54,6 +54,7 @@ public:
     Q_INVOKABLE void
     splitCode(TreeItem *block, const QString &oldText, const QString &text, int cursorPosition, const QString &oldLanguage, const QString &language);
     Q_INVOKABLE void insertParagraphBelow(TreeItem *block, const QString &text);
+    Q_INVOKABLE bool joinNextParagraph(TreeItem *block, const QString &text);
     Q_INVOKABLE void mergeWithPreviousBlock(TreeItem *block, const QString &text);
     Q_INVOKABLE void transformToBlockquote(TreeItem *block, int level, const QString &text);
     Q_INVOKABLE void transformToList(TreeItem *block, bool isOrdered, int startNumber, const QString &text);
