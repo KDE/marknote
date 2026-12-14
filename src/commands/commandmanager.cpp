@@ -465,6 +465,9 @@ void CommandManager::moveToPreviousBlock(TreeItem *block, const QString &current
 {
     TreeItem *target = getPreviousSibling(block);
     if (!target) {
+        if (block && block->type() != MDOptions::ElementType::Table) {
+            m_model->requestFocus(block, 0);
+        }
         return;
     }
 
@@ -499,6 +502,9 @@ void CommandManager::moveToNextBlock(TreeItem *block, const QString &currentText
 {
     TreeItem *target = getNextSibling(block);
     if (!target) {
+        if (block && block->type() != MDOptions::ElementType::Table) {
+            m_model->requestFocus(block, currentText.size());
+        }
         return;
     }
 

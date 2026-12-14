@@ -324,7 +324,7 @@ Item {
                 }
             }
 
-            if (event.key === Qt.Key_Up) {
+            if (event.key === Qt.Key_Up && event.modifiers === Qt.NoModifier) {
                 if (textEdit.cursorRectangle.y <= textEdit.positionToRectangle(0).y) {
                     EditorActions.moveUpCursorX = textEdit.cursorRectangle.x;
                     CommandManager.moveToPreviousBlock(root.block, rawText(), textEdit.cursorPosition);
@@ -334,7 +334,7 @@ Item {
                 }
             }
 
-            if (event.key === Qt.Key_Down) {
+            if (event.key === Qt.Key_Down && event.modifiers === Qt.NoModifier) {
                 if (textEdit.cursorRectangle.y >= textEdit.positionToRectangle(textEdit.length).y) {
                     CommandManager.moveToNextBlock(root.block, rawText(), textEdit.cursorPosition);
                     flushTimer();
@@ -393,7 +393,7 @@ Item {
                 }
 
                 // Coming up from the block below, so land on the last wrapped line
-                if (EditorActions.moveUpCursorX >= 0) {
+                if (!textEdit.activeFocus && EditorActions.moveUpCursorX >= 0) {
                     const lastLine = textEdit.positionToRectangle(textEdit.length);
                     textEdit.cursorPosition = textEdit.positionAt(EditorActions.moveUpCursorX, lastLine.y + lastLine.height / 2);
                 }

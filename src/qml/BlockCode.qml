@@ -272,7 +272,7 @@ BlockTemplate {
                         event.accepted = true;
                     }
 
-                    if (event.key === Qt.Key_Up) {
+                    if (event.key === Qt.Key_Up && event.modifiers === Qt.NoModifier) {
                         let textBeforeCursor = codeText.text.substring(0, codeText.cursorPosition);
                         if (textBeforeCursor.indexOf('\n') === -1) {
                             CommandManager.moveToPreviousBlock(root.block, codeText.text, codeText.cursorPosition);
@@ -281,7 +281,7 @@ BlockTemplate {
                         }
                     }
 
-                    if (event.key === Qt.Key_Down) {
+                    if (event.key === Qt.Key_Down && event.modifiers === Qt.NoModifier) {
                         let textAfterCursor = codeText.text.substring(codeText.cursorPosition);
                         if (textAfterCursor.indexOf('\n') === -1) {
                             CommandManager.moveToNextBlock(root.block, codeText.text, codeText.cursorPosition);
