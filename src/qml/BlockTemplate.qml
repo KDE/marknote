@@ -62,7 +62,11 @@ Rectangle {
         }
     }
 
+    onHeightChanged: {
+        if (ListView.view?.measure) ListView.view.measure(root);
+    }
     Component.onCompleted: {
+        if (ListView.view?.measure) ListView.view.measure(root);
         if (root.cppModel) {
             root.isSelected = root.cppModel.isBlockSelected(root.block);
             root.isSearchMatched = (root.cppModel.searchMatchedBlock === root.block);

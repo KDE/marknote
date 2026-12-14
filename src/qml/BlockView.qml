@@ -291,6 +291,29 @@ Item {
             Layout.fillHeight: true
             contentChildren: ListView {
                 id: blockListView
+                // Keep measured heights across delegate recycling. Use a fixed estimate
+                // for unseen rows rather than the average of the current viewport.
+                property var measured: new Map()
+                property real heightDelta: 0
+                readonly property real estimate: Kirigami.Units.gridUnit * 2
+                function measure(item) {
+                    if (!item || !item.block || item.height <= 0) return;
+                    const old = measured.get(item.block) ?? estimate;
+                    measured.set(item.block, item.height);
+                    heightDelta += item.height - old;
+                }
+                function resetMeasurements() {
+                    measured.clear();
+                    heightDelta = 0;
+                    for (const item of contentItem.children) measure(item);
+                }
+                onWidthChanged: Qt.callLater(resetMeasurements)
+                onCountChanged: Qt.callLater(resetMeasurements)
+                onEstimateChanged: Qt.callLater(resetMeasurements)
+                Connections {
+                    target: root.richDocumentHandler.treeModel
+                    function onModelReset() { Qt.callLater(blockListView.resetMeasurements); }
+                }
                 property var selectedIndices: richDocumentHandler.treeModel ? richDocumentHandler.treeModel.selectedIndices : []
                 model: treeDelegateModel
                 Layout.fillWidth: true
@@ -318,8 +341,21 @@ Item {
                 contentX: -leftMargin
             }
             Layout.fillWidth: true
-            ScrollBar.vertical: ScrollBar {
+            ScrollBar.vertical.policy: ScrollBar.AlwaysOff
+            ScrollBar {
                 id: verticalScrollBar
+                orientation: Qt.Vertical
+                readonly property real travel: Math.max(0, blockListView.contentHeight + blockListView.bottomMargin - blockListView.height)
+                Binding on position {
+                    when: !verticalScrollBar.pressed
+                    value: verticalScrollBar.travel > 0 ? (1 - verticalScrollBar.size) * Math.max(0, Math.min(1, (blockListView.contentY - blockListView.originY) / verticalScrollBar.travel)) : 0
+                    restoreMode: Binding.RestoreNone
+                }
+                onPositionChanged: {
+                    if (pressed && size < 1) blockListView.contentY = blockListView.originY + travel * position / (1 - size);
+                }
+                active: pressed || hovered || blockListView.moving
+                size: Math.min(1, blockListView.height / Math.max(1, blockListView.count * blockListView.estimate + blockListView.heightDelta + blockListView.bottomMargin))
                 parent: blockRowLayout
                 policy: ScrollBar.AlwaysOn
                 Layout.alignment: Qt.AlignRight
