@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Partha Pratim Gogoi <yes.par781@gmail.com>
 // SPDX-License-Identifier: GPL-2.0-or-later
 
+#include "../commands/commandmanager.h"
 #include "../mdtreemodel/mdtreemodel.h"
 #include "../rich_documenthandler.h"
 #include <QFile>
@@ -65,6 +66,21 @@ private Q_SLOTS:
         handler.saveAs(urlB);
         QCOMPARE(readFile(pathA), QByteArray("Note A\n"));
         QCOMPARE(readFile(pathB), QByteArray("Note B\n"));
+    }
+
+    void testVerticalNavigationAtDocumentEdges()
+    {
+        MDTreeModel model;
+        CommandManager commands;
+        commands.setModel(&model);
+        auto paragraph = model.rootItem()->child(0);
+        const auto text = u"Single line"_s;
+        model.setItemMD(paragraph, text);
+        model.requestFocus(paragraph, 3);
+        commands.moveToPreviousBlock(paragraph, text, 3);
+        QCOMPARE(model.focusedBlockCursorPos(), 0);
+        commands.moveToNextBlock(paragraph, text, 0);
+        QCOMPARE(model.focusedBlockCursorPos(), text.size());
     }
 
     void testEmptiedNoteStillSaves()
