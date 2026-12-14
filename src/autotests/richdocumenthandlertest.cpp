@@ -35,6 +35,17 @@ private Q_SLOTS:
         QVERIFY(readFile(path).contains("Some content"));
     }
 
+    void testFocusDocumentEnd()
+    {
+        MDTreeModel model;
+        auto root = model.rootItem();
+        model.insertItems(root, 1, TreeItem::fromMarkdown(u"> Last **word**"_s, root->doc()));
+        model.focusDocumentEnd();
+        auto last = root->child(1)->child(0);
+        QCOMPARE(model.focusedBlock(), last);
+        QCOMPARE(model.focusedBlockCursorPos(), last->data().value(u"md"_s).toString().size());
+    }
+
     void testSwitchingNotesQuicklyKeepsBothFiles()
     {
         QTemporaryDir dir;
