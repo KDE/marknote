@@ -431,10 +431,7 @@ void MDTreeModel::updateListNumbers(TreeItem *list, bool reset)
 void MDTreeModel::focusDocumentEnd()
 {
     auto block = m_rootItem.get();
-    while (block && block->childCount()) {
-        block = block->child(block->childCount() - 1);
-    }
-    while (block && block->parent()) {
+    while (block) {
         const auto data = block->data();
         if (block->type() == MDOptions::ElementType::Table) {
             requestFocusOnTable(block, data.value(u"rowCount"_s).toInt() - 1, data.value(u"columnCount"_s).toInt() - 1);
@@ -444,6 +441,10 @@ void MDTreeModel::focusDocumentEnd()
             requestFocus(block, data.value(u"md"_s, data.value(u"text"_s)).toString().size());
             return;
         }
+        if (block->childCount()) {
+            block = block->child(block->childCount() - 1);
+            continue;
+        }
         while (block->parent() && block->row() == 0) {
             block = block->parent();
         }
@@ -451,9 +452,6 @@ void MDTreeModel::focusDocumentEnd()
             return;
         }
         block = block->parent()->child(block->row() - 1);
-        while (block->childCount()) {
-            block = block->child(block->childCount() - 1);
-        }
     }
 }
 
