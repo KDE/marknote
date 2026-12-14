@@ -26,16 +26,20 @@ private Q_SLOTS:
         auto list = root->child(0);
         QCOMPARE(list->childCount(), 2);
         auto first = list->child(0)->child(0);
+        const auto before = model.toMarkdown();
         QVERIFY(commands.joinNextParagraph(first, u"first"_s));
         QCOMPARE(list->childCount(), 1);
         QCOMPARE(first->data().value(u"md"_s).toString(), u"firstsecond"_s);
         QVERIFY(first->parent()->data().value(u"isChecked"_s).toBool());
         QCOMPARE(model.focusedBlockCursorPos(), 5);
+        QVERIFY(model.toMarkdown().contains(u"firstsecond"_s));
         commands.undo();
+        QCOMPARE(model.toMarkdown(), before);
         QCOMPARE(list->childCount(), 2);
         QCOMPARE(first->data().value(u"md"_s).toString(), u"first"_s);
         commands.redo();
         QCOMPARE(list->childCount(), 1);
+        QVERIFY(model.toMarkdown().contains(u"firstsecond"_s));
     }
 
     void testSaveBeforeLoadFinishedKeepsFile()

@@ -25,15 +25,26 @@ EditTextCommand::~EditTextCommand()
 {
 }
 
+void EditTextCommand::setCommitImmediately(bool enabled)
+{
+    m_commitImmediately = enabled;
+}
+
 void EditTextCommand::undo()
 {
     m_model->setItemMD(m_block, m_oldText);
+    if (m_commitImmediately) {
+        m_block->commitUnparsedMarkdown();
+    }
     m_model->requestFocus(m_block, m_oldCursorPosition);
 }
 
 void EditTextCommand::redo()
 {
     m_model->setItemMD(m_block, m_newText);
+    if (m_commitImmediately) {
+        m_block->commitUnparsedMarkdown();
+    }
 
     if (!m_isFirstTime) {
         m_model->requestFocus(m_block, m_newCursorPosition);

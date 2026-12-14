@@ -207,7 +207,7 @@ void CommandManager::deleteColumnInTable(TreeItem *block, int col)
 bool CommandManager::joinNextParagraph(TreeItem *block, const QString &text)
 {
     auto stack = currentUndoStack();
-    if (!stack || !block || block->type() != MDOptions::ElementType::Paragraph) {
+    if (!stack || !block || !block->parent() || block->type() != MDOptions::ElementType::Paragraph) {
         return false;
     }
     using Type = MDOptions::ElementType;
@@ -230,9 +230,23 @@ bool CommandManager::joinNextParagraph(TreeItem *block, const QString &text)
         return false;
     }
 
+    const auto joined = text + getBlockText(next);
+    // Both sides of the undo step must fit in the existing paragraph node.
+    const auto fitsParagraph = [block](const QString &markdown) {
+        const auto parsed = TreeItem::fromMarkdown(markdown, block->doc());
+        const bool valid = parsed.size() == 1 && parsed.first()->type() == Type::Paragraph;
+        qDeleteAll(parsed);
+        return valid;
+    };
+    if (!fitsParagraph(text) || !fitsParagraph(joined)) {
+        return false;
+    }
+
     const int pos = text.size();
     stack->beginMacro(QString());
-    editText(block, text, text + getBlockText(next), pos, pos);
+    auto edit = new EditTextCommand(block, text, joined, pos, pos, m_model);
+    edit->setCommitImmediately(true);
+    pushCommand(edit);
     removeBlocks({next});
     stack->endMacro();
     m_model->requestFocus(block, pos);

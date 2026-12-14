@@ -21,6 +21,7 @@ public:
 
     void undo() override;
     void redo() override;
+    void setCommitImmediately(bool enabled);
 
 private:
     MDTreeModel *m_model;
@@ -30,6 +31,7 @@ private:
     int m_oldCursorPosition;
     int m_newCursorPosition;
     bool m_isFirstTime;
+    bool m_commitImmediately = false;
 };
 
 #endif // EDITTEXT_H
