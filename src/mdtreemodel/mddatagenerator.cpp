@@ -3,6 +3,7 @@
 
 #include "mddatagenerator.h"
 #include "mdoptions/mdoptions.h"
+#include <QDir>
 #include <QImageReader>
 #include <QRegularExpression>
 #include <QUrl>
@@ -50,6 +51,30 @@ QString capImageWidth(const QString &html)
     result += QStringView(html).mid(last);
     return result;
 }
+
+// md4qt turns image paths that exist on disk into bare absolute paths. QML resolves those
+// against its qrc base URL and cannot load them, so turn them into file URLs.
+QString imagePathsToFileUrls(const QString &html)
+{
+    static const QRegularExpression srcRe(u"<img\\b[^>]*\\bsrc=\"([^\"]*)\""_s);
+
+    QString result;
+    qsizetype last = 0;
+    auto it = srcRe.globalMatch(html);
+    while (it.hasNext()) {
+        const auto match = it.next();
+        const QString src = match.captured(1);
+        if (!QDir::isAbsolutePath(src)) {
+            continue;
+        }
+
+        result += QStringView(html).mid(last, match.capturedStart(1) - last);
+        result += QUrl::fromLocalFile(src).toString();
+        last = match.capturedEnd(1);
+    }
+    result += QStringView(html).mid(last);
+    return result;
+}
 }
 
 void applyIntermediateData(QSharedPointer<MD::Document> to, QSharedPointer<MD::Document> from)
@@ -75,7 +100,7 @@ QString toHtml(const QSharedPointer<MD::Item> &item, QSharedPointer<MD::Document
     doc->appendItem(item);
     applyIntermediateData(doc, fullDoc);
 
-    return capImageWidth(MD::toHtml(doc, false, {}, false));
+    return capImageWidth(imagePathsToFileUrls(MD::toHtml(doc, false, {}, false)));
 }
 
 QString toMd(const QSharedPointer<MD::Item> &item)
