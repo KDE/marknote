@@ -16,6 +16,28 @@ class RichDocumentHandlerTest : public QObject
     Q_OBJECT
 
 private Q_SLOTS:
+    void testJoinCheckedItem()
+    {
+        MDTreeModel model;
+        CommandManager commands;
+        commands.setModel(&model);
+        auto root = model.rootItem();
+        model.insertItems(root, 0, TreeItem::fromMarkdown(u"- [x] first\n- [ ] second"_s, root->doc()));
+        auto list = root->child(0);
+        QCOMPARE(list->childCount(), 2);
+        auto first = list->child(0)->child(0);
+        QVERIFY(commands.joinNextParagraph(first, u"first"_s));
+        QCOMPARE(list->childCount(), 1);
+        QCOMPARE(first->data().value(u"md"_s).toString(), u"firstsecond"_s);
+        QVERIFY(first->parent()->data().value(u"isChecked"_s).toBool());
+        QCOMPARE(model.focusedBlockCursorPos(), 5);
+        commands.undo();
+        QCOMPARE(list->childCount(), 2);
+        QCOMPARE(first->data().value(u"md"_s).toString(), u"first"_s);
+        commands.redo();
+        QCOMPARE(list->childCount(), 1);
+    }
+
     void testSaveBeforeLoadFinishedKeepsFile()
     {
         QTemporaryDir dir;
