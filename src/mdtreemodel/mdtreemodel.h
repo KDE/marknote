@@ -71,6 +71,7 @@ public:
     QList<TreeItem *> takeItems(TreeItem *parent, int row, int count);
     void updateListNumbers(TreeItem *list, bool reset = false);
 
+    Q_INVOKABLE void focusDocumentEnd();
     Q_INVOKABLE void requestFocus(TreeItem *block, int cursorPos = -1);
     Q_INVOKABLE void requestFocusOnTable(TreeItem *block, int row, int column, int cursorPos = -1);
     Q_INVOKABLE void setFocusedBlock(TreeItem *block, int cursorPos);

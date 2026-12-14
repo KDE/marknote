@@ -296,6 +296,14 @@ Item {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 synchronousDrag: true
+                TapHandler {
+                    onTapped: point => {
+                        const last = blockListView.itemAtIndex(blockListView.count - 1);
+                        if (last && point.position.y + blockListView.contentY >= last.y + last.height) {
+                            root.richDocumentHandler.treeModel.focusDocumentEnd();
+                        }
+                    }
+                }
                 bottomMargin: parent.height / 2.0
 
                 flickableDirection: Flickable.VerticalFlick
