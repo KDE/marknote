@@ -297,6 +297,19 @@ Item {
                 Layout.fillHeight: true
                 synchronousDrag: true
                 bottomMargin: parent.height / 2.0
+
+                // The view fills the editor so the space beside the text scrolls too.
+                // Lay the text out in a column inside it instead.
+                flickableDirection: Flickable.VerticalFlick
+                readonly property real startSpace: Kirigami.Units.largeSpacing * 3 + verticalScrollBar.width
+                readonly property real columnWidth: Math.min(blockScrollView.maxColumnWidth, blockScrollView.width - startSpace) - (blockScrollView.width - width)
+                readonly property real freeSpace: width - startSpace - columnWidth
+                contentWidth: columnWidth
+                leftMargin: blockScrollView.mirrored
+                    ? (blockScrollView.alignRight ? 0 : freeSpace / 2)
+                    : startSpace + (blockScrollView.alignRight ? freeSpace : freeSpace / 2)
+                rightMargin: width - columnWidth - leftMargin
+                contentX: -leftMargin
             }
             Layout.fillWidth: true
             ScrollBar.vertical: ScrollBar {
@@ -306,31 +319,12 @@ Item {
                 Layout.alignment: Qt.AlignRight
                 Layout.fillHeight: true
             }
-            Layout.leftMargin: Kirigami.Units.largeSpacing * 3 + verticalScrollBar.width
-            Layout.rightMargin:  {
-                    if (root.tocPinned) {
-                        if ((parent.width - Layout.maximumWidth - Kirigami.Units.largeSpacing * 4) * 0.5 > Kirigami.Units.gridUnit * 14.5) {
-                            return Kirigami.Units.largeSpacing
-                        } else {
-                            return Kirigami.Units.gridUnit * 14.5
-                        }
-                    } else {
-                        Kirigami.Units.largeSpacing
-                    }
-                }
+            readonly property real maxColumnWidth: Config.fullWidth ? Infinity : Kirigami.Units.gridUnit * Config.textWidth
+            readonly property bool alignRight: root.tocPinned
+                && (parent.width - maxColumnWidth - Kirigami.Units.largeSpacing * 4) * 0.5 <= Kirigami.Units.gridUnit * 14.5
+            Layout.rightMargin: alignRight ? Kirigami.Units.gridUnit * 14.5 : Kirigami.Units.largeSpacing
             Layout.topMargin: Kirigami.Units.largeSpacing
             Layout.bottomMargin: Kirigami.Units.largeSpacing
-            Layout.maximumWidth: Config.fullWidth ? Infinity : Kirigami.Units.gridUnit * Config.textWidth
-            Layout.alignment: { if (root.tocPinned) {
-                                    if ((parent.width - Layout.maximumWidth - Kirigami.Units.largeSpacing * 3 - Kirigami.Units.largeSpacing) * 0.5 > Kirigami.Units.gridUnit * 14.5 ) {
-                                        Qt.AlignCenter
-                                    } else {
-                                        Qt.AlignRight
-                                    }
-                                } else {
-                                    Qt.AlignCenter
-                                }
-                            }
 
         }
     }

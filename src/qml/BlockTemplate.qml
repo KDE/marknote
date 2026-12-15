@@ -18,7 +18,7 @@ Rectangle {
     property int topMargin: 0
     property int bottomMargin: 0
 
-    implicitWidth: ListView.view ? ListView.view.width : 0
+    implicitWidth: ListView.view ? (ListView.view.columnWidth ?? ListView.view.width) : 0
     implicitHeight: row.implicitHeight + root.topMargin + root.bottomMargin
 
     property var delegateModel: ListView.view ? ListView.view.model : null
