@@ -298,8 +298,6 @@ Item {
                 synchronousDrag: true
                 bottomMargin: parent.height / 2.0
 
-                // The view fills the editor so the space beside the text scrolls too.
-                // Lay the text out in a column inside it instead.
                 flickableDirection: Flickable.VerticalFlick
                 readonly property real startSpace: Kirigami.Units.largeSpacing * 3 + verticalScrollBar.width
                 readonly property real columnWidth: Math.min(blockScrollView.maxColumnWidth, blockScrollView.width - startSpace) - (blockScrollView.width - width)
