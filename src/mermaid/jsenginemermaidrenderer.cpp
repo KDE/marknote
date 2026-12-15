@@ -326,7 +326,6 @@ MermaidRenderResult JsEngineMermaidRenderer::renderSync(const MermaidRenderReque
     QEventLoop loop;
     renderAsync(request, [&syncResult, &loop](const MermaidRenderResult &res) {
         syncResult = res;
-        // A fast rejection can finish before exec() starts processing events.
         QMetaObject::invokeMethod(&loop, &QEventLoop::quit, Qt::QueuedConnection);
     });
     loop.exec();
