@@ -145,6 +145,7 @@ private:
     QString m_color;
 
     void updateTotalNotesCount();
+    void reloadFileSystemModel();
 
     int m_totalNotesCount = 0;
     int m_totalFoldersCount = 0;

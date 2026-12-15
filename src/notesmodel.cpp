@@ -337,6 +337,38 @@ void NotesModel::copyWholeNote(const QUrl &path)
     QGuiApplication::clipboard()->setMimeData(mime);
 }
 
+void NotesModel::reloadFileSystemModel()
+{
+    auto *oldFsModel = m_fsModel;
+    auto *newFsModel = new QFileSystemModel(this);
+    newFsModel->setFilter(oldFsModel->filter());
+    newFsModel->setNameFilters(oldFsModel->nameFilters());
+    newFsModel->setNameFilterDisables(oldFsModel->nameFilterDisables());
+
+    connect(newFsModel, &QFileSystemModel::directoryLoaded, this, [this](const QString &path) {
+        if (QDir::cleanPath(path) == QDir::cleanPath(m_path)) {
+            auto newRoot = m_fsModel->index(m_path);
+            if (newRoot != m_rootIndex) {
+                beginResetModel();
+                m_rootIndex = newRoot;
+                endResetModel();
+                Q_EMIT rootIndexChanged();
+            }
+            updateTotalNotesCount();
+        }
+    });
+
+    oldFsModel->disconnect(this);
+    const QModelIndex newRoot = newFsModel->setRootPath(m_path);
+    m_fsModel = newFsModel;
+    m_rootIndex = newRoot;
+    setSourceModel(m_fsModel);
+    oldFsModel->deleteLater();
+
+    Q_EMIT rootIndexChanged();
+    updateTotalNotesCount();
+}
+
 bool NotesModel::moveEntry(const QUrl &source, const QUrl &destination)
 {
     QFileInfo sourceInfo(source.toLocalFile());
@@ -360,9 +392,10 @@ bool NotesModel::moveEntry(const QUrl &source, const QUrl &destination)
     bool success = QFile::rename(srcPath, newPath);
     if (!success) {
         Q_EMIT errorOccurred(i18nc("@info:status", "Failed to move file."));
-    }
-    updateTotalNotesCount();
 
+    } else {
+        reloadFileSystemModel();
+    }
     return success;
 }
 
