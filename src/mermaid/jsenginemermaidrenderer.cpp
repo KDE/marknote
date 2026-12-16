@@ -12,6 +12,7 @@
 #include <QMutex>
 #include <QMutexLocker>
 #include <QRegularExpression>
+#include <QtMath>
 
 using namespace Qt::StringLiterals;
 
@@ -167,25 +168,6 @@ public Q_SLOTS:
             }
         )");
         m_engine->evaluate(polyfills, u"polyfills.js"_s);
-
-        static QString s_script;
-        if (s_script.isEmpty()) {
-            QFile file(u":/org/kde/marknote/mermaid/pele_bundle.js"_s);
-            if (file.open(QIODevice::ReadOnly)) {
-                s_script = QString::fromUtf8(file.readAll());
-                file.close();
-            }
-        }
-
-        if (!s_script.isEmpty()) {
-            ScopedUsedBeforeDeclaredFilter suppressBundleWarnings;
-            QJSValue evalRes = m_engine->evaluate(s_script, u"pele_bundle.js"_s);
-            if (evalRes.isError()) {
-                m_initError = evalRes.toString();
-            }
-        } else {
-            m_initError = u"Failed to open pele_bundle.js resource"_s;
-        }
     }
 
     MermaidRenderResult doRender(const MermaidRenderRequest &request)
@@ -201,6 +183,7 @@ public Q_SLOTS:
         if (!m_engine) {
             init();
         }
+        ensurePeleLoaded();
 
         if (!m_initError.isEmpty()) {
             result.errorString = m_initError;
@@ -227,7 +210,8 @@ public Q_SLOTS:
         if (code.contains(u"$$"_s)) {
             ensureMathJaxLoaded();
         }
-        // Work around upstream Pele 1.13.0 radar-beta parser bug where in-body 'title' is omitted from grammar
+        // Work around upstream Pele 1.13.0 radar-beta parser bug where in-body
+        // 'title' is omitted from grammar
         if (code.contains(u"radar-beta"_s) && !code.trimmed().startsWith(u"---"_s)) {
             static const QRegularExpression radarTitleRegex(u"(?:\\A|\\n)[\\t ]*title[\\t ]+([^\\n\\r]+)"_s);
             auto match = radarTitleRegex.match(code);
@@ -256,7 +240,113 @@ public Q_SLOTS:
         return result;
     }
 
+    MermaidRenderResult doRenderMath(const QString &latex, qreal fontSize, const QString &textColor)
+    {
+        MermaidRenderResult result;
+
+        const QString trimmed = latex.trimmed();
+        if (trimmed.isEmpty()) {
+            result.errorString = u"Empty LaTeX expression."_s;
+            result.success = false;
+            return result;
+        }
+
+        if (trimmed.size() > 32768) {
+            result.errorString = u"LaTeX input exceeds 32KB limit."_s;
+            result.success = false;
+            return result;
+        }
+
+        if (!m_engine) {
+            init();
+        }
+
+        if (!m_initError.isEmpty()) {
+            result.errorString = m_initError;
+            result.success = false;
+            return result;
+        }
+
+        ensureMathJaxLoaded();
+
+        QJSValue renderTexFn = m_engine->globalObject().property(u"renderTexToSvg"_s);
+        if (!renderTexFn.isCallable()) {
+            result.errorString = u"MathJax renderer is unavailable."_s;
+            result.success = false;
+            return result;
+        }
+
+        QString expr = trimmed;
+        if (!expr.startsWith(u"\\displaystyle"_s) && !expr.startsWith(u"\\textstyle"_s) && !expr.startsWith(u"\\begin{"_s)) {
+            expr = u"\\displaystyle "_s + expr;
+        }
+
+        const qreal effectiveFontSize = fontSize > 0 ? fontSize * 1.4 : 16.0;
+        QJSValue res = renderTexFn.call(QJSValueList() << expr << effectiveFontSize);
+        if (res.isError() || res.isNull() || res.isUndefined()) {
+            result.errorString = res.isError() ? res.toString() : u"Failed to render LaTeX expression."_s;
+            result.success = false;
+            m_engine->collectGarbage();
+            return result;
+        }
+
+        const qreal rawW = res.property(u"width"_s).toNumber();
+        const qreal rawH = res.property(u"height"_s).toNumber();
+        const QString gContent = res.property(u"svg"_s).toString();
+        if (gContent.isEmpty() || rawW <= 0 || rawH <= 0) {
+            result.errorString = u"MathJax produced empty SVG output."_s;
+            result.success = false;
+            m_engine->collectGarbage();
+            return result;
+        }
+
+        constexpr qreal pad = 6.0;
+        const qreal totalW = rawW + pad * 2.0;
+        const qreal totalH = rawH + pad * 2.0;
+        const QString safeColor = textColor.isEmpty() ? u"#000000"_s : textColor;
+
+        result.svg =
+            u"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"%1\" height=\"%2\" "
+            u"viewBox=\"0 0 %1 %2\">"
+            u"<g transform=\"translate(%3, %3)\" color=\"%4\" fill=\"%4\" stroke=\"%4\">%5</g></svg>"_s.arg(totalW)
+                .arg(totalH)
+                .arg(pad)
+                .arg(safeColor, gContent);
+        result.naturalSize = QSize(qMax(1, qCeil(totalW)), qMax(1, qCeil(totalH)));
+        result.success = true;
+
+        m_engine->collectGarbage();
+        return result;
+    }
+
 private:
+    void ensurePeleLoaded()
+    {
+        if (m_peleLoaded || !m_engine) {
+            return;
+        }
+        m_peleLoaded = true;
+
+        static QString s_script;
+        if (s_script.isEmpty()) {
+            QFile file(u":/org/kde/marknote/mermaid/pele_bundle.js"_s);
+            if (file.open(QIODevice::ReadOnly)) {
+                s_script = QString::fromUtf8(file.readAll());
+                file.close();
+            }
+        }
+
+        if (!s_script.isEmpty()) {
+            ScopedUsedBeforeDeclaredFilter suppressBundleWarnings;
+            QJSValue evalRes = m_engine->evaluate(s_script, u"pele_bundle.js"_s);
+            if (evalRes.isError()) {
+                m_initError = evalRes.toString();
+            }
+        } else {
+            m_initError = u"Failed to open pele_bundle.js resource"_s;
+        }
+    }
+
     void ensureMathJaxLoaded()
     {
         if (m_mathJaxLoaded || !m_engine) {
@@ -282,6 +372,7 @@ private:
     QJSEngine *m_engine = nullptr;
     NativeMeasurer *m_measurer = nullptr;
     QString m_initError;
+    bool m_peleLoaded = false;
     bool m_mathJaxLoaded = false;
 };
 
@@ -327,6 +418,28 @@ MermaidRenderResult JsEngineMermaidRenderer::renderSync(const MermaidRenderReque
     renderAsync(request, [&syncResult, &loop](const MermaidRenderResult &res) {
         syncResult = res;
         QMetaObject::invokeMethod(&loop, &QEventLoop::quit, Qt::QueuedConnection);
+    });
+    loop.exec();
+    return syncResult;
+}
+
+void JsEngineMermaidRenderer::renderMathAsync(const QString &latex, qreal fontSize, const QString &textColor, RenderCallback callback)
+{
+    QMetaObject::invokeMethod(m_worker, [this, latex, fontSize, textColor, callback]() {
+        MermaidRenderResult result = m_worker->doRenderMath(latex, fontSize, textColor);
+        if (callback) {
+            callback(result);
+        }
+    });
+}
+
+MermaidRenderResult JsEngineMermaidRenderer::renderMathSync(const QString &latex, qreal fontSize, const QString &textColor)
+{
+    MermaidRenderResult syncResult;
+    QEventLoop loop;
+    renderMathAsync(latex, fontSize, textColor, [&syncResult, &loop](const MermaidRenderResult &res) {
+        syncResult = res;
+        loop.quit();
     });
     loop.exec();
     return syncResult;

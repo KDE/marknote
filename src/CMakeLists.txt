@@ -21,6 +21,7 @@ target_include_directories(marknote_static PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/mdtreemodel
     ${CMAKE_CURRENT_SOURCE_DIR}/commands
     ${CMAKE_CURRENT_SOURCE_DIR}/mdinlineparser
+    ${CMAKE_CURRENT_SOURCE_DIR}/math
     ${CMAKE_CURRENT_SOURCE_DIR}/mermaid
     ${CMAKE_CURRENT_SOURCE_DIR}/mdsyntaxhighlighters
 )
@@ -77,6 +78,7 @@ ecm_add_qml_module(marknote_static
         qml/BlockListItem.qml
         qml/BlockHorizontalLine.qml
         qml/BlockCode.qml
+        qml/BlockMath.qml
         qml/BlockTable.qml
         qml/BlockText.qml
         qml/BlockTableCell.qml
@@ -98,6 +100,7 @@ ecm_add_qml_module(marknote_static
         emojiermodel.h emojiermodel.cpp
         emojierproxymodel.h emojierproxymodel.cpp
         commandbarhelper.cpp commandbarhelper.h
+        math/mathhelper.h math/mathhelper.cpp
         mermaid/mermaidrenderer.h
         mermaid/jsenginemermaidrenderer.h mermaid/jsenginemermaidrenderer.cpp
         mermaid/mermaidcssflattener.h mermaid/mermaidcssflattener.cpp
@@ -116,6 +119,7 @@ ecm_add_qml_module(marknote_static
         commands/edittext.h commands/edittext.cpp
         commands/editcelltext.h commands/editcelltext.cpp
         commands/editcode.h commands/editcode.cpp
+        commands/editmath.h commands/editmath.cpp
         commands/parseblock.h commands/parseblock.cpp
         commands/splitblock.h commands/splitblock.cpp
         commands/splitlistitem.h commands/splitlistitem.cpp
@@ -127,6 +131,7 @@ ecm_add_qml_module(marknote_static
         commands/transformtoblockquote.h commands/transformtoblockquote.cpp
         commands/transformtolist.h commands/transformtolist.cpp
         commands/transformtochecklist.h commands/transformtochecklist.cpp
+        commands/transformtomath.h commands/transformtomath.cpp
         commands/togglecheckboxcommand.h commands/togglecheckboxcommand.cpp
         commands/changelisttypecommand.h commands/changelisttypecommand.cpp
         commands/moveblockcommand.h commands/moveblockcommand.cpp

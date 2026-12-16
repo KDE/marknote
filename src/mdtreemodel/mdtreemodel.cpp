@@ -28,8 +28,8 @@ MDTreeModel::MDTreeModel(QObject *parent)
         }
     });
 
-    // TODO: Delete all blocks and then undo it. You will now see an extra paragraph which shouldn't
-    // have been there after undoing.
+    // TODO: Delete all blocks and then undo it. You will now see an extra
+    // paragraph which shouldn't have been there after undoing.
     connect(
         this,
         &MDTreeModel::modelEmpty,
@@ -235,6 +235,17 @@ void MDTreeModel::setItemCode(TreeItem *block, const QString &code, const QStrin
         return;
     }
     block->setCode(code, lang);
+    if (block->parent()) {
+        childModified(block->parent(), block->row(), block->row());
+    }
+}
+
+void MDTreeModel::setItemMath(TreeItem *block, const QString &expr)
+{
+    if (!block || block->type() != MDOptions::ElementType::Math) {
+        return;
+    }
+    block->setMath(expr);
     if (block->parent()) {
         childModified(block->parent(), block->row(), block->row());
     }

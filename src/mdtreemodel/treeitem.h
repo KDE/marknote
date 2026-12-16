@@ -67,6 +67,7 @@ public:
     void clearUnparsedTableMarkdown();
 
     void setCode(const QString &text, const QString &lang);
+    void setMath(const QString &expr);
     void setTableCellMarkdown(int row, int col, const QString &markdown);
 
     void insertRowInTable(int row, QSharedPointer<MD::TableRow> rowToInsert = nullptr, const QList<QString> &unparsedMdRow = {});

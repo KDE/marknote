@@ -60,7 +60,7 @@ MermaidRenderContext resolveContextOnGuiThread(bool isDark)
     return ctx;
 }
 
-QImage renderSvgToImage(const QString &flatSvg, const QSize &naturalSize, QString &errorString)
+QImage renderSvgToImage(const QString &flatSvg, const QSize &naturalSize, QString &errorString, qreal dpr = 1.0)
 {
     QByteArray svgData = flatSvg.toUtf8();
     QSvgRenderer renderer(svgData);
@@ -74,13 +74,14 @@ QImage renderSvgToImage(const QString &flatSvg, const QSize &naturalSize, QStrin
         size = naturalSize.isValid() ? naturalSize : QSize(400, 300);
     }
 
-    QImage img(size, QImage::Format_ARGB32_Premultiplied);
+    QImage img(size * dpr, QImage::Format_ARGB32_Premultiplied);
+    img.setDevicePixelRatio(dpr);
     img.fill(Qt::transparent);
 
     QPainter painter(&img);
     painter.setRenderHint(QPainter::Antialiasing);
     painter.setRenderHint(QPainter::SmoothPixmapTransform);
-    renderer.render(&painter);
+    renderer.render(&painter, QRectF(QPointF(0, 0), QSizeF(size)));
     painter.end();
 
     return img;
@@ -131,21 +132,23 @@ void MermaidImageResponse::startJob()
     }
 
     const QStringList parts = m_id.split(QLatin1Char('_'));
-    if (parts.isEmpty()) {
+    const bool isMath = !parts.isEmpty() && parts.at(0) == u"math"_s;
+    if (parts.isEmpty() || (isMath && parts.size() < 2)) {
         {
             QMutexLocker locker(&m_state->mutex);
-            m_state->errorString = u"Invalid diagram image ID format"_s;
+            m_state->errorString = isMath ? u"Invalid math image ID format"_s : u"Invalid diagram image ID format"_s;
         }
         QMetaObject::invokeMethod(this, &QQuickImageResponse::finished, Qt::QueuedConnection);
         return;
     }
 
-    const QString hash = parts.at(0);
-    const bool isDark = (parts.value(1) == u"1"_s);
+    const QString hash = isMath ? parts.at(1) : parts.at(0);
+    const bool isDark = !isMath && (parts.value(1) == u"1"_s);
+    const qreal dpr = isMath ? 2.0 : 1.0;
 
     if (auto cached = MermaidSvgCache::instance()->get(m_id)) {
         QString err;
-        QImage img = renderSvgToImage(cached->flatSvg, cached->naturalSize, err);
+        QImage img = renderSvgToImage(cached->flatSvg, cached->naturalSize, err, dpr);
         {
             QMutexLocker locker(&m_state->mutex);
             m_state->image = img;
@@ -159,28 +162,21 @@ void MermaidImageResponse::startJob()
     if (code.isEmpty()) {
         {
             QMutexLocker locker(&m_state->mutex);
-            m_state->errorString = u"Diagram source not found for hash"_s;
+            m_state->errorString = isMath ? u"LaTeX expression not found for hash"_s : u"Diagram source not found for hash"_s;
         }
         QMetaObject::invokeMethod(this, &QQuickImageResponse::finished, Qt::QueuedConnection);
         return;
     }
 
     MermaidRenderContext ctx = MermaidImageProvider::getRenderContext(m_id);
-    if (ctx.variables.isEmpty()) {
+    if (!isMath && ctx.variables.isEmpty()) {
         ctx = resolveContextOnGuiThread(isDark);
     }
-
-    MermaidRenderRequest req;
-    req.code = code;
-    req.isDarkMode = isDark;
-    req.fontFamily = ctx.fontFamily;
-    req.fontSize = ctx.fontSize;
-    req.colorOverrides = ctx.variables;
 
     const auto state = m_state;
     MermaidImageResponse *rawThis = this;
 
-    JsEngineMermaidRenderer::instance()->renderAsync(req, [rawThis, state, vars = std::move(ctx.variables), id = m_id](const MermaidRenderResult &result) {
+    auto onRendered = [rawThis, state, isMath, dpr, vars = ctx.variables, id = m_id](const MermaidRenderResult &result) {
         {
             QMutexLocker locker(&state->mutex);
             if (state->cancelled) {
@@ -200,11 +196,11 @@ void MermaidImageResponse::startJob()
             return;
         }
 
-        const QString flatSvg = MermaidCssFlattener::flattenSvgResolved(result.svg, vars);
+        const QString flatSvg = isMath ? MermaidCssFlattener::flattenSvg(result.svg, {}, false) : MermaidCssFlattener::flattenSvgResolved(result.svg, vars);
         MermaidSvgCache::instance()->insert(id, flatSvg, result.naturalSize);
 
         QString err;
-        QImage img = renderSvgToImage(flatSvg, result.naturalSize, err);
+        QImage img = renderSvgToImage(flatSvg, result.naturalSize, err, dpr);
 
         QMutexLocker locker(&state->mutex);
         state->image = img;
@@ -212,7 +208,21 @@ void MermaidImageResponse::startJob()
         if (!state->destroyed) {
             QMetaObject::invokeMethod(rawThis, &QQuickImageResponse::finished, Qt::QueuedConnection);
         }
-    });
+    };
+
+    if (isMath) {
+        JsEngineMermaidRenderer::instance()->renderMathAsync(code, ctx.fontSize, ctx.textColor, std::move(onRendered));
+        return;
+    }
+
+    MermaidRenderRequest req;
+    req.code = code;
+    req.isDarkMode = isDark;
+    req.fontFamily = ctx.fontFamily;
+    req.fontSize = ctx.fontSize;
+    req.colorOverrides = ctx.variables;
+
+    JsEngineMermaidRenderer::instance()->renderAsync(req, std::move(onRendered));
 }
 
 MermaidImageProvider::MermaidImageProvider()

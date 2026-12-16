@@ -443,6 +443,14 @@ QSharedPointer<MD::Item> TreeItem::createMDItem(MDOptions::ElementType type, con
     case MDOptions::ElementType::HorizontalLine: {
         return QSharedPointer<MD::HorizontalLine>::create();
     }
+    case MDOptions::ElementType::Math: {
+        auto paragraph = QSharedPointer<MD::Paragraph>::create();
+        auto math = QSharedPointer<MD::Math>::create();
+        math->setInline(false);
+        math->setExpr(text);
+        paragraph->appendItem(math);
+        return paragraph;
+    }
     default: {
         return createMDItem(MDOptions::ElementType::Paragraph, text);
     }
@@ -551,6 +559,30 @@ void TreeItem::setCode(const QString &text, const QString &lang)
     codeItem->setText(text);
     codeItem->setSyntax(lang);
     Q_EMIT dataChanged();
+}
+
+void TreeItem::setMath(const QString &expr)
+{
+    if (!m_item || m_item->type() != MD::ItemType::Paragraph) {
+        return;
+    }
+
+    auto paragraph = m_item.dynamicCast<MD::Paragraph>();
+    if (!paragraph) {
+        return;
+    }
+
+    for (const auto &child : paragraph->items()) {
+        if (child->type() == MD::ItemType::Math) {
+            if (auto mathItem = child.dynamicCast<MD::Math>()) {
+                mathItem->setInline(false);
+                mathItem->setExpr(expr);
+                m_unparsedMd.clear();
+                Q_EMIT dataChanged();
+                return;
+            }
+        }
+    }
 }
 
 void TreeItem::setTableCellMarkdown(int row, int col, const QString &markdown)

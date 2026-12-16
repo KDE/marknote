@@ -41,6 +41,7 @@ public:
                               int newCursorPosition,
                               const QString &oldLanguage,
                               const QString &newLanguage);
+    Q_INVOKABLE void editMath(TreeItem *block, const QString &oldExpr, const QString &newExpr, int oldCursorPosition, int newCursorPosition);
     Q_INVOKABLE void
     editTableCellText(TreeItem *block, int row, int column, const QString &oldText, const QString &newText, int oldCursorPosition, int newCursorPosition);
     Q_INVOKABLE void parseBlock(TreeItem *block, const QString &text);
@@ -59,6 +60,7 @@ public:
     Q_INVOKABLE void transformToBlockquote(TreeItem *block, int level, const QString &text);
     Q_INVOKABLE void transformToList(TreeItem *block, bool isOrdered, int startNumber, const QString &text);
     Q_INVOKABLE void transformToChecklist(TreeItem *block, bool isChecked, const QString &text);
+    Q_INVOKABLE void transformToMath(TreeItem *block, const QString &expr = QString());
     Q_INVOKABLE void toggleCheckbox(TreeItem *block);
     Q_INVOKABLE void splitListItem(TreeItem *block, const QString &text, int splitIndex);
     Q_INVOKABLE void changeListType(TreeItem *block, int listType);
@@ -77,7 +79,7 @@ public:
     Q_INVOKABLE bool saveFile(const QUrl &fileUrl);
 
     Q_INVOKABLE void moveToPreviousBlock(TreeItem *block, const QString &currentText, int cursorPosition);
-    Q_INVOKABLE void moveToNextBlock(TreeItem *block, const QString &currentText, int cursorPosition);
+    Q_INVOKABLE void moveToNextBlock(TreeItem *block, const QString &currentText, int cursorPosition, bool createParagraphBelow = false);
     Q_INVOKABLE void moveToPreviousBlockEnd(TreeItem *block);
 
     Q_INVOKABLE void moveToLeftTableCell(TreeItem *block, int row, int column);

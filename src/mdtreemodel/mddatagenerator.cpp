@@ -16,7 +16,8 @@ namespace
 {
 constexpr int maxImageWidth = 512;
 
-// Qt rich text stretches wide images to the full width of the text. Cap their size and keep the aspect ratio.
+// Qt rich text stretches wide images to the full width of the text. Cap their
+// size and keep the aspect ratio.
 QString capImageWidth(const QString &html)
 {
     static const QRegularExpression imgRe(u"<img\\b[^>]*>"_s);
@@ -51,7 +52,6 @@ QString capImageWidth(const QString &html)
     result += QStringView(html).mid(last);
     return result;
 }
-
 // md4qt turns image paths that exist on disk into bare absolute paths. QML resolves those
 // against its qrc base URL and cannot load them, so turn them into file URLs.
 QString imagePathsToFileUrls(const QString &html)
@@ -75,7 +75,7 @@ QString imagePathsToFileUrls(const QString &html)
     result += QStringView(html).mid(last);
     return result;
 }
-}
+} // namespace
 
 void applyIntermediateData(QSharedPointer<MD::Document> to, QSharedPointer<MD::Document> from)
 {
@@ -138,6 +138,42 @@ QVariantMap fromHeading(const QSharedPointer<MD::Item> &item, QSharedPointer<MD:
 QVariantMap fromParagraph(const QSharedPointer<MD::Item> &item, QSharedPointer<MD::Document> fullDoc)
 {
     QVariantMap map;
+
+    if (const auto paragraph = item.dynamicCast<MD::Paragraph>()) {
+        QSharedPointer<MD::Math> displayMath;
+        bool onlyDisplayMath = true;
+
+        for (const auto &child : paragraph->items()) {
+            if (child->type() == MD::ItemType::Math) {
+                auto mathItem = child.dynamicCast<MD::Math>();
+                if (mathItem && !mathItem->isInline() && !displayMath) {
+                    displayMath = mathItem;
+                    continue;
+                }
+                onlyDisplayMath = false;
+                break;
+            }
+            if (child->type() == MD::ItemType::Text) {
+                auto textItem = child.dynamicCast<MD::Text>();
+                if (textItem && textItem->text().trimmed().isEmpty()) {
+                    continue;
+                }
+            }
+            if (child->type() == MD::ItemType::LineBreak) {
+                continue;
+            }
+            onlyDisplayMath = false;
+            break;
+        }
+
+        if (onlyDisplayMath && displayMath) {
+            map[u"type"_s] = QVariant::fromValue(MDOptions::ElementType::Math);
+            map[u"expr"_s] = displayMath->expr();
+            map[u"md"_s] = toMd(item);
+            return map;
+        }
+    }
+
     map[u"type"_s] = QVariant::fromValue(MDOptions::ElementType::Paragraph);
     map[u"html"_s] = toHtml(item, fullDoc);
     map[u"md"_s] = toMd(item);
@@ -271,4 +307,4 @@ QVariantMap fromHorizontalLine(const QSharedPointer<MD::Item> &item)
     map[u"type"_s] = QVariant::fromValue(MDOptions::ElementType::HorizontalLine);
     return map;
 }
-};
+}; // namespace MDDataGenerator

@@ -169,6 +169,7 @@ int main(int argc, char *argv[])
     KLocalization::setupLocalizedContext(&engine);
     JsEngineMermaidRenderer::instance();
     engine.addImageProvider(u"mermaid"_s, new MermaidImageProvider());
+    engine.addImageProvider(u"math"_s, new MermaidImageProvider());
 
     qRegisterMetaType<Stroke>("Stroke");
     qmlRegisterUncreatableType<TreeItem>("org.kde.marknote", 1, 0, "TreeItem", u"TreeItem should not be created in QML"_s);

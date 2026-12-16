@@ -49,6 +49,11 @@ DelegateChooser {
         BlockTable { }
     }
 
+    DelegateChoice {
+        roleValue: MDOptions.ElementType.Math
+        BlockMath { }
+    }
+
     // Default choice
     DelegateChoice {
         Item {

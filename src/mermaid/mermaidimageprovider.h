@@ -16,6 +16,7 @@ struct MermaidRenderContext {
     QString fontFamily;
     qreal fontSize = 10.0;
     QHash<QString, QString> variables;
+    QString textColor = {};
 };
 
 class MermaidImageResponse : public QQuickImageResponse

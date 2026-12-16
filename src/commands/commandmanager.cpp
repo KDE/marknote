@@ -7,6 +7,7 @@
 #include "documenthandler.h"
 #include "editcelltext.h"
 #include "editcode.h"
+#include "editmath.h"
 #include "edittext.h"
 #include "indentlistitem.h"
 #include "insertcolumnintablecommand.h"
@@ -28,6 +29,7 @@
 #include "transformtoblockquote.h"
 #include "transformtochecklist.h"
 #include "transformtolist.h"
+#include "transformtomath.h"
 #include <QDesktopServices>
 #include <QQuickTextDocument>
 #include <QRegularExpression>
@@ -168,6 +170,11 @@ void CommandManager::editCode(TreeItem *block,
     pushCommand(new EditCodeCommand(block, oldText, newText, oldCursorPosition, newCursorPosition, oldLanguage, newLanguage, m_model));
 }
 
+void CommandManager::editMath(TreeItem *block, const QString &oldExpr, const QString &newExpr, int oldCursorPosition, int newCursorPosition)
+{
+    pushCommand(new EditMathCommand(block, oldExpr, newExpr, oldCursorPosition, newCursorPosition, m_model));
+}
+
 void CommandManager::editTableCellText(TreeItem *block,
                                        int row,
                                        int column,
@@ -279,6 +286,14 @@ void CommandManager::transformToList(TreeItem *block, bool isOrdered, int startN
 void CommandManager::transformToChecklist(TreeItem *block, bool isChecked, const QString &text)
 {
     pushCommand(new TransformToChecklistCommand(block, isChecked, text, m_model));
+}
+
+void CommandManager::transformToMath(TreeItem *block, const QString &expr)
+{
+    if (!block || !m_model) {
+        return;
+    }
+    pushCommand(new TransformToMathCommand(block, expr, m_model));
 }
 
 void CommandManager::toggleCheckbox(TreeItem *block)
@@ -501,7 +516,9 @@ QString CommandManager::getBlockText(TreeItem *block) const
     }
 
     const auto data = block->data();
-    if (data.contains(u"md"_s)) {
+    if (data.contains(u"expr"_s)) {
+        return data[u"expr"_s].value<QString>();
+    } else if (data.contains(u"md"_s)) {
         return data[u"md"_s].value<QString>();
     } else if (data.contains(u"text"_s)) {
         return data[u"text"_s].value<QString>();
@@ -547,11 +564,13 @@ void CommandManager::moveToPreviousBlock(TreeItem *block, const QString &current
     m_model->requestFocus(target, targetPos);
 }
 
-void CommandManager::moveToNextBlock(TreeItem *block, const QString &currentText, int cursorPosition)
+void CommandManager::moveToNextBlock(TreeItem *block, const QString &currentText, int cursorPosition, bool createParagraphBelow)
 {
     TreeItem *target = getNextSibling(block);
     if (!target) {
-        if (block && block->type() != MDOptions::ElementType::Table) {
+        if (createParagraphBelow) {
+            pushCommand(new InsertParagraphBelowCommand(block, QString(), m_model));
+        } else if (block && block->type() != MDOptions::ElementType::Table) {
             m_model->requestFocus(block, currentText.size());
         }
         return;

@@ -223,6 +223,16 @@ void RichDocumentHandler::collectMatches(TreeItem *item, int topLevelIndex, cons
                 pos += searchTerm.length();
             }
         }
+    } else if (type == MDOptions::ElementType::Math) {
+        const QVariantMap map = item->data();
+        const QString text = map.value(u"expr"_s).toString();
+        if (!text.isEmpty()) {
+            qsizetype pos = 0;
+            while ((pos = text.indexOf(searchTerm, pos, Qt::CaseInsensitive)) != -1) {
+                matches.append(RichSearchMatch{item, topLevelIndex, static_cast<int>(pos), static_cast<int>(searchTerm.length()), -1, -1});
+                pos += searchTerm.length();
+            }
+        }
     } else if (type == MDOptions::ElementType::Table) {
         const QVariantMap map = item->data();
         if (map.contains(u"mdData"_s)) {
