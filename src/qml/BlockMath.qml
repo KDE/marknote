@@ -53,9 +53,11 @@ BlockTemplate {
                 right: parent.right
                 top: parent.top
             }
-            implicitHeight: Math.max(Kirigami.Units.gridUnit * 4, previewColumn.implicitHeight + Kirigami.Units.largeSpacing * 2)
+            implicitHeight: Math.max(Kirigami.Units.gridUnit * 4, previewColumn.implicitHeight + (Config.renderedItemBackground ? Kirigami.Units.largeSpacing * 2 : 0 ))
 
             Rectangle {
+                visible: Config.renderedItemBackground
+
                 anchors.fill: parent
                 color: Qt.alpha(Kirigami.Theme.textColor, 0.06)
                 radius: Kirigami.Units.smallSpacing

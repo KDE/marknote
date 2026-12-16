@@ -61,6 +61,8 @@ BlockTemplate {
             implicitHeight: Math.max(Kirigami.Units.gridUnit * 6, diagramColumn.implicitHeight + Kirigami.Units.largeSpacing * 2)
 
             Rectangle {
+                visible: Config.renderedItemBackground
+
                 anchors.fill: parent
                 color: Qt.alpha(Kirigami.Theme.textColor, 0.1)
                 radius: Kirigami.Units.smallSpacing
