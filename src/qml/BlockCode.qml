@@ -405,6 +405,8 @@ BlockTemplate {
         RowLayout {
             id: buttonRow
 
+            visible: root.sourceVisible
+
             anchors {
                 right: parent.right
                 top: parent.top
