@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
-"PO-Revision-Date: 2026-12-02 18:02+0900\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"PO-Revision-Date: 2026-12-15 21:17+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -221,19 +221,19 @@ msgctxt "@info:status"
 msgid "Failed to rename note."
 msgstr "無法重新命名筆記。"
 
-#: notesmodel.cpp:346
+#: notesmodel.cpp:378
 #, kde-format
 msgctxt "@info:status"
 msgid "Invalid move operation."
 msgstr "無效移動操作。"
 
-#: notesmodel.cpp:354
+#: notesmodel.cpp:386
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot move a folder into itself."
 msgstr "無法將資料夾移動到自己當中。"
 
-#: notesmodel.cpp:362
+#: notesmodel.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to move file."
@@ -1389,7 +1389,7 @@ msgstr "字型大小："
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "在程式碼區塊裡顯示行號"
 
 #: settings/MarkNoteGeneralPage.qml:202
 #, kde-format

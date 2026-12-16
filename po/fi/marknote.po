@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-11-05 13:21+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -228,19 +228,19 @@ msgctxt "@info:status"
 msgid "Failed to rename note."
 msgstr "Tiedostoa ei voitu siirtää."
 
-#: notesmodel.cpp:346
+#: notesmodel.cpp:378
 #, kde-format
 msgctxt "@info:status"
 msgid "Invalid move operation."
 msgstr "Virheellinen siirtotoimenpide."
 
-#: notesmodel.cpp:354
+#: notesmodel.cpp:386
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot move a folder into itself."
 msgstr "Kansiota ei voi siirtää itseensä."
 
-#: notesmodel.cpp:362
+#: notesmodel.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to move file."

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:04+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -223,19 +223,19 @@ msgctxt "@info:status"
 msgid "Failed to rename note."
 msgstr "Poznámku sa nepodarilo premenovať."
 
-#: notesmodel.cpp:346
+#: notesmodel.cpp:378
 #, kde-format
 msgctxt "@info:status"
 msgid "Invalid move operation."
 msgstr "Neplatná operácia presunu."
 
-#: notesmodel.cpp:354
+#: notesmodel.cpp:386
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot move a folder into itself."
 msgstr "Priečinok nie je možné presunúť do seba samého."
 
-#: notesmodel.cpp:362
+#: notesmodel.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to move file."
