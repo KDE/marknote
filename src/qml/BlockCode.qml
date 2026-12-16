@@ -64,7 +64,7 @@ BlockTemplate {
                 visible: Config.renderedItemBackground
 
                 anchors.fill: parent
-                color: Qt.alpha(Kirigami.Theme.textColor, 0.1)
+                color: Qt.alpha(Kirigami.Theme.textColor, 0.06)
                 radius: Kirigami.Units.smallSpacing
             }
 
