@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-12 11:10+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -246,16 +246,28 @@ msgctxt "@info:status"
 msgid "Failed to move file."
 msgstr "Ha fallat en moure el fitxer."
 
-#: qml/BlockCode.qml:93
+#: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
 "Ha fallat la renderització del diagrama. Comproveu la sintaxi del Mermaid."
 
-#: qml/BlockCode.qml:472
+#: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "S'ha copiat al porta-retalls!"
+
+#: qml/BlockMath.qml:90
+#, fuzzy, kde-format
+#| msgid "Diagram rendering failed. Check Mermaid syntax."
+msgid "LaTeX rendering failed. Check equation syntax."
+msgstr ""
+"Ha fallat la renderització del diagrama. Comproveu la sintaxi del Mermaid."
+
+#: qml/BlockMath.qml:127
+#, kde-format
+msgid "Enter LaTeX equation…"
+msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -388,31 +400,42 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Diagrama de flux, seqüència o d'arquitectura"
 
 #: qml/components/SlashMenuPopup.qml:33
+#, fuzzy, kde-format
+#| msgid "Code Block"
+msgid "Math Block"
+msgstr "Bloc de codi"
+
+#: qml/components/SlashMenuPopup.qml:33
+#, kde-format
+msgid "LaTeX math equation block"
+msgstr ""
+
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Divider"
 msgstr "Divisor"
 
-#: qml/components/SlashMenuPopup.qml:33
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Horizontal dividing line"
 msgstr "Línia divisòria horitzontal"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Table"
 msgstr "Taula"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Tabular data grid"
 msgstr "Quadrícula tabular de dades"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Close menu"
 msgstr "Tanca el menú"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Dismiss this menu"
 msgstr "Descarta aquest menú"
@@ -1085,137 +1108,137 @@ msgstr "Fitxers d'imatge (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
 msgid "All files (*)"
 msgstr "Tots els fitxers (*)"
 
-#: qml/RichEditPage.qml:851
+#: qml/RichEditPage.qml:854
 #, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "Negreta"
 
-#: qml/RichEditPage.qml:873
+#: qml/RichEditPage.qml:876
 #, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "Cursiva"
 
-#: qml/RichEditPage.qml:890
+#: qml/RichEditPage.qml:893
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
 msgstr "Barrat"
 
-#: qml/RichEditPage.qml:910
+#: qml/RichEditPage.qml:913
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase List Level"
 msgstr "Incrementa el nivell de la llista"
 
-#: qml/RichEditPage.qml:924
+#: qml/RichEditPage.qml:927
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease List Level"
 msgstr "Disminueix el nivell de la llista"
 
-#: qml/RichEditPage.qml:967
+#: qml/RichEditPage.qml:970
 #, kde-format
 msgctxt "@action:button"
 msgid "Unordered list"
 msgstr "Llista sense ordenar"
 
-#: qml/RichEditPage.qml:986
+#: qml/RichEditPage.qml:989
 #, kde-format
 msgctxt "@action:button"
 msgid "Ordered list"
 msgstr "Llista ordenada"
 
-#: qml/RichEditPage.qml:1005
+#: qml/RichEditPage.qml:1008
 #, kde-format
 msgctxt "@action:button"
 msgid "Checklist"
 msgstr "Llista de comprovació"
 
-#: qml/RichEditPage.qml:1031
+#: qml/RichEditPage.qml:1034
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert link"
 msgstr "Insereix un enllaç"
 
-#: qml/RichEditPage.qml:1050
+#: qml/RichEditPage.qml:1053
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert note link"
 msgstr "Insereix un enllaç de nota"
 
-#: qml/RichEditPage.qml:1069
+#: qml/RichEditPage.qml:1072
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert image"
 msgstr "Insereix una imatge"
 
-#: qml/RichEditPage.qml:1086
+#: qml/RichEditPage.qml:1089
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert table"
 msgstr "Insereix una taula"
 
-#: qml/RichEditPage.qml:1103
+#: qml/RichEditPage.qml:1106
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert sketch"
 msgstr "Insereix un esbós"
 
-#: qml/RichEditPage.qml:1168
+#: qml/RichEditPage.qml:1171
 #, kde-format
 msgctxt "@item:inmenu no heading"
 msgid "Paragraph"
 msgstr "Paràgraf"
 
-#: qml/RichEditPage.qml:1179
+#: qml/RichEditPage.qml:1182
 #, kde-format
 msgctxt "@item:inmenu heading level 1 (largest)"
 msgid "Heading 1"
 msgstr "Capçalera 1"
 
-#: qml/RichEditPage.qml:1190
+#: qml/RichEditPage.qml:1193
 #, kde-format
 msgctxt "@item:inmenu heading level 2"
 msgid "Heading 2"
 msgstr "Capçalera 2"
 
-#: qml/RichEditPage.qml:1201
+#: qml/RichEditPage.qml:1204
 #, kde-format
 msgctxt "@item:inmenu heading level 3"
 msgid "Heading 3"
 msgstr "Capçalera 3"
 
-#: qml/RichEditPage.qml:1212
+#: qml/RichEditPage.qml:1215
 #, kde-format
 msgctxt "@item:inmenu heading level 4"
 msgid "Heading 4"
 msgstr "Capçalera 4"
 
-#: qml/RichEditPage.qml:1223
+#: qml/RichEditPage.qml:1226
 #, kde-format
 msgctxt "@item:inmenu heading level 5"
 msgid "Heading 5"
 msgstr "Capçalera 5"
 
-#: qml/RichEditPage.qml:1234
+#: qml/RichEditPage.qml:1237
 #, kde-format
 msgctxt "@item:inmenu heading level 6 (smallest)"
 msgid "Heading 6"
 msgstr "Capçalera 6"
 
-#: qml/RichEditPage.qml:1408
+#: qml/RichEditPage.qml:1411
 #, kde-format
 msgid "Format"
 msgstr "Format"
 
-#: qml/RichEditPage.qml:1417
+#: qml/RichEditPage.qml:1420
 #, kde-format
 msgid "Lists"
 msgstr "Llistes"
 
-#: qml/RichEditPage.qml:1426
+#: qml/RichEditPage.qml:1429
 #, kde-format
 msgid "Insert"
 msgstr "Insereix"
@@ -1411,12 +1434,18 @@ msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr "Mostra els números de línia en els blocs de codi"
 
-#: settings/MarkNoteGeneralPage.qml:202
+#: settings/MarkNoteGeneralPage.qml:201
+#, kde-format
+msgctxt "@option:check"
+msgid "Show background of diagrams and math blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Usa l'amplada completa de l'editor per al contingut"
 
-#: settings/MarkNoteGeneralPage.qml:203
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1425,13 +1454,13 @@ msgstr ""
 "S'utilitza tota l'amplada de l'editor per al contingut de les notes, en lloc "
 "de limitar-la a una amplada específica al centre"
 
-#: settings/MarkNoteGeneralPage.qml:225
+#: settings/MarkNoteGeneralPage.qml:237
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Amplada del text"
 
-#: settings/MarkNoteGeneralPage.qml:230
+#: settings/MarkNoteGeneralPage.qml:242
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

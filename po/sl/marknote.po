@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-12 11:11+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -244,15 +244,26 @@ msgctxt "@info:status"
 msgid "Failed to move file."
 msgstr "Neuspelo premikanje datoteke."
 
-#: qml/BlockCode.qml:93
+#: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr "Upodabljanje diagrama ni uspelo. Preverite sintakso za Mermaid."
 
-#: qml/BlockCode.qml:472
+#: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "Kopirano na odložišče!"
+
+#: qml/BlockMath.qml:90
+#, fuzzy, kde-format
+#| msgid "Diagram rendering failed. Check Mermaid syntax."
+msgid "LaTeX rendering failed. Check equation syntax."
+msgstr "Upodabljanje diagrama ni uspelo. Preverite sintakso za Mermaid."
+
+#: qml/BlockMath.qml:127
+#, kde-format
+msgid "Enter LaTeX equation…"
+msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -385,31 +396,42 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Diagram poteka, zaporedja ali arhitekture"
 
 #: qml/components/SlashMenuPopup.qml:33
+#, fuzzy, kde-format
+#| msgid "Code Block"
+msgid "Math Block"
+msgstr "Blok kode"
+
+#: qml/components/SlashMenuPopup.qml:33
+#, kde-format
+msgid "LaTeX math equation block"
+msgstr ""
+
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Divider"
 msgstr "Ločilnik"
 
-#: qml/components/SlashMenuPopup.qml:33
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Horizontal dividing line"
 msgstr "Vodoravna ločilna črta"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Table"
 msgstr "Tabela"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Tabular data grid"
 msgstr "Tabelarna mreža podatkov"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Close menu"
 msgstr "Zapri meni"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Dismiss this menu"
 msgstr "Zapri ta meni"
@@ -1089,137 +1111,137 @@ msgstr "Slikovne datoteke (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
 msgid "All files (*)"
 msgstr "Vse datoteke (*)"
 
-#: qml/RichEditPage.qml:851
+#: qml/RichEditPage.qml:854
 #, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "Krepko"
 
-#: qml/RichEditPage.qml:873
+#: qml/RichEditPage.qml:876
 #, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "Ležeče"
 
-#: qml/RichEditPage.qml:890
+#: qml/RichEditPage.qml:893
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
 msgstr "Prečrtano"
 
-#: qml/RichEditPage.qml:910
+#: qml/RichEditPage.qml:913
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase List Level"
 msgstr "Povečaj raven seznama"
 
-#: qml/RichEditPage.qml:924
+#: qml/RichEditPage.qml:927
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease List Level"
 msgstr "Zmanjšaj raven seznama"
 
-#: qml/RichEditPage.qml:967
+#: qml/RichEditPage.qml:970
 #, kde-format
 msgctxt "@action:button"
 msgid "Unordered list"
 msgstr "Neoštevilčeni seznam"
 
-#: qml/RichEditPage.qml:986
+#: qml/RichEditPage.qml:989
 #, kde-format
 msgctxt "@action:button"
 msgid "Ordered list"
 msgstr "Oštevilčeni seznam"
 
-#: qml/RichEditPage.qml:1005
+#: qml/RichEditPage.qml:1008
 #, kde-format
 msgctxt "@action:button"
 msgid "Checklist"
 msgstr "Kontrolni seznam"
 
-#: qml/RichEditPage.qml:1031
+#: qml/RichEditPage.qml:1034
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert link"
 msgstr "Vstavi povezavo"
 
-#: qml/RichEditPage.qml:1050
+#: qml/RichEditPage.qml:1053
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert note link"
 msgstr "Vstavi povezavo do zabeležke"
 
-#: qml/RichEditPage.qml:1069
+#: qml/RichEditPage.qml:1072
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert image"
 msgstr "Vstavi sliko"
 
-#: qml/RichEditPage.qml:1086
+#: qml/RichEditPage.qml:1089
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert table"
 msgstr "Vstavi tabelo"
 
-#: qml/RichEditPage.qml:1103
+#: qml/RichEditPage.qml:1106
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert sketch"
 msgstr "Vstavi skico"
 
-#: qml/RichEditPage.qml:1168
+#: qml/RichEditPage.qml:1171
 #, kde-format
 msgctxt "@item:inmenu no heading"
 msgid "Paragraph"
 msgstr "Odstavek"
 
-#: qml/RichEditPage.qml:1179
+#: qml/RichEditPage.qml:1182
 #, kde-format
 msgctxt "@item:inmenu heading level 1 (largest)"
 msgid "Heading 1"
 msgstr "Naslov 1"
 
-#: qml/RichEditPage.qml:1190
+#: qml/RichEditPage.qml:1193
 #, kde-format
 msgctxt "@item:inmenu heading level 2"
 msgid "Heading 2"
 msgstr "Naslov 2"
 
-#: qml/RichEditPage.qml:1201
+#: qml/RichEditPage.qml:1204
 #, kde-format
 msgctxt "@item:inmenu heading level 3"
 msgid "Heading 3"
 msgstr "Naslov 3"
 
-#: qml/RichEditPage.qml:1212
+#: qml/RichEditPage.qml:1215
 #, kde-format
 msgctxt "@item:inmenu heading level 4"
 msgid "Heading 4"
 msgstr "Naslov 4"
 
-#: qml/RichEditPage.qml:1223
+#: qml/RichEditPage.qml:1226
 #, kde-format
 msgctxt "@item:inmenu heading level 5"
 msgid "Heading 5"
 msgstr "Naslov 5"
 
-#: qml/RichEditPage.qml:1234
+#: qml/RichEditPage.qml:1237
 #, kde-format
 msgctxt "@item:inmenu heading level 6 (smallest)"
 msgid "Heading 6"
 msgstr "Naslov 6"
 
-#: qml/RichEditPage.qml:1408
+#: qml/RichEditPage.qml:1411
 #, kde-format
 msgid "Format"
 msgstr "Oblika"
 
-#: qml/RichEditPage.qml:1417
+#: qml/RichEditPage.qml:1420
 #, kde-format
 msgid "Lists"
 msgstr "Seznami"
 
-#: qml/RichEditPage.qml:1426
+#: qml/RichEditPage.qml:1429
 #, kde-format
 msgid "Insert"
 msgstr "Vstavi"
@@ -1415,12 +1437,18 @@ msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr "Prikazuj številke vrstic v blokih kode"
 
-#: settings/MarkNoteGeneralPage.qml:202
+#: settings/MarkNoteGeneralPage.qml:201
+#, kde-format
+msgctxt "@option:check"
+msgid "Show background of diagrams and math blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Uporabi celotno širino urejevalnika za vsebino"
 
-#: settings/MarkNoteGeneralPage.qml:203
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1429,13 +1457,13 @@ msgstr ""
 "Za vsebino zapiskov se uporablja celotna širina urejevalnika, namesto da bi "
 "bila omejena na določeno širino na sredini"
 
-#: settings/MarkNoteGeneralPage.qml:225
+#: settings/MarkNoteGeneralPage.qml:237
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Širina besedila"
 
-#: settings/MarkNoteGeneralPage.qml:230
+#: settings/MarkNoteGeneralPage.qml:242
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

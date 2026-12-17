@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2026-12-12 06:51+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -243,15 +243,26 @@ msgctxt "@info:status"
 msgid "Failed to move file."
 msgstr "ფაილის გადატანის შეცდომა."
 
-#: qml/BlockCode.qml:93
+#: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr "დიაგრამის რენდერი ჩავარდა. შეამოწმეთ Mermaid-ის სინტაქსი."
 
-#: qml/BlockCode.qml:472
+#: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
 msgid "Copied to clipboard!"
 msgstr "დაკოპირდა გაცვლის ბაფერში!"
+
+#: qml/BlockMath.qml:90
+#, fuzzy, kde-format
+#| msgid "Diagram rendering failed. Check Mermaid syntax."
+msgid "LaTeX rendering failed. Check equation syntax."
+msgstr "დიაგრამის რენდერი ჩავარდა. შეამოწმეთ Mermaid-ის სინტაქსი."
+
+#: qml/BlockMath.qml:127
+#, kde-format
+msgid "Enter LaTeX equation…"
+msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -384,31 +395,42 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "ბლოკსქემური, მიმდევრობითი ან არქიტექტურული დიაგრამა"
 
 #: qml/components/SlashMenuPopup.qml:33
+#, fuzzy, kde-format
+#| msgid "Code Block"
+msgid "Math Block"
+msgstr "კოდის ბლოკი"
+
+#: qml/components/SlashMenuPopup.qml:33
+#, kde-format
+msgid "LaTeX math equation block"
+msgstr ""
+
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Divider"
 msgstr "გამყოფი"
 
-#: qml/components/SlashMenuPopup.qml:33
+#: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Horizontal dividing line"
 msgstr "ჰორიზონტალური გამყოფი ხაზი"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Table"
 msgstr "ცხრილი"
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Tabular data grid"
 msgstr "ცხრილის მონაცემთა ბადე"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Close menu"
 msgstr "მენიუს დახურვა"
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Dismiss this menu"
 msgstr "ამ მენიუს მოცილება"
@@ -1082,137 +1104,137 @@ msgstr "გამოსახულების ფაილები (*.jpg *.j
 msgid "All files (*)"
 msgstr "ყველა ფაილი (*)"
 
-#: qml/RichEditPage.qml:851
+#: qml/RichEditPage.qml:854
 #, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "გასქელება"
 
-#: qml/RichEditPage.qml:873
+#: qml/RichEditPage.qml:876
 #, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "დახრა"
 
-#: qml/RichEditPage.qml:890
+#: qml/RichEditPage.qml:893
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
 msgstr "ხაზგადასმული"
 
-#: qml/RichEditPage.qml:910
+#: qml/RichEditPage.qml:913
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase List Level"
 msgstr "დონის გაზრდა"
 
-#: qml/RichEditPage.qml:924
+#: qml/RichEditPage.qml:927
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease List Level"
 msgstr "დონის შემცირება"
 
-#: qml/RichEditPage.qml:967
+#: qml/RichEditPage.qml:970
 #, kde-format
 msgctxt "@action:button"
 msgid "Unordered list"
 msgstr "დაულაგებელი სია"
 
-#: qml/RichEditPage.qml:986
+#: qml/RichEditPage.qml:989
 #, kde-format
 msgctxt "@action:button"
 msgid "Ordered list"
 msgstr "დალაგებული სია"
 
-#: qml/RichEditPage.qml:1005
+#: qml/RichEditPage.qml:1008
 #, kde-format
 msgctxt "@action:button"
 msgid "Checklist"
 msgstr "საკონტროლო სია"
 
-#: qml/RichEditPage.qml:1031
+#: qml/RichEditPage.qml:1034
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert link"
 msgstr "ბმულის ჩასმა"
 
-#: qml/RichEditPage.qml:1050
+#: qml/RichEditPage.qml:1053
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert note link"
 msgstr "შენიშვნის ბმულის ჩასმა"
 
-#: qml/RichEditPage.qml:1069
+#: qml/RichEditPage.qml:1072
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert image"
 msgstr "სურათის ჩასმა"
 
-#: qml/RichEditPage.qml:1086
+#: qml/RichEditPage.qml:1089
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert table"
 msgstr "ცხრილის ჩასმა"
 
-#: qml/RichEditPage.qml:1103
+#: qml/RichEditPage.qml:1106
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert sketch"
 msgstr "ესკიზის ჩასმა"
 
-#: qml/RichEditPage.qml:1168
+#: qml/RichEditPage.qml:1171
 #, kde-format
 msgctxt "@item:inmenu no heading"
 msgid "Paragraph"
 msgstr "აბზაცი"
 
-#: qml/RichEditPage.qml:1179
+#: qml/RichEditPage.qml:1182
 #, kde-format
 msgctxt "@item:inmenu heading level 1 (largest)"
 msgid "Heading 1"
 msgstr "სათაური 1"
 
-#: qml/RichEditPage.qml:1190
+#: qml/RichEditPage.qml:1193
 #, kde-format
 msgctxt "@item:inmenu heading level 2"
 msgid "Heading 2"
 msgstr "სათაური 2"
 
-#: qml/RichEditPage.qml:1201
+#: qml/RichEditPage.qml:1204
 #, kde-format
 msgctxt "@item:inmenu heading level 3"
 msgid "Heading 3"
 msgstr "სათაური 3"
 
-#: qml/RichEditPage.qml:1212
+#: qml/RichEditPage.qml:1215
 #, kde-format
 msgctxt "@item:inmenu heading level 4"
 msgid "Heading 4"
 msgstr "სათაური 4"
 
-#: qml/RichEditPage.qml:1223
+#: qml/RichEditPage.qml:1226
 #, kde-format
 msgctxt "@item:inmenu heading level 5"
 msgid "Heading 5"
 msgstr "სათაური 5"
 
-#: qml/RichEditPage.qml:1234
+#: qml/RichEditPage.qml:1237
 #, kde-format
 msgctxt "@item:inmenu heading level 6 (smallest)"
 msgid "Heading 6"
 msgstr "სათაური 6"
 
-#: qml/RichEditPage.qml:1408
+#: qml/RichEditPage.qml:1411
 #, kde-format
 msgid "Format"
 msgstr "ფორმატი"
 
-#: qml/RichEditPage.qml:1417
+#: qml/RichEditPage.qml:1420
 #, kde-format
 msgid "Lists"
 msgstr "სიები"
 
-#: qml/RichEditPage.qml:1426
+#: qml/RichEditPage.qml:1429
 #, kde-format
 msgid "Insert"
 msgstr "ჩასმა"
@@ -1408,12 +1430,18 @@ msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr "ხაზების ნომრების ჩვენება კოდის ბლოკებში"
 
-#: settings/MarkNoteGeneralPage.qml:202
+#: settings/MarkNoteGeneralPage.qml:201
+#, kde-format
+msgctxt "@option:check"
+msgid "Show background of diagrams and math blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "რედაქტორის სრული სიგანის გამოყენება შემცველობისთვის"
 
-#: settings/MarkNoteGeneralPage.qml:203
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1422,13 +1450,13 @@ msgstr ""
 "შენიშვნებისთვის შემცველობისთვის ცენტრში, მითითებულ სიგანეზე შეზღუდვის მაგიერ "
 "რედაქტორის სრული სიგანის გამოყენება"
 
-#: settings/MarkNoteGeneralPage.qml:225
+#: settings/MarkNoteGeneralPage.qml:237
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "ტექსტის სიგანე"
 
-#: settings/MarkNoteGeneralPage.qml:230
+#: settings/MarkNoteGeneralPage.qml:242
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

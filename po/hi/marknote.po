@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:01+0000\n"
 "PO-Revision-Date: 2024-12-15 17:36+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -252,14 +252,24 @@ msgctxt "@info:status"
 msgid "Failed to move file."
 msgstr ""
 
-#: qml/BlockCode.qml:93
+#: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
 msgstr ""
 
-#: qml/BlockCode.qml:472
+#: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
 msgid "Copied to clipboard!"
+msgstr ""
+
+#: qml/BlockMath.qml:90
+#, kde-format
+msgid "LaTeX rendering failed. Check equation syntax."
+msgstr ""
+
+#: qml/BlockMath.qml:127
+#, kde-format
+msgid "Enter LaTeX equation…"
 msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:20
@@ -402,30 +412,40 @@ msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
-msgid "Divider"
+msgid "Math Block"
 msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
-msgid "Horizontal dividing line"
+msgid "LaTeX math equation block"
 msgstr ""
 
 #: qml/components/SlashMenuPopup.qml:34
+#, kde-format
+msgid "Divider"
+msgstr ""
+
+#: qml/components/SlashMenuPopup.qml:34
+#, kde-format
+msgid "Horizontal dividing line"
+msgstr ""
+
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Table"
 msgstr ""
 
-#: qml/components/SlashMenuPopup.qml:34
+#: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Tabular data grid"
 msgstr ""
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Close menu"
 msgstr ""
 
-#: qml/components/SlashMenuPopup.qml:35
+#: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Dismiss this menu"
 msgstr ""
@@ -1148,37 +1168,37 @@ msgstr "छवि फ़ाइलें (*.jpg *.jpeg *.png *.svg *.webp)"
 msgid "All files (*)"
 msgstr "सभी फाइलें (*)"
 
-#: qml/RichEditPage.qml:851
+#: qml/RichEditPage.qml:854
 #, kde-format
 msgctxt "@action:button"
 msgid "Bold"
 msgstr "बोल्ड"
 
-#: qml/RichEditPage.qml:873
+#: qml/RichEditPage.qml:876
 #, kde-format
 msgctxt "@action:button"
 msgid "Italic"
 msgstr "तिरछा"
 
-#: qml/RichEditPage.qml:890
+#: qml/RichEditPage.qml:893
 #, kde-format
 msgctxt "@action:button"
 msgid "Strikethrough"
 msgstr "स्ट्राइकथ्रू"
 
-#: qml/RichEditPage.qml:910
+#: qml/RichEditPage.qml:913
 #, kde-format
 msgctxt "@action:button"
 msgid "Increase List Level"
 msgstr "सूची स्तर बढ़ाएँ"
 
-#: qml/RichEditPage.qml:924
+#: qml/RichEditPage.qml:927
 #, kde-format
 msgctxt "@action:button"
 msgid "Decrease List Level"
 msgstr "सूची स्तर घटाएँ"
 
-#: qml/RichEditPage.qml:967
+#: qml/RichEditPage.qml:970
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu unordered style"
 #| msgid "Unordered list"
@@ -1186,7 +1206,7 @@ msgctxt "@action:button"
 msgid "Unordered list"
 msgstr "अव्यवस्थित सूची"
 
-#: qml/RichEditPage.qml:986
+#: qml/RichEditPage.qml:989
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu ordered style"
 #| msgid "Ordered list"
@@ -1194,19 +1214,19 @@ msgctxt "@action:button"
 msgid "Ordered list"
 msgstr "आदेशित सूची"
 
-#: qml/RichEditPage.qml:1005
+#: qml/RichEditPage.qml:1008
 #, kde-format
 msgctxt "@action:button"
 msgid "Checklist"
 msgstr ""
 
-#: qml/RichEditPage.qml:1031
+#: qml/RichEditPage.qml:1034
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert link"
 msgstr "लिंक डालें"
 
-#: qml/RichEditPage.qml:1050
+#: qml/RichEditPage.qml:1053
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Insert link"
@@ -1214,19 +1234,19 @@ msgctxt "@action:button"
 msgid "Insert note link"
 msgstr "लिंक डालें"
 
-#: qml/RichEditPage.qml:1069
+#: qml/RichEditPage.qml:1072
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert image"
 msgstr "चित्र डालें"
 
-#: qml/RichEditPage.qml:1086
+#: qml/RichEditPage.qml:1089
 #, kde-format
 msgctxt "@action:button"
 msgid "Insert table"
 msgstr "टेबल इंसर्ट करें"
 
-#: qml/RichEditPage.qml:1103
+#: qml/RichEditPage.qml:1106
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Insert link"
@@ -1234,7 +1254,7 @@ msgctxt "@action:button"
 msgid "Insert sketch"
 msgstr "लिंक डालें"
 
-#: qml/RichEditPage.qml:1168
+#: qml/RichEditPage.qml:1171
 #, fuzzy, kde-format
 #| msgctxt "@item:inmenu heading level 5"
 #| msgid "Paragraph"
@@ -1242,53 +1262,53 @@ msgctxt "@item:inmenu no heading"
 msgid "Paragraph"
 msgstr "अनुच्छेद"
 
-#: qml/RichEditPage.qml:1179
+#: qml/RichEditPage.qml:1182
 #, kde-format
 msgctxt "@item:inmenu heading level 1 (largest)"
 msgid "Heading 1"
 msgstr ""
 
-#: qml/RichEditPage.qml:1190
+#: qml/RichEditPage.qml:1193
 #, kde-format
 msgctxt "@item:inmenu heading level 2"
 msgid "Heading 2"
 msgstr ""
 
-#: qml/RichEditPage.qml:1201
+#: qml/RichEditPage.qml:1204
 #, kde-format
 msgctxt "@item:inmenu heading level 3"
 msgid "Heading 3"
 msgstr ""
 
-#: qml/RichEditPage.qml:1212
+#: qml/RichEditPage.qml:1215
 #, kde-format
 msgctxt "@item:inmenu heading level 4"
 msgid "Heading 4"
 msgstr ""
 
-#: qml/RichEditPage.qml:1223
+#: qml/RichEditPage.qml:1226
 #, kde-format
 msgctxt "@item:inmenu heading level 5"
 msgid "Heading 5"
 msgstr ""
 
-#: qml/RichEditPage.qml:1234
+#: qml/RichEditPage.qml:1237
 #, kde-format
 msgctxt "@item:inmenu heading level 6 (smallest)"
 msgid "Heading 6"
 msgstr ""
 
-#: qml/RichEditPage.qml:1408
+#: qml/RichEditPage.qml:1411
 #, kde-format
 msgid "Format"
 msgstr "प्रारूप"
 
-#: qml/RichEditPage.qml:1417
+#: qml/RichEditPage.qml:1420
 #, kde-format
 msgid "Lists"
 msgstr "सूचियों"
 
-#: qml/RichEditPage.qml:1426
+#: qml/RichEditPage.qml:1429
 #, kde-format
 msgid "Insert"
 msgstr "डालना"
@@ -1485,25 +1505,31 @@ msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:202
+#: settings/MarkNoteGeneralPage.qml:201
+#, kde-format
+msgctxt "@option:check"
+msgid "Show background of diagrams and math blocks"
+msgstr ""
+
+#: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:203
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:225
+#: settings/MarkNoteGeneralPage.qml:237
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:230
+#: settings/MarkNoteGeneralPage.qml:242
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
