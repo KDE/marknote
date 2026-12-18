@@ -10,6 +10,8 @@ import org.kde.kirigamiaddons.formcard as FormCard
 FormCard.FormCardDialog {
     id: root
 
+    autoSeparators: true
+
     property alias linkText: linkTextField.text
     property alias linkUrl: linkUrlField.text
 
@@ -21,8 +23,6 @@ FormCard.FormCardDialog {
 
         label: KI18n.i18nc("@label:textbox", "Link Text:")
     }
-
-    FormCard.FormDelegateSeparator {}
 
     FormCard.FormTextFieldDelegate {
         id: linkUrlField

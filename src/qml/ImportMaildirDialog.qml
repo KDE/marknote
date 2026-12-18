@@ -5,7 +5,6 @@
 import QtCore
 import QtQuick
 import QtQuick.Controls as Controls
-import QtQuick.Layouts
 import Qt.labs.platform
 import QtQuick.Dialogs
 
@@ -15,6 +14,8 @@ import org.kde.kirigamiaddons.formcard as FormCard
 
 FormCard.FormCardDialog {
     id: root
+
+    autoSeparators: true
 
     enum Mode {
         Maildir,
@@ -36,10 +37,6 @@ FormCard.FormCardDialog {
         onAccepted: root.accepted()
     }
 
-    FormCard.FormDelegateSeparator {
-        Layout.fillWidth: true
-    }
-
     FormCard.FormButtonDelegate {
         id: directoryInput
 
@@ -58,17 +55,8 @@ FormCard.FormCardDialog {
         }
     }
 
-    FormCard.FormDelegateSeparator {
-        Layout.fillWidth: true
-        visible: root.mode === ImportMaildirDialog.Mode.Maildir
-    }
-
     FormCard.FormIconDelegate {
         id: iconButton
-    }
-
-    FormCard.FormDelegateSeparator {
-        Layout.fillWidth: true
     }
 
     FormCard.FormColorDelegate {

@@ -10,6 +10,8 @@ import org.kde.ki18n
 FormCard.FormCardDialog {
     id: root
 
+    autoSeparators: true
+
     property alias noteName: noteNameField.text
     property alias noteAlias: noteAliasField.text
 
@@ -58,8 +60,6 @@ FormCard.FormCardDialog {
 
         onAccepted: root.accept()
     }
-
-    FormCard.FormDelegateSeparator {}
 
     FormCard.FormTextFieldDelegate {
         id: noteAliasField

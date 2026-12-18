@@ -22,6 +22,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormComboBoxDelegate {
             id: root
 
@@ -35,10 +37,6 @@ FormCard.FormCardPage {
                 Config.colorScheme = ColorSchemer.nameForIndex(currentIndex);
                 Config.save();
             }
-        }
-
-        FormCard.FormDelegateSeparator {
-            visible: Qt.platform.os === 'linux'
         }
 
         FormCard.FormFolderDelegate {
@@ -55,10 +53,6 @@ FormCard.FormCardPage {
             }
         }
 
-        FormCard.FormDelegateSeparator {
-            visible: Qt.platform.os === 'linux'
-        }
-
         FormCard.FormSwitchDelegate {
             id: translucentSwitch
             text: i18n("Use transparent editor page")
@@ -72,10 +66,6 @@ FormCard.FormCardPage {
                     Config.save();
                 }
             }
-        }
-
-        FormCard.FormDelegateSeparator {
-            visible: Qt.platform.os === 'linux'
         }
 
         FormCard.AbstractFormDelegate {
@@ -117,9 +107,6 @@ FormCard.FormCardPage {
             }
         }
 
-        FormCard.FormDelegateSeparator {
-        }
-
         FormCard.FormSwitchDelegate {
             id: compactSwitch
             text: i18n("Use compact notes list")
@@ -141,6 +128,7 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
 
         FormCard.FormComboBoxDelegate {
             id: fontFamilyComboBox
@@ -160,8 +148,6 @@ FormCard.FormCardPage {
                 Config.save();
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.FormSpinBoxDelegate {
             id: fontSizeSpinbox
@@ -183,8 +169,6 @@ FormCard.FormCardPage {
             }
         }
 
-        FormCard.FormDelegateSeparator {}
-
         FormCard.FormSwitchDelegate {
             text: i18nc("@option:check", "Show line numbers in code blocks")
             checked: Config.codeLineNumbers
@@ -195,8 +179,6 @@ FormCard.FormCardPage {
             }
         }
 
-        FormCard.FormDelegateSeparator {}
-
         FormCard.FormSwitchDelegate {
             text: i18nc("@option:check", "Show background of diagrams and math blocks")
             checked: Config.renderedItemBackground
@@ -206,8 +188,6 @@ FormCard.FormCardPage {
                 Config.save();
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.FormSwitchDelegate {
             id: fullWidthSwitch
@@ -222,8 +202,6 @@ FormCard.FormCardPage {
                 }
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.AbstractFormDelegate {
             id: widthDelegate

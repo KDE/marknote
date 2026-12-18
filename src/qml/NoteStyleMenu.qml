@@ -14,6 +14,7 @@ import org.kde.kirigamiaddons.formcard as FormCard
 import org.kde.kirigami as Kirigami
 
 FormCard.FormCardDialog {
+    autoSeparators: true
     modal: false
     header: Item {}
     width: fontSizeSelector.implicitWidth + 2 * margins
@@ -39,8 +40,6 @@ FormCard.FormCardDialog {
         ]
         selectedIndex: Config.editorFont.family === "Serif" ? 1 : 0
     }
-
-    FormCard.FormDelegateSeparator {}
 
     FormCard.FormHeader {
         title: KI18n.i18n("Font Size")
@@ -75,8 +74,6 @@ FormCard.FormCardDialog {
                        }
 
     }
-
-    FormCard.FormDelegateSeparator {}
 
     FormCard.FormHeader {
         title: KI18n.i18n("Text Width")
