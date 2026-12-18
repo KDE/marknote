@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-11-13 11:44+0200\n"
+"PO-Revision-Date: 2026-12-17 09:42+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -136,12 +136,12 @@ msgstr "לורנט מונטל"
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "דיויאנשו"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "תמיכה בתרשימי Mermaid"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -165,15 +165,14 @@ msgid "Markdown parsing library"
 msgstr "ספרייה לפיענוח Markdown"
 
 #: main.cpp:149
-#, fuzzy, kde-format
-#| msgid "Markdown parsing library"
+#, kde-format
 msgid "Diagram rendering library"
-msgstr "ספרייה לפיענוח Markdown"
+msgstr "ספרייה לתיצוג תרשימים"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "ספריית תיצוג ייצוג מתמטי"
 
 #: notesmodel.cpp:200
 #, kde-format
@@ -244,7 +243,7 @@ msgstr "העברת הקובץ נכשלה."
 #: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "תיצוג תרשים נכשל. נא לבדוק שתחביר ה־Mermaid נכון."
 
 #: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
@@ -254,12 +253,12 @@ msgstr "הועתק ללוח הגזירים!"
 #: qml/BlockMath.qml:90
 #, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr ""
+msgstr "תיצוג LaTeX נכשל. נא לבדוק שתחביר המשוואה תקין."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "נא למלא משוואת LaTeX…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -384,23 +383,22 @@ msgstr "מקטע קוד עם תחביר"
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "תרשים Mermaid"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "תרשים זרימה, רצף או ארכיטקטורה"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "מקטע קוד"
+msgstr "מקטע מתמטי"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "מקטע משוואה מתמטית ב־LaTeX"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1377,6 +1375,8 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"הרקע שמאחורי התוכן שקוף למחצה, כדי שאפשר יהיה לראות את הרקע והיישומים "
+"שמאחורי החלון"
 
 #: settings/MarkNoteGeneralPage.qml:91
 #, kde-format
@@ -1394,7 +1394,7 @@ msgstr "%1%"
 #: settings/MarkNoteGeneralPage.qml:125
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "להשתמש ברשימת פתקיות מצומצמת"
 
 #: settings/MarkNoteGeneralPage.qml:126
 #, kde-format
@@ -1402,6 +1402,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"פתקיות מוצגות עם הכותרות שלהן בלבד וללא תאריכים ברשימת הפתקיות והשוליים "
+"מצומצמים"
 
 #: settings/MarkNoteGeneralPage.qml:140
 #, kde-format
@@ -1424,13 +1426,13 @@ msgstr "גודל כתב:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "הצגת מספרי שורות במקטעי קוד"
 
 #: settings/MarkNoteGeneralPage.qml:201
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "הצגת רקע של תרשימים ומקטעים מתמטיים"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
@@ -1442,7 +1444,7 @@ msgstr "להשתמש ברוחב המרבי של העורך לטובת התוכן
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
-msgstr ""
+msgstr "כל רוחב העורך משמש לתוכן הפתקיות, במקום להגביל לרוחב מסוים באמצע"
 
 #: settings/MarkNoteGeneralPage.qml:237
 #, kde-format

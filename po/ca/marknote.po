@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 11:10+0100\n"
+"PO-Revision-Date: 2026-12-17 09:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -258,16 +258,15 @@ msgid "Copied to clipboard!"
 msgstr "S'ha copiat al porta-retalls!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
 msgstr ""
-"Ha fallat la renderització del diagrama. Comproveu la sintaxi del Mermaid."
+"Ha fallat la renderització del LaTeX. Comproveu la sintaxi de l'equació."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "introduïu una equació LaTeX…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -400,15 +399,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Diagrama de flux, seqüència o d'arquitectura"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "Bloc de codi"
+msgstr "Bloc de matemàtiques"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "Bloc d'equacions matemàtiques del LaTeX"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1438,7 +1436,7 @@ msgstr "Mostra els números de línia en els blocs de codi"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "Mostra el fons dels diagrames i els blocs de matemàtiques"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 17:14+0300\n"
+"PO-Revision-Date: 2026-12-17 21:21+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -250,15 +250,14 @@ msgid "Copied to clipboard!"
 msgstr "Panoya kopyalandı!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr "Diyagram gösterilemedi. Mermaid söz dizimini denetleyin."
+msgstr "LaTeX gösterilemedi. Denklem söz dizimini denetleyin."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "LaTeX denklemi gir…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -391,15 +390,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Akış şeması, dizi veya mimarî diyagramlar"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "Kod Bloku"
+msgstr "Matematik Bloku"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "LaTeX matematik denklem bloku"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1429,7 +1427,7 @@ msgstr "Kod bloklarında satır numaralarını göster"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "Diyagramların ve matematik bloklarının arka planını göster"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format

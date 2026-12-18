@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 06:51+0100\n"
+"PO-Revision-Date: 2026-12-17 05:41+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -254,15 +254,14 @@ msgid "Copied to clipboard!"
 msgstr "დაკოპირდა გაცვლის ბაფერში!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr "დიაგრამის რენდერი ჩავარდა. შეამოწმეთ Mermaid-ის სინტაქსი."
+msgstr "LaTeX-ის რენდერი ჩავარდა. შეამოწმეთ განტოლების სინტაქსი."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "შეიყვანეთ LaTeX-ის განტოლება…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -395,15 +394,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "ბლოკსქემური, მიმდევრობითი ან არქიტექტურული დიაგრამა"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "კოდის ბლოკი"
+msgstr "მათემატიკური ბლოკი"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "LaTeX-ის მათემატიკური განტოლების ბლოკი"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1434,7 +1432,7 @@ msgstr "ხაზების ნომრების ჩვენება კ
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "დიაგრამებისა და მათემატიკური ბლოკების ფონის ჩვენება"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format

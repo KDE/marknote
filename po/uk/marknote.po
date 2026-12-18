@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 11:10+0200\n"
+"PO-Revision-Date: 2026-12-17 18:54+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -253,17 +253,14 @@ msgid "Copied to clipboard!"
 msgstr "Скопійовано в буфер обміну!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr ""
-"Не вдалося обробити діаграму. Перевірте, чи правильно записано синтаксичні "
-"конструкції Mermaid."
+msgstr "Не вдалося обробити LaTeX. Перевірте синтаксис формули."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "Введіть формулу LaTeX…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -396,15 +393,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Блок-схема, послідовність або архітектурна діаграма"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "Блок коду"
+msgstr "Математичний блок"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "Блок математичної формули LaTeX"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1440,7 +1436,7 @@ msgstr "Показувати номери рядків у блоках коду"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "Показувати тло діаграм і математичних блоків"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format

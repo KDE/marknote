@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-12-12 17:57+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-17 17:25+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -252,15 +252,14 @@ msgid "Copied to clipboard!"
 msgstr "Gekopieerd naar klembord!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr "Weergeven van een diagram is mislukt. Controleer de Mermaid-syntaxis."
+msgstr "LaTeX verwerken is mislukt. Controleer syntaxis van vergelijking."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "Voer een LaTeX vergelijking in…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -393,15 +392,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "Volgordediagram, volgorde of architectuurdiagram"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "Codeblok"
+msgstr "Wiskundig blok"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "LaTeX wiskundig vergelijkingsblok"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1432,7 +1430,7 @@ msgstr "Regelnummering tonen blokken code"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "Achtergrond van diagrammen en wiskundige blokken tonen"
 
 #: settings/MarkNoteGeneralPage.qml:214
 #, kde-format
