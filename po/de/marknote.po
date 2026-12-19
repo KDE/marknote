@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-02 22:43+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -568,49 +568,49 @@ msgctxt "@action:menu"
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from Maildir"
 msgstr "Von Maildir importieren"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from KNotes"
 msgstr "Von KNotes importieren"
 
-#: qml/ImportMaildirDialog.qml:35 qml/NotebookMetadataDialog.qml:37
+#: qml/ImportMaildirDialog.qml:36 qml/NotebookMetadataDialog.qml:38
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Name:"
 msgstr "Name:"
 
-#: qml/ImportMaildirDialog.qml:48
+#: qml/ImportMaildirDialog.qml:45
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Maildir location:"
 msgstr "Maildir-Speicherort:"
 
-#: qml/ImportMaildirDialog.qml:55
+#: qml/ImportMaildirDialog.qml:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Select a Maildir location"
 msgstr "Einen Maildir-Speicherort auswählen"
 
-#: qml/ImportMaildirDialog.qml:101
+#: qml/ImportMaildirDialog.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "Importieren"
 
-#: qml/LinkDialog.qml:16
+#: qml/LinkDialog.qml:18
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Link"
 msgstr "Verknüpfung einfügen"
 
-#: qml/LinkDialog.qml:22
+#: qml/LinkDialog.qml:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Link Text:"
@@ -778,31 +778,31 @@ msgstr ""
 "Möchten Sie das Notizbuch <b>%1</b> wirklich löschen? Das wird den Inhalt "
 "von <b>%2</b> endgültig löschen."
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "New Notebook"
 msgstr "Neues Notizbuch"
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Notebook"
 msgstr "Notizbuch bearbeiten"
 
-#: qml/NoteLinkDialog.qml:42
+#: qml/NoteLinkDialog.qml:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Note Link"
 msgstr "Verknüpfung zu einer Notiz einfügen"
 
-#: qml/NoteLinkDialog.qml:48
+#: qml/NoteLinkDialog.qml:50
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Note Name:"
 msgstr "Notizname:"
 
-#: qml/NoteLinkDialog.qml:50
+#: qml/NoteLinkDialog.qml:52
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The name of the note you want to link to."
@@ -1048,52 +1048,52 @@ msgctxt "@info:status"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: qml/NoteStyleMenu.qml:23
+#: qml/NoteStyleMenu.qml:24
 #, kde-format
 msgid "Font Family"
 msgstr "Schriftfamilie"
 
-#: qml/NoteStyleMenu.qml:30
+#: qml/NoteStyleMenu.qml:31
 #, kde-format
 msgid "Sans"
 msgstr "Sans"
 
-#: qml/NoteStyleMenu.qml:35
+#: qml/NoteStyleMenu.qml:36
 #, kde-format
 msgid "Serif"
 msgstr "Serif"
 
-#: qml/NoteStyleMenu.qml:46
+#: qml/NoteStyleMenu.qml:45
 #, kde-format
 msgid "Font Size"
 msgstr "Schriftgröße"
 
-#: qml/NoteStyleMenu.qml:54
+#: qml/NoteStyleMenu.qml:53
 #, kde-format
 msgid "Small"
 msgstr "Klein"
 
-#: qml/NoteStyleMenu.qml:59
+#: qml/NoteStyleMenu.qml:58
 #, kde-format
 msgid "Medium"
 msgstr "Mittel"
 
-#: qml/NoteStyleMenu.qml:64
+#: qml/NoteStyleMenu.qml:63
 #, kde-format
 msgid "Large"
 msgstr "Groß"
 
-#: qml/NoteStyleMenu.qml:82
+#: qml/NoteStyleMenu.qml:79
 #, kde-format
 msgid "Text Width"
 msgstr "Textbreite"
 
-#: qml/NoteStyleMenu.qml:90
+#: qml/NoteStyleMenu.qml:87
 #, kde-format
 msgid "Restricted"
 msgstr "Eingeschränkt"
 
-#: qml/NoteStyleMenu.qml:95
+#: qml/NoteStyleMenu.qml:92
 #, kde-format
 msgid "Full"
 msgstr "Voll"
@@ -1239,12 +1239,12 @@ msgstr "Überschrift 6"
 msgid "Format"
 msgstr "Format"
 
-#: qml/RichEditPage.qml:1420
+#: qml/RichEditPage.qml:1415
 #, kde-format
 msgid "Lists"
 msgstr "Listen"
 
-#: qml/RichEditPage.qml:1429
+#: qml/RichEditPage.qml:1419
 #, kde-format
 msgid "Insert"
 msgstr "Einfügen"
@@ -1365,23 +1365,23 @@ msgstr "Allgemein"
 msgid "General theme"
 msgstr "Allgemeines Design"
 
-#: settings/MarkNoteGeneralPage.qml:28
+#: settings/MarkNoteGeneralPage.qml:30
 #, kde-format
 msgid "Color theme"
 msgstr "Farbschema"
 
-#: settings/MarkNoteGeneralPage.qml:46
+#: settings/MarkNoteGeneralPage.qml:44
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Notes Directory:"
 msgstr "Notizordner:"
 
-#: settings/MarkNoteGeneralPage.qml:64
+#: settings/MarkNoteGeneralPage.qml:58
 #, kde-format
 msgid "Use transparent editor page"
 msgstr "Transparente Editorseite verwenden"
 
-#: settings/MarkNoteGeneralPage.qml:65
+#: settings/MarkNoteGeneralPage.qml:59
 #, kde-format
 msgid ""
 "The background behind the content is translucent, so you can see the "
@@ -1390,25 +1390,25 @@ msgstr ""
 "Der Hintergrund hinter dem Inhalt ist durchscheinend, sodass Sie das "
 "Hintergrundbild und die Anwendungen hinter dem Fenster sehen können."
 
-#: settings/MarkNoteGeneralPage.qml:91
+#: settings/MarkNoteGeneralPage.qml:81
 #, kde-format
 msgctxt "@label:slider"
 msgid "Background opacity"
 msgstr "Deckkraft des Hintergrunds"
 
-#: settings/MarkNoteGeneralPage.qml:96
+#: settings/MarkNoteGeneralPage.qml:86
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1%"
 msgstr "%1 %"
 
-#: settings/MarkNoteGeneralPage.qml:125
+#: settings/MarkNoteGeneralPage.qml:112
 #, kde-format
 msgid "Use compact notes list"
 msgstr "Kompakte Notizenliste verwenden"
 
-#: settings/MarkNoteGeneralPage.qml:126
+#: settings/MarkNoteGeneralPage.qml:113
 #, kde-format
 msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
@@ -1417,41 +1417,41 @@ msgstr ""
 "Notizen werden in der Notizenliste nur mit ihren Titeln und ohne "
 "Datumsangaben angezeigt, und die Ränder werden verkleinert."
 
-#: settings/MarkNoteGeneralPage.qml:140
+#: settings/MarkNoteGeneralPage.qml:127
 #, kde-format
 msgid "Editor Settings"
 msgstr "Editoreinstellungen"
 
-#: settings/MarkNoteGeneralPage.qml:147
+#: settings/MarkNoteGeneralPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font family:"
 msgstr "Schriftfamilie:"
 
-#: settings/MarkNoteGeneralPage.qml:171
+#: settings/MarkNoteGeneralPage.qml:157
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Schriftgröße:"
 
-#: settings/MarkNoteGeneralPage.qml:189
+#: settings/MarkNoteGeneralPage.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:201
+#: settings/MarkNoteGeneralPage.qml:183
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:214
+#: settings/MarkNoteGeneralPage.qml:194
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Die gesamte Editorbreite für den Inhalt nutzen"
 
-#: settings/MarkNoteGeneralPage.qml:215
+#: settings/MarkNoteGeneralPage.qml:195
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1460,13 +1460,13 @@ msgstr ""
 "Die gesamte Breite des Editors wird für den Inhalt der Notizen genutzt, "
 "anstatt diesen auf eine bestimmte Breite in der Mitte zu beschränken."
 
-#: settings/MarkNoteGeneralPage.qml:237
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Textbreite"
 
-#: settings/MarkNoteGeneralPage.qml:242
+#: settings/MarkNoteGeneralPage.qml:220
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-15 01:40+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -559,49 +559,49 @@ msgctxt "@action:menu"
 msgid "Settings"
 msgstr "Nuostatos"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from Maildir"
 msgstr "Importuoti iš Maildir"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from KNotes"
 msgstr "Importuoti iš KNotes"
 
-#: qml/ImportMaildirDialog.qml:35 qml/NotebookMetadataDialog.qml:37
+#: qml/ImportMaildirDialog.qml:36 qml/NotebookMetadataDialog.qml:38
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Name:"
 msgstr "Pavadinimas:"
 
-#: qml/ImportMaildirDialog.qml:48
+#: qml/ImportMaildirDialog.qml:45
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Maildir location:"
 msgstr "Maildir vieta:"
 
-#: qml/ImportMaildirDialog.qml:55
+#: qml/ImportMaildirDialog.qml:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Select a Maildir location"
 msgstr "Pasirinkite Maildir vietą"
 
-#: qml/ImportMaildirDialog.qml:101
+#: qml/ImportMaildirDialog.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "Importuoti"
 
-#: qml/LinkDialog.qml:16
+#: qml/LinkDialog.qml:18
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Link"
 msgstr "Įterpti nuorodą"
 
-#: qml/LinkDialog.qml:22
+#: qml/LinkDialog.qml:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Link Text:"
@@ -767,31 +767,31 @@ msgstr ""
 "Ar tikrai norite ištrinti bloknotą <b>%1</b>? Tai galutinai ištrins <b>%2</"
 "b> turinį."
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "New Notebook"
 msgstr "Naujas bloknotas"
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Notebook"
 msgstr "Taisyti bloknotą"
 
-#: qml/NoteLinkDialog.qml:42
+#: qml/NoteLinkDialog.qml:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Note Link"
 msgstr "Įterpti nuorodą į užrašus"
 
-#: qml/NoteLinkDialog.qml:48
+#: qml/NoteLinkDialog.qml:50
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Note Name:"
 msgstr "Užrašų pavadinimas:"
 
-#: qml/NoteLinkDialog.qml:50
+#: qml/NoteLinkDialog.qml:52
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The name of the note you want to link to."
@@ -1042,52 +1042,52 @@ msgctxt "@info:status"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: qml/NoteStyleMenu.qml:23
+#: qml/NoteStyleMenu.qml:24
 #, kde-format
 msgid "Font Family"
 msgstr "Šriftas"
 
-#: qml/NoteStyleMenu.qml:30
+#: qml/NoteStyleMenu.qml:31
 #, kde-format
 msgid "Sans"
 msgstr "Neserifinis"
 
-#: qml/NoteStyleMenu.qml:35
+#: qml/NoteStyleMenu.qml:36
 #, kde-format
 msgid "Serif"
 msgstr "Serifinis"
 
-#: qml/NoteStyleMenu.qml:46
+#: qml/NoteStyleMenu.qml:45
 #, kde-format
 msgid "Font Size"
 msgstr "Šrifto dydis"
 
-#: qml/NoteStyleMenu.qml:54
+#: qml/NoteStyleMenu.qml:53
 #, kde-format
 msgid "Small"
 msgstr "Mažas"
 
-#: qml/NoteStyleMenu.qml:59
+#: qml/NoteStyleMenu.qml:58
 #, kde-format
 msgid "Medium"
 msgstr "Vidutinis"
 
-#: qml/NoteStyleMenu.qml:64
+#: qml/NoteStyleMenu.qml:63
 #, kde-format
 msgid "Large"
 msgstr "Didelis"
 
-#: qml/NoteStyleMenu.qml:82
+#: qml/NoteStyleMenu.qml:79
 #, kde-format
 msgid "Text Width"
 msgstr "Teksto plotis"
 
-#: qml/NoteStyleMenu.qml:90
+#: qml/NoteStyleMenu.qml:87
 #, kde-format
 msgid "Restricted"
 msgstr "Apribotas"
 
-#: qml/NoteStyleMenu.qml:95
+#: qml/NoteStyleMenu.qml:92
 #, kde-format
 msgid "Full"
 msgstr "Visas"
@@ -1233,12 +1233,12 @@ msgstr "Antraštė 6"
 msgid "Format"
 msgstr "Formatas"
 
-#: qml/RichEditPage.qml:1420
+#: qml/RichEditPage.qml:1415
 #, kde-format
 msgid "Lists"
 msgstr "Sąrašai"
 
-#: qml/RichEditPage.qml:1429
+#: qml/RichEditPage.qml:1419
 #, kde-format
 msgid "Insert"
 msgstr "Įterpti"
@@ -1359,23 +1359,23 @@ msgstr "Bendra"
 msgid "General theme"
 msgstr "Bendras apipavidalinimas"
 
-#: settings/MarkNoteGeneralPage.qml:28
+#: settings/MarkNoteGeneralPage.qml:30
 #, kde-format
 msgid "Color theme"
 msgstr "Spalvų rinkinys"
 
-#: settings/MarkNoteGeneralPage.qml:46
+#: settings/MarkNoteGeneralPage.qml:44
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Notes Directory:"
 msgstr "Užrašų katalogas:"
 
-#: settings/MarkNoteGeneralPage.qml:64
+#: settings/MarkNoteGeneralPage.qml:58
 #, kde-format
 msgid "Use transparent editor page"
 msgstr "Naudoti permatomą redaktoriaus puslapį"
 
-#: settings/MarkNoteGeneralPage.qml:65
+#: settings/MarkNoteGeneralPage.qml:59
 #, kde-format
 msgid ""
 "The background behind the content is translucent, so you can see the "
@@ -1384,25 +1384,25 @@ msgstr ""
 "Už turinio esantis fonas yra pusiau permatomas, todėl galite matyti "
 "darbalaukio foną ir už lango esančias programas"
 
-#: settings/MarkNoteGeneralPage.qml:91
+#: settings/MarkNoteGeneralPage.qml:81
 #, kde-format
 msgctxt "@label:slider"
 msgid "Background opacity"
 msgstr "Fono nepermatomumas"
 
-#: settings/MarkNoteGeneralPage.qml:96
+#: settings/MarkNoteGeneralPage.qml:86
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1%"
 msgstr "%1%"
 
-#: settings/MarkNoteGeneralPage.qml:125
+#: settings/MarkNoteGeneralPage.qml:112
 #, kde-format
 msgid "Use compact notes list"
 msgstr "Naudoti glaustą užrašų sąrašą"
 
-#: settings/MarkNoteGeneralPage.qml:126
+#: settings/MarkNoteGeneralPage.qml:113
 #, kde-format
 msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
@@ -1411,41 +1411,41 @@ msgstr ""
 "Užrašai yra rodomi tik su pavadinimais ir be užrašų sąraše esančių datų, o "
 "paraštės yra sumažintos"
 
-#: settings/MarkNoteGeneralPage.qml:140
+#: settings/MarkNoteGeneralPage.qml:127
 #, kde-format
 msgid "Editor Settings"
 msgstr "Redaktoriaus nuostatos"
 
-#: settings/MarkNoteGeneralPage.qml:147
+#: settings/MarkNoteGeneralPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font family:"
 msgstr "Šriftas:"
 
-#: settings/MarkNoteGeneralPage.qml:171
+#: settings/MarkNoteGeneralPage.qml:157
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "Šrifto dydis:"
 
-#: settings/MarkNoteGeneralPage.qml:189
+#: settings/MarkNoteGeneralPage.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr "Rodyti kodo blokuose eilučių numerius"
 
-#: settings/MarkNoteGeneralPage.qml:201
+#: settings/MarkNoteGeneralPage.qml:183
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:214
+#: settings/MarkNoteGeneralPage.qml:194
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "Naudoti turiniui visą redaktoriaus plotį"
 
-#: settings/MarkNoteGeneralPage.qml:215
+#: settings/MarkNoteGeneralPage.qml:195
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
@@ -1454,13 +1454,13 @@ msgstr ""
 "Visas redaktoriaus plotis yra naudojamas užrašų turiniui, o ne ribojamas tam "
 "tikru pločiu centre"
 
-#: settings/MarkNoteGeneralPage.qml:237
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "Teksto plotis"
 
-#: settings/MarkNoteGeneralPage.qml:242
+#: settings/MarkNoteGeneralPage.qml:220
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"

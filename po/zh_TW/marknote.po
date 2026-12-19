@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-19 01:00+0000\n"
 "PO-Revision-Date: 2026-12-15 21:17+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -554,49 +554,49 @@ msgctxt "@action:menu"
 msgid "Settings"
 msgstr "設定"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from Maildir"
 msgstr "從 Maildir 匯入"
 
-#: qml/ImportMaildirDialog.qml:30
+#: qml/ImportMaildirDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Import from KNotes"
 msgstr "從 KNotes 匯入"
 
-#: qml/ImportMaildirDialog.qml:35 qml/NotebookMetadataDialog.qml:37
+#: qml/ImportMaildirDialog.qml:36 qml/NotebookMetadataDialog.qml:38
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Name:"
 msgstr "名稱："
 
-#: qml/ImportMaildirDialog.qml:48
+#: qml/ImportMaildirDialog.qml:45
 #, kde-format
 msgctxt "@label:textbox Notebook name"
 msgid "Maildir location:"
 msgstr "Maildir 位置："
 
-#: qml/ImportMaildirDialog.qml:55
+#: qml/ImportMaildirDialog.qml:52
 #, kde-format
 msgctxt "@title:window"
 msgid "Select a Maildir location"
 msgstr "選擇一個 Maildir 郵件目錄位置"
 
-#: qml/ImportMaildirDialog.qml:101
+#: qml/ImportMaildirDialog.qml:89
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "匯入"
 
-#: qml/LinkDialog.qml:16
+#: qml/LinkDialog.qml:18
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Link"
 msgstr "插入連結"
 
-#: qml/LinkDialog.qml:22
+#: qml/LinkDialog.qml:24
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Link Text:"
@@ -760,31 +760,31 @@ msgid ""
 "content of <b>%2</b> definitively."
 msgstr "您確定要刪除筆記本 <b>%1</b> 嗎？這會永久完全刪除 <b>%2</b> 的內容。"
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "New Notebook"
 msgstr "新增筆記本"
 
-#: qml/NotebookMetadataDialog.qml:30
+#: qml/NotebookMetadataDialog.qml:31
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Notebook"
 msgstr "編輯筆記本"
 
-#: qml/NoteLinkDialog.qml:42
+#: qml/NoteLinkDialog.qml:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert Note Link"
 msgstr "插入筆記連結"
 
-#: qml/NoteLinkDialog.qml:48
+#: qml/NoteLinkDialog.qml:50
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Note Name:"
 msgstr "筆記名稱："
 
-#: qml/NoteLinkDialog.qml:50
+#: qml/NoteLinkDialog.qml:52
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The name of the note you want to link to."
@@ -1025,52 +1025,52 @@ msgctxt "@info:status"
 msgid "%1, %2"
 msgstr "%1, %2"
 
-#: qml/NoteStyleMenu.qml:23
+#: qml/NoteStyleMenu.qml:24
 #, kde-format
 msgid "Font Family"
 msgstr "字型家族"
 
-#: qml/NoteStyleMenu.qml:30
+#: qml/NoteStyleMenu.qml:31
 #, kde-format
 msgid "Sans"
 msgstr "無襯線字體"
 
-#: qml/NoteStyleMenu.qml:35
+#: qml/NoteStyleMenu.qml:36
 #, kde-format
 msgid "Serif"
 msgstr "有襯線字體"
 
-#: qml/NoteStyleMenu.qml:46
+#: qml/NoteStyleMenu.qml:45
 #, kde-format
 msgid "Font Size"
 msgstr "字型大小"
 
-#: qml/NoteStyleMenu.qml:54
+#: qml/NoteStyleMenu.qml:53
 #, kde-format
 msgid "Small"
 msgstr "小"
 
-#: qml/NoteStyleMenu.qml:59
+#: qml/NoteStyleMenu.qml:58
 #, kde-format
 msgid "Medium"
 msgstr "中"
 
-#: qml/NoteStyleMenu.qml:64
+#: qml/NoteStyleMenu.qml:63
 #, kde-format
 msgid "Large"
 msgstr "大"
 
-#: qml/NoteStyleMenu.qml:82
+#: qml/NoteStyleMenu.qml:79
 #, kde-format
 msgid "Text Width"
 msgstr "文字寬度"
 
-#: qml/NoteStyleMenu.qml:90
+#: qml/NoteStyleMenu.qml:87
 #, kde-format
 msgid "Restricted"
 msgstr "受限"
 
-#: qml/NoteStyleMenu.qml:95
+#: qml/NoteStyleMenu.qml:92
 #, kde-format
 msgid "Full"
 msgstr "完整"
@@ -1216,12 +1216,12 @@ msgstr "標題 6"
 msgid "Format"
 msgstr "格式"
 
-#: qml/RichEditPage.qml:1420
+#: qml/RichEditPage.qml:1415
 #, kde-format
 msgid "Lists"
 msgstr "清單"
 
-#: qml/RichEditPage.qml:1429
+#: qml/RichEditPage.qml:1419
 #, kde-format
 msgid "Insert"
 msgstr "插入"
@@ -1342,102 +1342,102 @@ msgstr "一般"
 msgid "General theme"
 msgstr "一般主題"
 
-#: settings/MarkNoteGeneralPage.qml:28
+#: settings/MarkNoteGeneralPage.qml:30
 #, kde-format
 msgid "Color theme"
 msgstr "顏色主題"
 
-#: settings/MarkNoteGeneralPage.qml:46
+#: settings/MarkNoteGeneralPage.qml:44
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Notes Directory:"
 msgstr "筆記目錄："
 
-#: settings/MarkNoteGeneralPage.qml:64
+#: settings/MarkNoteGeneralPage.qml:58
 #, kde-format
 msgid "Use transparent editor page"
 msgstr "使用透明編輯器頁面"
 
-#: settings/MarkNoteGeneralPage.qml:65
+#: settings/MarkNoteGeneralPage.qml:59
 #, kde-format
 msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr "內容後方使用半透明背景，讓您能看到視窗下面的桌布或是其他應用程式"
 
-#: settings/MarkNoteGeneralPage.qml:91
+#: settings/MarkNoteGeneralPage.qml:81
 #, kde-format
 msgctxt "@label:slider"
 msgid "Background opacity"
 msgstr "背景不透明度"
 
-#: settings/MarkNoteGeneralPage.qml:96
+#: settings/MarkNoteGeneralPage.qml:86
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1%"
 msgstr "%1%"
 
-#: settings/MarkNoteGeneralPage.qml:125
+#: settings/MarkNoteGeneralPage.qml:112
 #, kde-format
 msgid "Use compact notes list"
 msgstr "使用簡潔筆記列表"
 
-#: settings/MarkNoteGeneralPage.qml:126
+#: settings/MarkNoteGeneralPage.qml:113
 #, kde-format
 msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr "筆記列表只顯示各筆記標題，不顯示日期，並且降低間隔"
 
-#: settings/MarkNoteGeneralPage.qml:140
+#: settings/MarkNoteGeneralPage.qml:127
 #, kde-format
 msgid "Editor Settings"
 msgstr "編輯器設定"
 
-#: settings/MarkNoteGeneralPage.qml:147
+#: settings/MarkNoteGeneralPage.qml:135
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font family:"
 msgstr "字型家族："
 
-#: settings/MarkNoteGeneralPage.qml:171
+#: settings/MarkNoteGeneralPage.qml:157
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font size:"
 msgstr "字型大小："
 
-#: settings/MarkNoteGeneralPage.qml:189
+#: settings/MarkNoteGeneralPage.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
 msgstr "在程式碼區塊裡顯示行號"
 
-#: settings/MarkNoteGeneralPage.qml:201
+#: settings/MarkNoteGeneralPage.qml:183
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
 msgstr ""
 
-#: settings/MarkNoteGeneralPage.qml:214
+#: settings/MarkNoteGeneralPage.qml:194
 #, kde-format
 msgid "Use full editor width for the content"
 msgstr "為內容使用完整編輯器寬度"
 
-#: settings/MarkNoteGeneralPage.qml:215
+#: settings/MarkNoteGeneralPage.qml:195
 #, kde-format
 msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr "讓筆記內容使用編輯器的全部寬度，而非限制在中間的一定寬度"
 
-#: settings/MarkNoteGeneralPage.qml:237
+#: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
 msgstr "文字寬度"
 
-#: settings/MarkNoteGeneralPage.qml:242
+#: settings/MarkNoteGeneralPage.qml:220
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
