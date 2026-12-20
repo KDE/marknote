@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:00+0000\n"
-"PO-Revision-Date: 2026-12-17 09:45+0400\n"
+"PO-Revision-Date: 2026-12-19 08:31+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -251,15 +251,14 @@ msgid "Copied to clipboard!"
 msgstr "نُسخ إلى الحافظة!"
 
 #: qml/BlockMath.qml:90
-#, fuzzy, kde-format
-#| msgid "Diagram rendering failed. Check Mermaid syntax."
+#, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr "فشل عرض المخطط. تحقق من صياغة Mermaid."
+msgstr "فشل عرض LaTeX. تحقق من صيغة المعادلة."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "أدخل معادلة LaTeX…"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
@@ -392,15 +391,14 @@ msgid "Flowchart, sequence, or architecture diagram"
 msgstr "مخطط انسيابي أو تسلسلي أو معماري"
 
 #: qml/components/SlashMenuPopup.qml:33
-#, fuzzy, kde-format
-#| msgid "Code Block"
+#, kde-format
 msgid "Math Block"
-msgstr "كتلة شفرة"
+msgstr "كتلة رياضية"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "كتلة معادلة LaTeX الرياضية"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
@@ -1441,7 +1439,7 @@ msgstr "أظهر أرقام الأسطر كتل الشفرات"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "إظهار خلفية المخططات والكتل الرياضية"
 
 #: settings/MarkNoteGeneralPage.qml:194
 #, kde-format
