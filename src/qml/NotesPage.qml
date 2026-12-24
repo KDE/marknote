@@ -15,7 +15,6 @@ import org.kde.kitemmodels 1.0 as KItemModels
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.delegates as Delegates
 import org.kde.kirigamiaddons.components as Components
-import org.kde.kirigamiaddons.treeview 1.0 as KTreeView
 
 pragma ComponentBehavior: Bound
 
@@ -543,7 +542,7 @@ Kirigami.ScrollablePage {
 
         Components.ConvergentContextMenu {
             id: menu
-            property Delegates.RoundedItemDelegate delegateItem
+            property Delegates.RoundedTreeDelegate delegateItem
 
             Kirigami.Action {
                 text: KI18n.i18nc("@action:inmenu", "Rename")
@@ -638,7 +637,7 @@ Kirigami.ScrollablePage {
             }
         }
 
-        delegate: Delegates.RoundedItemDelegate {
+        delegate: Delegates.RoundedTreeDelegate {
             id: delegateItem
 
             Kirigami.Theme.inherit: false
@@ -648,20 +647,14 @@ Kirigami.ScrollablePage {
             required property string path
             required property string color
             required property var date
-            required property int index
             required property url fileUrl
             required property bool isFolder
             property alias renameField: renameField
             property bool isRenaming: false
 
-            required property int kDescendantLevel
-            required property bool kDescendantExpandable
-            required property bool kDescendantExpanded
-            required property var kDescendantHasSiblings
-
             readonly property string normPath: root.cleanPath(path)
             readonly property bool isRelevant: normPath !== root.normRoot && normPath.startsWith(root.normRoot)
-            readonly property int visualLevel: Math.max(1, (normPath.match(/\//g) || []).length - root.rootDepth)
+            kDescendantLevel: Math.max(1, (normPath.match(/\//g) || []).length - root.rootDepth)
 
             property bool isDropTarget: false
 
@@ -669,8 +662,13 @@ Kirigami.ScrollablePage {
             height: isRelevant ? implicitHeight : 0
             enabled: isRelevant
 
-
-
+            padding: {
+                if (Config.compactList) {
+                    return Kirigami.Units.smallSpacing;
+                }
+                return Kirigami.Settings.tabletMode ? Kirigami.Units.largeSpacing : Kirigami.Units.mediumSpacing;
+            }
+            verticalPadding: padding
 
             function updateColor(): void {
                 if (!delegateItem.background || !ApplicationWindow.window) {
@@ -789,22 +787,6 @@ Kirigami.ScrollablePage {
             contentItem: RowLayout{
                 spacing: 0
 
-                KTreeView.TreeViewDecoration {
-                    Layout.fillHeight: true
-                    Layout.topMargin: -delegateItem.topPadding
-                    Layout.bottomMargin: -delegateItem.bottomPadding
-                    Layout.rightMargin: Kirigami.Units.smallSpacing
-
-                    model: notesProxyModel
-                    parentDelegate: delegateItem
-                    index: delegateItem.index
-
-                    kDescendantLevel: delegateItem.visualLevel
-                    kDescendantHasSiblings: delegateItem.kDescendantHasSiblings
-                    kDescendantExpandable: delegateItem.kDescendantExpandable
-                    kDescendantExpanded: delegateItem.kDescendantExpanded
-                }
-
                 ColumnLayout {
                     Layout.fillWidth: true
                     Layout.fillHeight: true
@@ -818,7 +800,6 @@ Kirigami.ScrollablePage {
 
                     Label {
                         Layout.fillWidth: true
-                        Layout.leftMargin: Kirigami.Units.smallSpacing
                         Layout.preferredHeight: renameField.implicitHeight
                         verticalAlignment: Text.AlignVCenter
 
@@ -833,7 +814,6 @@ Kirigami.ScrollablePage {
                         id: renameField
 
                         Layout.fillWidth: true
-                        Layout.leftMargin: Kirigami.Units.smallSpacing
 
                         text: delegateItem.name
                         visible: enabled
@@ -885,12 +865,10 @@ Kirigami.ScrollablePage {
                     }
 
                     Label {
-                        Layout.leftMargin: Kirigami.Units.smallSpacing
                         text: delegateItem.date ? Qt.formatDateTime(delegateItem.date, Qt.DefaultLocaleShortDate) : ""
                         // font.pointSize: Kirigami.Theme.smallFont.pointSize
                         color: Kirigami.Theme.disabledTextColor
                         Layout.fillWidth: true
-                        Layout.bottomMargin: Kirigami.Units.smallSpacing
                         elide: Qt.ElideRight
                         visible: text !== "" && !(delegateItem.kDescendantExpandable || delegateItem.isFolder) && !Config.compactList
                     }
@@ -949,10 +927,6 @@ Kirigami.ScrollablePage {
             }
 
             highlighted: NavigationController.absoluteNotePath === delegateItem.normPath || delegateItem.isDropTarget
-            topPadding:    Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing
-            bottomPadding: Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing
-            rightPadding:  (Config.compactList ? Kirigami.Units.smallSpacing : Kirigami.Units.mediumSpacing) + delegateItem.rightInset
-
         }
 
         Kirigami.PlaceholderMessage {
