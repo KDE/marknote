@@ -1075,7 +1075,7 @@
     <display_length compare="ge">360</display_length>
   </requires>
   <launchable type="desktop-id">org.kde.marknote.desktop</launchable>
-  <developer id="org.kde">
+  <developer id="kde.org">
     <name translate="no">KDE</name>
     <url>https://kde.org</url>
   </developer>
