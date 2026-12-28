@@ -103,7 +103,7 @@
     <p xml:lang="ka">Marknote საშუალებას გაძლევთ, შექმნათ მდიდარი ტექსტის მქონე შენიშვნები და ისინი ბლოკნოტებში იოლად დაანაწილოთ. თქვენი ბლოკნოტები შეგიძლიათ, მოირგოთ, მათთვის სათითაოდ ხატულის და მახვილის ფერის არჩევით, რითიც მათ შორის სწორის არჩევას გააიოლებთ. თქვენი შენიშვნები შენახულია Markdown-ის ფაილების სახით თქვენი დოკუმენტების საქაღალდეში, რითიც გაგიიოლებთ შენიშვნების პოვნას როგორც პროგრამის შიგნით, ისე გარეთ.</p>
     <p xml:lang="ko">Marknote를 사용하면 서식 있는 텍스트 노트를 작성하고 공책 단위로 관리할 수 있습니다. 각각 노트별 아이콘과 강조색을 선택하여 개인화할 수 있습니다. 또한 노트별 쉬운 구분과 손쉬운 식별이 가능합니다. 내 문서 폴더 아래에 마크다운 형식으로 저장되며, Marknote 앱 내부뿐만 아니라 외부에서도 쉽게 사용할 수 있습니다.</p>
     <p xml:lang="lt">Marknote jums leidžia kurti raiškius tekstinius užrašus ir lengvai sisteminti juos į bloknotus. Galite pritaikyti sau bloknotus kiekvienam iš jų pasirinkdami piktogramą ir paryškinimo spalvą, kad tokiu būdu lengvai juos atskirtumėte ir turėtumėte užrašus po ranka. Jūsų užrašai įrašomi jūsų dokumentų aplanke kaip Markdown failai, tokiu būdu galite lengvai naudotis užrašais ne tik Marknote programoje, bet ir už jos ribų.</p>
-    <p xml:lang="lv">„Marknote“ ļauj izveidot piezīmes formatētā tekstā un tās viegli sakārtot piezīmju grāmatiņās. Savas piezīmju grāmatiņas varat personalizēt, katrai izvēloties ikonu un akcenta krāsu. Tas atvieglo to atšķiršanu un ļaus piezīmēm vienmēr būt ātri atrodamām. Programma piezīmes saglabās kā „markdown“ datnes dokumentu mapē, tāpēc tām varēsit viegli piekļūt gan no „Marknote“, gan citām programmām.</p>
+    <p xml:lang="lv">„Marknote“ ļauj izveidot piezīmes formatētā tekstā un tās viegli sakārtot piezīmju grāmatiņās. Savas piezīmju grāmatiņas varat personalizēt, katrai izvēloties ikonu un akcenta krāsu. Tas atvieglo to atšķiršanu un ļaus piezīmēm vienmēr būt ātri atrodamām. Lietotne piezīmes saglabās kā „markdown“ datnes dokumentu mapē, tāpēc tām varēsit viegli piekļūt gan no „Marknote“, gan citām lietotnēm.</p>
     <p xml:lang="nl">Marknote laat u opgemaakte tekst notities maken en ze gemakkelijk organiseren in notitieboeken. U kunt uw notitieboeken personaliseren door een pictogram te kiezen en een accentueringskleur voor elkeen, waarmee het gemakkelijk is ze te onderscheiden en uw notities binnen handbereik te houden. Uw notities worden bewaard als Markdown-bestanden in uw map Documenten, waarmee het gemakkelijk is om uw notities buiten Marknote te gebruiken evenals in de toepassing.</p>
     <p xml:lang="nn">Marknote lèt deg skriv tekstnotat med formatering og organisera dei i notatbøker. Du kan personalisera notatbøkene ved å velja ikon og farge, slik at du lettare kan skilja dei frå kvarandre og finna fram. Notata vert lagra som vanlege Markdown-filer i «Dokument»-mappa, så du har enkel tilgang til dei òg frå andre program.</p>
     <p xml:lang="pl">Marknote umożliwia tworzenie sformatowanych notatek i łatwe zarządzanie nimi w notatnikach. Możesz dostosować swoje notatniki, wybierając im ikony i barwy akcentujące, co czyni je łatwo rozróżnialnymi, a notatki są wtedy zawsze pod ręką. Twoje notatki są zapisywane jako pliki Markdown w twoim katalogu dokumentów, czyniąc łatwym ich używanie poza Marknote, jak i w nim samym.</p>
@@ -150,6 +150,7 @@
         <p xml:lang="it">Ora disponiamo di un editor a blocchi completo, simile a quello che potresti conoscere da applicazioni come Notion. Ogni elemento costituisce un blocco autonomo, il che consente di riorganizzare rapidamente le note e, aspetto ancora più importante, ci offre un controllo totale sulla loro visualizzazione.</p>
         <p xml:lang="ka">ახლა გვაქვს სრულფუნქციური ბლოკის რედაქტორი, რომელიც შეგიძლიათ იცოდეთ ისეთი პროგრამებიდან, როგორიცაა Notion. თითოეულ ელემენტს ახლა საკუთარი ბლოკი აქვს, ამიტომ შეგიძლიათ, სწრაფად გადაალაგოთ თქვენი შენიშვნებ და რაც მთავარია, გვაძლევს სრულ კონტროლს შენიშვნის რენდერზე.</p>
         <p xml:lang="lt">Nuo šiol turime visavertį blokų redaktorių, kaip tą, kurį galimai matėte tokiose programose kaip Notion. Dabar kiekvienas elementas turi nuosavą bloką, kas savo ruožtu leidžia greitai pertvarkyti užrašus, o svarbiausia, leidžia visiškai valdyti užrašų atvaizdavimą.</p>
+        <p xml:lang="lv">Tagad mums ir pilnvērtīgs bloku redaktors, kādu jūs, iespējams, pazīstat no tādām lietotnēm kā „Notion“. Katrs elements tagad ir atsevišķs bloks, kas ļauj ātri pārkārtot piezīmes un, pats galvenais, dod mums pilnu kontroli pār piezīmju attēlošanu.</p>
         <p xml:lang="nl">We beschikken nu over een volwaardige blokbewerker, vergelijkbaar met wat u wellicht kent van toepassingen zoals Notion. Elk element vormt nu een apart blok, waardoor u uw notities snel kunt herschikken. Belangrijker nog: het geeft ons volledige controle over de manier waarop notities worden weergegeven.</p>
         <p xml:lang="pt-BR">Agora contamos com um editor baseado em blocos completo, semelhante ao que você talvez conheça de aplicativos como o Notion. Cada elemento funciona como um bloco individual, o que permite reorganizar suas anotações rapidamente e, mais importante, nos dá controle total sobre a renderização das notas.</p>
         <p xml:lang="ru">Теперь в Marknote полноценный блочный редактор, как в Notion и похожих приложениях. Каждый элемент стал отдельным блоком: заметки легко перестраивать, а главное, у нас появился полный контроль над отрисовкой заметок.</p>
@@ -167,6 +168,7 @@
         <p xml:lang="it">Il nuovo editor offre un supporto completo per l'annidamento in Markdown: ciò significa che è possibile inserire elenchi all'interno di citazioni, codice all'interno di citazioni, codice all'interno di elenchi e qualsiasi altra combinazione di elementi che ti venga in mente.</p>
         <p xml:lang="ka">ახალი რედაქტორი საშუალებას გაძლევთ, სრულად გამოიყენოთ Markdown-ის ერთმანეთში ჩასმა, რაც ნიშნავს, რომ შეგიძლიათ, იქონიოთ სიები ციტატაში, კოდი ციტატაში, კოდი სიებში და ყველა შესაძლო კომბინაცია, რაც კი თავში აზრად მოგივათ.</p>
         <p xml:lang="lt">Naujas redaktorius pateikia visą Markdown įdėtį, o tai reiškia, kad galite turėti sąrašus citatose, kodą citatose, kodą sąrašuose ir visokiausias įmanomas elementų kombinacijas.</p>
+        <p xml:lang="lv">Jaunais redaktors piedāvā pilnu „Markdown“ elementu ligzdošanu — sarakstus citātos, kodu citātos, kodu sarakstos un jebkuru citu elementu kombināciju, kādu varat iedomāties.</p>
         <p xml:lang="nl">De nieuwe bewerker biedt volledige ondersteuning voor geneste Markdown; zo kunt u lijsten in citaten plaatsen, code in citaten, code in lijsten, en elke andere denkbare combinatie van elementen.</p>
         <p xml:lang="pt-BR">O novo editor oferece suporte completo a elementos aninhados em Markdown; isso significa que você pode incluir listas dentro de citações, blocos de código dentro de citações, código dentro de listas e qualquer outra combinação de elementos que você possa imaginar.</p>
         <p xml:lang="ru">Новый редактор полностью поддерживает вложенность Markdown: списки в цитатах, код в цитатах, код в списках и любые другие сочетания элементов.</p>
@@ -184,6 +186,7 @@
         <p xml:lang="it">I blocchi di codice offrono ora l'evidenziazione della sintassi per la maggior parte dei linguaggi e consentono di copiarne rapidamente il contenuto.</p>
         <p xml:lang="ka">კოდის ბლოკებს ახლა სინტაქსის გამოკვეთის საშუალება აქვს ენების უმრავლესობისთვის და საშუალებას გაძლევთ, სწრაფად დააკოპიროთ მათი შემცველობა.</p>
         <p xml:lang="lt">Dabar kodo blokai pateikia daugelio kalbų sintaksės paryškinimą ir leidžia greitai nukopijuoti jų turinį.</p>
+        <p xml:lang="lv">Koda blokos tagad ir sintakses izcelšana lielākajai daļai valodu, un to saturu var ātri nokopēt.</p>
         <p xml:lang="nl">Codeblokken bieden nu syntaxis accentuering voor de meeste programmeertalen en maken het mogelijk om de inhoud ervan snel te kopiëren.</p>
         <p xml:lang="pt-BR">Os blocos de código agora oferecem destaque de sintaxe para a maioria das linguagens e permitem copiar rapidamente o seu conteúdo.</p>
         <p xml:lang="ru">В блоках кода появилась подсветка синтаксиса для большинства языков и возможность быстро скопировать их содержимое.</p>
@@ -210,6 +213,7 @@
         <p xml:lang="it">Questa versione è ricca di nuove funzionalità, tra cui il supporto per le sottocartelle, un effetto di sfocatura dello sfondo opzionale, la ricerca delle note nella barra dei comandi e il completamento automatico delle emoji.</p>
         <p xml:lang="ka">ეს ვერსია შეიცავს მრავალ ისეთ ახალ ფუნქციას, როგორიცაა ქვესაქაღალდეების მხარდაჭერა, არასავალდებულო ფონის დაბინდვის ეფექტი, შენიშვნის ძებნა ბრძანების სტრიქონიდან და ემოჯის ავტოდასრულება.</p>
         <p xml:lang="lt">Šioje laidoje yra daugybė naujų ypatybių, įskaitant poaplankių palaikymą, pasirinktinį fono suliejimo efektą, užrašų paiešką komandų juostoje ir automatinį jaustukų užbaigimą.</p>
+        <p xml:lang="lv">Šajā laidienā ir daudz jaunu iespēju, tostarp apakšmapju atbalsts, neobligāts fona aizmiglojuma efekts, piezīmju meklēšana komandjoslā un emocijzīmju automātiskā pabeigšana.</p>
         <p xml:lang="nl">Deze uitgave zit boordevol nieuwe functies, waaronder ondersteuning voor submappen, een optioneel achtergrondvervagingseffect, notities zoeken in de opdrachtbalk en automatische aanvulling van emoji's.</p>
         <p xml:lang="pt-BR">Esta versão está repleta de novos recursos, incluindo suporte para subpastas, um efeito opcional de desfoque de fundo, busca de notas na barra de comandos e preenchimento automático de emojis.</p>
         <p xml:lang="ru">В этом выпуске представлено множество новых функций: поддержка вложенных папок, необязательный эффект размытия фона, поиск заметок в командной строке и автозавершение эмодзи.</p>
@@ -238,6 +242,7 @@
         <p xml:lang="it">Rilascio con piccole correzioni di bug, principalmente per risolvere il problema di eliminazione dei taccuini e apportare altre piccole modifiche.</p>
         <p xml:lang="ka">პატარა გამოცემა შეცდომების გასწორება. ძირითადად ეხება ბლოკნოტების წაშლას და სხვა პატარა ცვლილებებს.</p>
         <p xml:lang="lt">Maža klaidų pataisymų laida, daugiausiai, kada būtų ištaisytas bloknotų ištrynimas ir atlikti kai kurie kiti smulkūs pakeitimai.</p>
+        <p xml:lang="lv">Neliels kļūdu labojumu laidiens, galvenokārt piezīmju grāmatiņu dzēšanas labojums un dažas citas sīkas izmaiņas.</p>
         <p xml:lang="nl">Uitgave met kleine reparaties van fouten, voornamelijk om het verwijderen van notitieboeken te verhelpen en enkele andere kleine wijzigingen door te voeren.</p>
         <p xml:lang="pt-BR">Pequena atualização com correções de bugs, principalmente para corrigir a exclusão de cadernos e algumas outras pequenas alterações.</p>
         <p xml:lang="ru">Выпуск с исправлением небольших ошибок, в основном для устранения проблем с удалением записных книжек и некоторыми другими незначительными изменениями.</p>
@@ -267,6 +272,7 @@
         <p xml:lang="it">Marknote 1.5.1 include diverse correzioni di bug, tra cui quelle relative a problemi specifici durante le operazioni di copia e incolla. Questa versione introduce anche alcuni piccoli miglioramenti, come l'evidenziazione della sintassi nella modalità sorgente e un caricamento più rapido delle immagini.</p>
         <p xml:lang="ka">Marknote 1.5.1 შეიცავს სხვადასხვა შეცდომის გასწორებას, კოპირებისა და ჩასმის პრობლემების ჩათვლით. ეს გამოცემა ასევე ამატებს რამდენიმე ისე მცირე გაუმჯობესებას, როგორიცაა სინტაქსის გამოკვეთა წყაროს რეჟიმში და უფრო სწრაფი გამოსახულების ჩატვირთვა.</p>
         <p xml:lang="lt">Marknote 1.5.1 laidoje yra įvairūs klaidų pataisymai, įskaitant tuos, kurie skirti konkrečioms kopijavimo ir įdėjimo problemoms išspręsti. Šioje laidoje taip pat yra pridėti kai kurie smulkūs patobulinimai, tokie kaip sintaksės paryškinimas šaltinio veiksenoje ir greitesnis paveikslų įkėlimas.</p>
+        <p xml:lang="lv">„Marknote“ 1.5.1 satur dažādus kļūdu labojumus, tostarp labojumus konkrētām problēmām, kopējot un ielīmējot. Šis laidiens pievieno arī dažus sīkus uzlabojumus, piemēram, sintakses izcelšanu pirmkoda režīmā un ātrāku attēlu ielādi.</p>
         <p xml:lang="nl">Marknote 1.5.1 bevat verschillende reparaties van fouten, inclusief diegenen voor specifieke problemen bij kopiëren en plakken. Deze uitgave voegt ook enige kleine verbeteringen toe zoals accentuering van syntaxis in de modus broncode en sneller laden van een afbeelding.</p>
         <p xml:lang="pt-BR">O Marknote 1.5.1 contém diversas correções de bugs, incluindo aquelas para problemas específicos ao copiar e colar. Esta versão também adiciona algumas pequenas melhorias, como o realce de sintaxe no modo de código-fonte e carregamento de imagens mais rápido.</p>
         <p xml:lang="ru">В Marknote 1.5.1 исправлены различные ошибки, в том числе связанные с копированием и вставкой. Также добавлены небольшие улучшения, такие как подсветка синтаксиса в режиме исходного кода и ускоренная загрузка изображений.</p>
@@ -298,6 +304,7 @@
         <p xml:lang="it">Marknote 1.5 introduce nuove importanti funzionalità come la modalità Sorgente per la modifica del Markdown grezzo, collegamenti in stile wiki tra notebook e un'estensione di KRunner per aprire rapidamente le note dal desktop Plasma. La versione migliora inoltre l'organizzazione delle note, la formattazione automatica dell'editor, la gestione dei contenuti multimediali, le animazioni dell'interfaccia utente e la stabilità generale con numerosi aggiornamenti sulla qualità della vita e correzioni di bug.</p>
         <p xml:lang="ka">Marknote 1.5 წარმოგიდგენთ ისეთი ფუნქციებს, როგორიცაა წყაროს რეჟიმი დაუმუშავებელი Markdown-ის ჩასასწორებლად, ბლოკნოტებსშორისი ვიკის სტილის ბმულები და KRunner-ის დამატება შენიშვნების Plasma-ის სამუშაო მაგიდიდან სწრაფად გასახსნელად. ამ გამოცემაში ასევე გაუმჯობესდა შენიშვნების ორგანიზაცია, რედაქტორის ავტოდაფორმატება, მედიის დამუშავება, ინტერფეისის ანიმაცია და ზოგადი სტაბილურობა მრავალი შეცდომის გასწორებით.</p>
         <p xml:lang="lt">Marknote 1.5 pristato naujas svarbias ypatybes, tokias kaip šaltinio veiksena, skirta neapdorotam Markdown taisymui, vikio stiliaus nuorodos tarp bloknotų, ir KRunner įskiepis, skirtas greitai atverti užrašus iš Plasma darbalaukio. Laida taip pat patobulina užrašų tvarkymą, automatinį redaktoriaus formatavimą, medijos apdorojimą, naudotojo sąsajos animacijas ir bendrą stabilumą kartu su daugeliu atnaujinimų ir klaidų pataisymų.</p>
+        <p xml:lang="lv">„Marknote“ 1.5 ievieš nozīmīgas jaunas iespējas: pirmkoda režīmu neapstrādāta „Markdown“ rediģēšanai, vikiem līdzīgas saites starp piezīmju grāmatiņām un „KRunner“ spraudni ātrai piezīmju atvēršanai no „Plasma“ darbvirsmas. Laidiens uzlabo arī piezīmju kārtošanu, redaktora automātisko formatēšanu, multivides apstrādi, lietotāja saskarnes animācijas un vispārējo stabilitāti, kā arī ietver daudzus ērtību uzlabojumus un kļūdu labojumus.</p>
         <p xml:lang="nl">Marknote 1.5 introduceert belangrijke nieuwe functies zoals de bronmodus voor het bewerken van onbewerkte Markdown-tekst, wiki-achtige koppelingen tussen notitieboeken en een KRunner-plug-in voor het snel openen van notities vanuit het Plasma-bureaublad. De uitgave verbetert ook de organisatie van notities, de automatische opmaak van de bewerker, de mediaverwerking, de UI-animaties en de algehele stabiliteit met veel verbeteringen en reparaties van fouten.</p>
         <p xml:lang="pt-BR">O Marknote 1.5 introduz novas funcionalidades importantes, como o Modo de Código-Fonte para edição de Markdown puro, links entre blocos de notas no estilo wiki e um plugin para KRunner que permite abrir notas rapidamente a partir da área de trabalho Plasma. Esta versão também aprimora a organização de notas, a formatação automática do editor, o gerenciamento de mídia, as animações da interface do usuário e a estabilidade geral, com diversas melhorias de usabilidade e correções de bugs.</p>
         <p xml:lang="ru">В Marknote 1.5 добавлены ключевые возможности, такие как режим исходного кода для редактирования Markdown, вики-ссылки между записными книжками и модуль для KRunner для быстрого открытия заметок из рабочего стола Plasma. Также улучшена организация заметок, автоматическое форматирование в редакторе, обработка медиафайлов, анимация интерфейса и общая стабильность за счёт множества улучшений и исправлений ошибок.</p>
@@ -328,6 +335,7 @@
         <p xml:lang="it">Questa versione contiene un gran numero di correzioni di bug e piccoli miglioramenti.</p>
         <p xml:lang="ka">ეს რელიზი შეცდომების გასწორებებისა და პატარა გაუმჯობესებების დიდ რაოდენობას შეიცავს.</p>
         <p xml:lang="lt">Šioje laidoje yra daug klaidų pataisymų ir smulkių patobulinimų.</p>
+        <p xml:lang="lv">Šajā laidienā ir daudz kļūdu labojumu un sīku uzlabojumu.</p>
         <p xml:lang="nl">Deze uitgave bevat een groot aantal reparaties van bugs en kleine verbeteringen.</p>
         <p xml:lang="pt-BR">Esta versão contém um grande número de correções de bugs e pequenas melhorias.</p>
         <p xml:lang="ru">В этой версии исправлено множество ошибок и внесены небольшие улучшения.</p>
@@ -352,6 +360,7 @@
           <li xml:lang="it">Ora è possibile annullare e ripristinare le modifiche nella finestra dello schizzo rapido</li>
           <li xml:lang="ka">ახლა შეგიძლიათ ცვლილებების გაუქმება და დაბრუნდება სწრაფი ესკიზის დიალოგში</li>
           <li xml:lang="lt">Nuo šiol galite atšaukti ir grąžinti pakeitimus greito eskizo dialoge</li>
+          <li xml:lang="lv">Ātrās skices dialoglodziņā tagad var atsaukt un atkārtot izmaiņas</li>
           <li xml:lang="nl">U kunt nu wijzigingen ongedaan maken en opnieuw doen in de dialoog snelle schets</li>
           <li xml:lang="pt-BR">Agora você pode desfazer e refazer alterações na caixa de diálogo de esboço rápido</li>
           <li xml:lang="ru">Реализована возможность отмены и повтора изменений в диалоге быстрого наброска;</li>
@@ -376,6 +385,7 @@
           <li xml:lang="it">Ora è possibile trascinare e rilasciare le immagini</li>
           <li xml:lang="ka">ახლა შეგიძლიათ გადაათრიოთ და დააგდოთ გამოსახულებები</li>
           <li xml:lang="lt">Nuo šiol galite tempti paveikslus</li>
+          <li xml:lang="lv">Tagad var vilkt un nomest attēlus</li>
           <li xml:lang="nl">U kunt nu afbeeldingen slepen en loslaten</li>
           <li xml:lang="pt-BR">Agora você pode arrastar e soltar imagens</li>
           <li xml:lang="ru">Добавлена возможность перетаскивания изображений мышью;</li>
@@ -400,6 +410,7 @@
           <li xml:lang="it">La vista principale non scompare più quando si ridimensionano le barre laterali</li>
           <li xml:lang="ka">მთავარი ხედი აღარ გაქრება გვერდითი პანელების ზომის შეცვლისას</li>
           <li xml:lang="lt">Pagrindinis rodinys daugiau nebeišnyksta, kai keičiamas šoninių juostų dydis</li>
+          <li xml:lang="lv">Galvenais skats vairs nepazūd, mainot sānu joslu izmēru</li>
           <li xml:lang="nl">Het hoofdvenster verdwijnt niet langer wanneer de zijbalken worden verkleind of vergroot.</li>
           <li xml:lang="pt-BR">A visualização principal não desaparece mais ao redimensionar as barras laterais</li>
           <li xml:lang="ru">Главное окно больше не скрывается при изменении размера боковых панелей;</li>
@@ -423,6 +434,7 @@
           <li xml:lang="it">Sono stati risolti i problemi con le finestre di eliminazione</li>
           <li xml:lang="ka">გასწორდა შეცდომები წაშლის დიალოგებში</li>
           <li xml:lang="lt">Pataisytos klaidos susijusios su ištrynimo dialogais</li>
+          <li xml:lang="lv">Ir salabotas problēmas ar dzēšanas dialoglodziņiem</li>
           <li xml:lang="nl">Problemen met verwijderingsdialoogvensters zijn opgelost</li>
           <li xml:lang="pt-BR">Os problemas com as caixas de diálogo de exclusão foram corrigidos</li>
           <li xml:lang="ru">Исправлены проблемы с диалогами удаления;</li>
@@ -457,6 +469,7 @@
         <p xml:lang="it">Sugli schermi piccoli degli smartphone, si desidera avere più spazio possibile per scrivere e leggere i propri appunti. Marknote ora consente di nascondere la barra degli strumenti dell'editor sui dispositivi mobili, così da potersi concentrare sulle cose importanti e avere le opzioni di formattazione a portata di tocco.</p>
         <p xml:lang="ka">პატარა ტელეფონის ეკრანებზე თქვენ რაც შეიძლება, მეტი ადგილი გჭირდებათ თქვენი შენიშვნების დასაწერად და წასაკითხად. Marknote ახლა საშუალებას გაძლევთ, დამალოთ რედაქტორის ხელსაწყოთა პანელი მობილურზე, რომ საშუალება გქონდეთ, ფოკუსი საჭირო ელემენტებზე იქონიოთ და დაფორმატების პარამეტრებს სულ ერთი დატყაპუნება გაშორებდეთ.</p>
         <p xml:lang="lt">Mažuose telefono ekranuose norite kaip įmanoma daugiau vietos, kad galėtumėte rašyti ir skaityti savo užrašus. Dabar Marknote mobiliuosiuose įrenginiuose jums leidžia slėpti redaktoriaus įrankių juostą, kad galėtumėte sutelkti dėmesį į svarbius dalykus, tuo pačiu turėdami formatavimo parinktis vieno bakstelėjimo atstumu.</p>
+        <p xml:lang="lv">Mazos tālruņu ekrānos piezīmju rakstīšanai un lasīšanai ir vajadzīgs pēc iespējas vairāk vietas. „Marknote“ tagad ļauj mobilajās ierīcēs paslēpt redaktora rīkjoslu, lai varētu pievērsties galvenajam, bet formatēšanas iespējas joprojām ir tikai viena pieskāriena attālumā.</p>
         <p xml:lang="nl">Op kleine telefoonschermen wil je zoveel mogelijk ruimte om te schrijven en te lezen. Met Marknote kunt u nu de bewerkingswerkbalk op mobiele apparaten verbergen, zodat u zich kunt concentreren op de belangrijke zaken, terwijl de opmaakopties altijd binnen handbereik zijn.</p>
         <p xml:lang="pt-BR">Em telas pequenas de celulares, você precisa do máximo de espaço possível para escrever e ler suas anotações. O Marknote agora permite ocultar a barra de ferramentas do editor em dispositivos móveis, para que você possa se concentrar no que é importante, mantendo as opções de formatação sempre à mão.</p>
         <p xml:lang="ru">На небольших экранах телефонов для написания и чтения заметок нужно как можно больше места. В Marknote добавлена возможность скрывать панель инструментов редактора в мобильной версии, чтобы вы могли сосредоточиться на важном, а параметры форматирования оставались в одном касании.</p>
@@ -483,6 +496,7 @@
         <p xml:lang="it">Sul desktop, ora è possibile regolare la larghezza dell'elenco delle note e dell'editor trascinando il separatore, proprio come in altre applicazioni desktop.</p>
         <p xml:lang="ka">სამუშაო მაგიდაზე მუშაობისას ახლა შეგიძლიათ, გაასწოროთ შენიშვნების სიის და რედაქტორის სიგანე გამყოფის გადათრევით, როგორც ეს სხვა სამუშაო მაგიდის აპლიკაციებში ხდება.</p>
         <p xml:lang="lt">Darbalaukyje dabar galite reguliuoti užrašų sąrašo ir redaktoriaus plotį tempdami skirtuką, lygiai taip pat kaip ir kitose darbalaukio programose.</p>
+        <p xml:lang="lv">Darbvirsmā tagad var mainīt piezīmju saraksta un redaktora platumu, velkot atdalītāju — tāpat kā citās darbvirsmas lietotnēs.</p>
         <p xml:lang="nl">Op het bureaublad kunt u nu de breedte van de notitielijst en de bewerker aanpassen door de scheidingslijn te verslepen, net als in andere bureaubladtoepassingen.</p>
         <p xml:lang="pt-BR">Na versão para computador, agora você pode ajustar a largura da lista de notas e do editor arrastando o separador, assim como em outros aplicativos para desktop.</p>
         <p xml:lang="ru">На ПК теперь возможно настраивать ширину списка заметок и редактора, перетаскивая разделитель — как и в других приложениях для рабочего стола.</p>
@@ -513,6 +527,7 @@
         <p xml:lang="it">Ora è possibile annullare e ripristinare le modifiche utilizzando i pulsanti nell'interfaccia utente, anziché affidarsi alle scorciatoie da tastiera, il che è particolarmente utile se si utilizza una tastiera virtuale che potrebbe non avere un tasto Ctrl. Il menu dell'applicazione è stato riorganizzato e semplificato per renderlo meno disordinato.</p>
         <p xml:lang="ka">ახლა შეგიძლიათ, გააუქმოთ და დააბრუნოთ ცვლილებები ინტერფეისის ღილაკებით, კლავიატურის მალსახმობებზე დაყრდნობის გარეშე, რაც განსაკუთრებულად სასარგებლოა, თუ იყენებთ ვირტუალურ კლავიატურას, რომელსაც შეიძლება, ღილაკი Ctrl არ ჰქონდეს. აპლიკაციის მენიუ გადალაგდა და გამარტივდა, რომ ნაკლებად გადატვირთული იყოს.</p>
         <p xml:lang="lt">Dabar galite atšaukti ir grąžinti pakeitimus naudodami naudotojo sąsajos mygtukus, o ne sparčiuosius klavišus, kas savo ruožtu yra ypatingai naudinga tuo atveju, jei naudojate virtualią klaviatūrą, kurioje, galimai, nėra valdymo klavišo. Programos meniu buvo pertvarkytas ir supaprastintas, kad būtų mažiau užgriozdintas.</p>
+        <p xml:lang="lv">Tagad izmaiņas var atsaukt un atkārtot ar lietotāja saskarnes pogām, nevis tikai ar tastatūras saīsnēm. Tas īpaši noder, ja izmantojat virtuālo tastatūru, kurā var nebūt taustiņa Ctrl. Lietotnes izvēlne ir pārkārtota un vienkāršota, lai tā būtu pārskatāmāka.</p>
         <p xml:lang="nl">U kunt nu wijzigingen ongedaan maken en opnieuw uitvoeren met behulp van knoppen in de gebruikersinterface, in plaats van afhankelijk te zijn van sneltoetsen. Dit is vooral handig als u een virtueel toetsenbord gebruikt dat mogelijk geen Ctrl-toets heeft. Het toepassingsmenu is heringericht en vereenvoudigd om het overzichtelijker te maken.</p>
         <p xml:lang="pt-BR">Agora você pode desfazer e refazer alterações usando botões na interface do usuário, em vez de depender de atalhos de teclado, o que é especialmente útil se você estiver usando um teclado virtual que pode não ter uma tecla Control. O menu do aplicativo foi reorganizado e simplificado para ficar menos confuso.</p>
         <p xml:lang="ru">Теперь изменения можно отменять и повторять с помощью кнопок в интерфейсе, без необходимости использовать комбинации клавиш. Это особенно удобно при работе с виртуальной клавиатурой, на которой может отсутствовать клавиша «Control». Меню приложения было реорганизовано и упрощено для уменьшения беспорядка.</p>
@@ -538,6 +553,7 @@
         <p xml:lang="it">Abbiamo implementato collegamenti interattivi! Ora puoi aprirli facendo clic e tenendo premuto Ctrl.</p>
         <p xml:lang="ka">ჩვენ დავამატეთ განხორციელებული დაწკაპუნებადი ბმულები! მათ გასახსნელად ახლა Ctrl+წკაპი შეგიძლიათ, გამოიყენოთ.</p>
         <p xml:lang="lt">Mes pridėjome įgyvendintas spustelėjamas nuorodas! Dabar galite spustelėti laikydami nuspaudę Vald klavišą, kad jas atvertumėte.</p>
+        <p xml:lang="lv">Esam ieviesuši klikšķināmas saites! Tagad saites var atvērt, noklikšķinot uz tām ar nospiestu taustiņu Ctrl.</p>
         <p xml:lang="nl">We hebben aan te klikken koppelingen toegevoegd! U kunt nu met Ctrl-klik op koppelingen klikken om ze te openen.</p>
         <p xml:lang="pt-BR">Implementamos links clicáveis! Agora você pode clicar nos links enquanto pressiona Ctrl para abri-los.</p>
         <p xml:lang="ru">Реализованы ссылки, на которые можно нажимать. Теперь их можно открывать, нажав клавишу Ctrl и щёлкнув по ним.</p>
@@ -565,6 +581,7 @@
         <p xml:lang="it">Per semplificare il passaggio dall'applicazione di note corrente a Marknote, Marknote offre ora diverse opzioni di importazione. Per ora, è possibile importare le proprie note da KNotes e maildir.</p>
         <p xml:lang="ka">იმისათვის, რომ თქვენი შენიშვნების აპლიკაციიდან Marknote-ზე გადასვლა გაგიადვილოთ, ახლა Marknote რამდენიმე შემოტანის ვარიანტს გთავაზობთ. ჯერჯერობით შენიშვნების შემოტანა KNotes-იდან და maildir-იდან შეგიძლიათ.</p>
         <p xml:lang="lt">Tam, kad būtų lengviau persijungti iš esamos užrašų programos į Marknote, Marknote dabar siūlo keletą importavimo parinkčių. Kol kas galite importuoti užrašus iš KNotes ir maildir.</p>
+        <p xml:lang="lv">Lai būtu vieglāk pāriet no pašreizējās piezīmju lietotnes uz „Marknote“, „Marknote“ tagad piedāvā vairākas importēšanas iespējas. Pagaidām piezīmes var importēt no „KNotes“ un „Maildir“.</p>
         <p xml:lang="nl">Om de overstap van uw huidige notitie-toepassing naar Marknote te vergemakkelijken, biedt Marknote nu verschillende importopties. U kunt uw notities nu importeren vanuit KNotes en maildir.</p>
         <p xml:lang="pt-BR">Para facilitar a transição do seu aplicativo de notas atual para o Marknote, o Marknote agora oferece diversas opções de importação. Por enquanto, você pode importar suas notas do KNotes e do Maildir.</p>
         <p xml:lang="ru">Для упрощения перехода с текущего приложения для заметок на Marknote добавлена возможность импорта заметок из KNotes и maildir.</p>
@@ -592,6 +609,7 @@
         <p xml:lang="it">Versione di correzione dei bug contenente le seguenti correzioni:</p>
         <p xml:lang="ka">შეცდომების გასწორების რელიზი შეიცავს შემდეგი შეცდომის შესწორებას:</p>
         <p xml:lang="lt">Klaidų pataisymo laida, kurioje yra šie pataisymai:</p>
+        <p xml:lang="lv">Kļūdu labojumu laidiens ar šādiem labojumiem:</p>
         <p xml:lang="nl">Deze uitgave bevat een reeks reparaties van fouten met de volgende oplossingen:</p>
         <p xml:lang="pt-BR">Versão com correções de bugs contendo as seguintes correções:</p>
         <p xml:lang="ru">Выпуск с исправлением следующих ошибок:</p>
@@ -616,6 +634,7 @@
           <li xml:lang="it">Corregge il salvataggio del carattere</li>
           <li xml:lang="ka">გასწორდა ფონტის შენახვა</li>
           <li xml:lang="lt">Pataisytas šrifto įrašymas</li>
+          <li xml:lang="lv">Salabota fonta saglabāšana</li>
           <li xml:lang="nl">Opslaan van lettertype gerepareerd</li>
           <li xml:lang="pt-BR">Correção do salvamento de fonte</li>
           <li xml:lang="ru">Исправлено сохранение шрифта;</li>
@@ -639,6 +658,7 @@
           <li xml:lang="it">Ricorda l'ultimo stato della finestra</li>
           <li xml:lang="ka">ფანჯრის ბოლო მდგომარეობის დამახსოვრება</li>
           <li xml:lang="lt">Prisimenama paskutinė lango būsena</li>
+          <li xml:lang="lv">Tiek atcerēts pēdējais loga stāvoklis</li>
           <li xml:lang="nl">Status van laatste venster herinneren</li>
           <li xml:lang="pt-BR">Lembrar o último estado da janela</li>
           <li xml:lang="ru">Сохранение состояния окна при выходе;</li>
@@ -662,6 +682,7 @@
           <li xml:lang="it">Chiude la finestra dopo aver eliminato la nota</li>
           <li xml:lang="ka">დიალოგის დახურვა შენიშვნის წაშლის შემდეგ</li>
           <li xml:lang="lt">Ištrynus užrašus užveriamas dialogas</li>
+          <li xml:lang="lv">Pēc piezīmes dzēšanas dialoglodziņš tiek aizvērts</li>
           <li xml:lang="nl">Dialoog sluiten na verwijderen van notitie</li>
           <li xml:lang="pt-BR">Fechar a caixa de diálogo após excluir a nota</li>
           <li xml:lang="ru">Закрытие диалога после удаления заметки;</li>
@@ -685,6 +706,7 @@
           <li xml:lang="it">Corregge il doppio copia-incolla</li>
           <li xml:lang="ka">გასწორდა ორმაგი კოპირება/ჩასმა</li>
           <li xml:lang="lt">Pataisytas dvikartis kopijavimas ir įdėjimas</li>
+          <li xml:lang="lv">Salabota dubulta kopēšana un ielīmēšana</li>
           <li xml:lang="nl">Dubbel kopiëren plakken gerepareerd</li>
           <li xml:lang="pt-BR">Correção do copiar e colar duas vezes</li>
           <li xml:lang="ru">Исправлено двойное копирование и вставка;</li>
@@ -708,6 +730,7 @@
           <li xml:lang="it">Corregge la barra laterale che non è scorrevole quando si verifica un overflow dei taccuini</li>
           <li xml:lang="ka">გასწორდა გვერდითი ზოლის არაგადახვევადობა, როცა არსებობს შენიშვნების გადავსება</li>
           <li xml:lang="lt">Ištaisyta neslenkamos šoninės juostos klaida, kai yra bloknotų perpildymas</li>
+          <li xml:lang="lv">Salabota sānu josla, kuru nevarēja ritināt, ja piezīmju grāmatiņu bija pārāk daudz</li>
           <li xml:lang="nl">Lost het probleem op dat de zijbalk niet te schuiven is wanneer er te veel notitieboeken tegelijk worden weergegeven.</li>
           <li xml:lang="pt-BR">Correção do problema da barra lateral que não rola quando há excesso de cadernos</li>
           <li xml:lang="ru">Исправлена невозможность прокрутки боковой панели при переполнении списка записных книжек;</li>
@@ -742,6 +765,7 @@
         <p xml:lang="it">Abbiamo migliorato la gestione delle note con la possibilità di scegliere una cartella personalizzata in cui archiviare le note e abbiamo reso possibile passare da un ordinamento delle note alfabetico a quello per data. La barra laterale è ora comprimibile e abbiamo aggiunto una modalità di messa a fuoco in cui viene visualizzato tutto tranne l'editor di testo.</p>
         <p xml:lang="ka">ჩვენ გავაუმჯობესეთ შენიშვნების მართვა შესაძლებლობით, აირჩიოთ სასურველი საქაღალდე თქვენი შენიშვნების დასალაგებლად და შესაძლებელი გავხადეთ, შენიშვნების ანბანის მაგიერ თარიღით დაალაგოთ. გვერდითი პანელი ახლა აკეცვადია და ჩვენ დავამატეთ ფოკუსის რეჟიმი, სადაც ყველაფერია ნაჩვენები ტექსტური რედაქტორის გარდა.</p>
         <p xml:lang="lt">Mes patobulinome užrašų tvarkymą pridėdami galimybę pasirinkti tinkintą aplanką, kuriame galite saugoti savo užrašus, ir galimybę keisti užrašų rikiavimą, tiek abėcėlės tvarka, tiek pagal datą. Šoninę juostą dabar galima suskleisti, be to, pridėjome susikaupimo veikseną, kurioje rodoma viskas, išskyrus teksto redaktorių.</p>
+        <p xml:lang="lv">Esam uzlabojuši piezīmju pārvaldību: tagad var izvēlēties pielāgotu mapi piezīmju glabāšanai un mainīt piezīmju kārtošanu no alfabētiskas uz kārtošanu pēc datuma. Sānu joslu tagad var sakļaut, un esam pievienojuši fokusēšanās režīmu, kurā tiek rādīts tikai teksta redaktors.</p>
         <p xml:lang="nl">We hebben het notitiebeheer verbeterd door de mogelijkheid toe te voegen om een ​​aangepaste map te kiezen waarin u uw notities wilt opslaan en het mogelijk te maken om de sortering van notities te wijzigen van alfabetisch naar op datum. De zijbalk is nu inklapbaar en we hebben een focusmodus toegevoegd waarin alles behalve de teksteditor wordt weergegeven.</p>
         <p xml:lang="pt-BR">Aprimoramos o gerenciamento de notas com a possibilidade de escolher uma pasta personalizada para armazená-las e também possibilitamos alterar a ordem de classificação das notas de alfabética para por data. A barra lateral agora pode ser recolhida e adicionamos um modo de foco, no qual tudo, exceto o editor de texto, é exibido.</p>
         <p xml:lang="ru">Улучшено управление заметками: добавлена возможность выбора пользовательской папки для их хранения, а также изменения сортировки с алфавитной на сортировку по дате. Боковую панель теперь можно скрывать, а в режиме фокусировки отображается только текстовый редактор.</p>
@@ -772,6 +796,7 @@
         <p xml:lang="it">Se preferisci utilizzare Marknote semplicemente come editor Markdown, abbiamo reso possibile aprire qualsiasi file Markdown direttamente dal browser o dalla console. Inoltre, Marknote supporta i file Markdown con un cosiddetto «front matter», un metodo comune per iniettare metadati nel markdown nei generatori di siti web statici come Hugo e Jekyll.</p>
         <p xml:lang="ka">თუ თქვენ გირჩევნიათ, Marknote უბრალოდ Markdown-ის რედაქტორად გამოიყენოთ, ჩვენ ეს შესაძლებელი გავხადეთ უბრალოდ ნებისმიერი markdown-ის ფაილის პირდაპირ ფაილების მმართველიდან, ან კონსოლიდან გახსნით. დამატებით, Marknote-ს აქვს markdown-ის ფაილების მხარდაჭერა, რომლებსაც წინა მასალა ჰქვია, რომელიც მიღებული გზაა, მეტამონაცემები შეიტანოთ markdown-ში სტატიკური ვებგვერდების ისეთ გენერატორებში, როგორიცაა Hugo და Jekyll.</p>
         <p xml:lang="lt">Jei pageidaujate naudoti Marknote vien tik kaip Markdown redaktorių, mes sudarėme galimybę atverti bet kurį Markdown failą tiesiogiai iš failų naršyklės ar pulto. Be to, Marknote palaiko Markdown failus su taip vadinama priekinio plano medžiaga, kuri stacionariniuose internetinių svetainių generatoriuose, tokiuose kaip Hugo ar Jekyll, leidžia paprastai įterpti metaduomenis į Markdown.</p>
+        <p xml:lang="lv">Ja „Marknote“ vēlaties izmantot tikai kā „Markdown“ redaktoru, tagad jebkuru „Markdown“ datni var atvērt tieši no datņu pārlūka vai konsoles. Turklāt „Marknote“ atbalsta „Markdown“ datnes ar tā saukto ievadu (front matter) — izplatītu veidu, kā statisku tīmekļa vietņu ģeneratoros, piemēram, „Hugo“ un „Jekyll“, „Markdown“ datnēm pievienot metadatus.</p>
         <p xml:lang="nl">Als u Marknote liever alleen als Markdown-editor gebruikt, hebben we het mogelijk gemaakt om Markdown-bestanden rechtstreeks vanuit de bestandsbrowser of de console te openen. Daarnaast ondersteunt Marknote Markdown-bestanden met een zogenaamde front matter, een veelgebruikte methode om metadata toe te voegen aan Markdown in statische websitegeneratoren zoals Hugo en Jekyll.</p>
         <p xml:lang="pt-BR">Se você preferir usar o Marknote apenas como um editor de Markdown, agora é possível abrir qualquer arquivo Markdown diretamente do navegador de arquivos ou do console. Além disso, o Marknote suporta arquivos Markdown com o chamado front matter, uma forma comum de inserir metadados em Markdown em geradores de sites estáticos como Hugo e Jekyll.</p>
         <p xml:lang="ru">Если требуется использовать Marknote только как редактор Markdown, то файлы в этом формате можно открывать непосредственно из файлового менеджера или консоли. Кроме того, приложение поддерживает файлы Markdown с так называемым front matter — распространённым способом добавления метаданных в Markdown для генераторов статических сайтов, таких как Hugo и Jekyll.</p>
@@ -802,6 +827,7 @@
         <p xml:lang="it">In termini di supporto alle edizioni, il sottoinsieme di markdown supportato è nuovamente aumentato. Ora è possibile aggiungere e modificare tabelle. Inoltre, abbiamo iniziato a trasformare il markdown in linea direttamente in testo RTF durante la digitazione. Il supporto è limitato ad alcuni costrutti markdown, ma è probabile che aumenti nel tempo. Ora è possibile personalizzare il carattere utilizzato dall'editor.</p>
         <p xml:lang="ka">გამოცემის მხარდაჭერის თვალსაზრისით, markdown-ის მხარდაჭერა კიდევ უფრო გაიზარდა. ახლა შესაძლებელია ცხრილების დამატება და ჩასწორება. დამატებით, ჩვენ დავიწყეთ ხაზშივე markdown-ის გარდაქმნა მდიდარ ტექსტში რეალურ დროში, როცა თქვენ კრეფთ. მხარდაჭერა შეზღუდულია რამდენიმე markdown-ის კონსტრუქციაზე, მაგრამ დიდი შანსით ის მომავალში გაიზრდება. ახლა ასევე შეგიძლიათ რედაქტორის მიერ გამოყენებული ფონტის მორგებაც.</p>
         <p xml:lang="lt">Kalbant apie laidos palaikymą, Markdown poaibis ir vėl padidėjo. Dabar įmanoma pridėti ir taisyti lenteles. Be to, kai rašote, programa transformuoja įterptą Markdown tiesiogiai į raiškųjį tekstą. Palaikymas ribojamas iki kelių Markdown konstrukcijų, bet su laiku, greičiausiai, bus išplėstas. Dabar galite tinkinti redaktoriaus naudojamą šriftą.</p>
+        <p xml:lang="lv">Rediģēšanas ziņā atbalstītā „Markdown“ apakškopa atkal ir paplašināta. Tagad var pievienot un rediģēt tabulas. Turklāt esam sākuši rakstīšanas laikā iekļauto „Markdown“ formatējumu uzreiz pārvērst formatētā tekstā. Pagaidām tiek atbalstītas tikai dažas „Markdown“ konstrukcijas, bet laika gaitā to, visticamāk, kļūs vairāk. Tagad var pielāgot redaktorā izmantoto fontu.</p>
         <p xml:lang="nl">Wat betreft de ondersteuning voor bewerkingen is de subset van ondersteunde Markdown-formaten opnieuw uitgebreid. Het is nu mogelijk om tabellen toe te voegen en te bewerken. Daarnaast zijn we begonnen met het direct omzetten van inline Markdown naar opgemaakte tekst tijdens het typen. De ondersteuning is beperkt tot een paar Markdown-constructies, maar zal naar verwachting in de loop van de tijd worden uitgebreid. U kunt nu het lettertype aanpassen dat door de bewerker wordt gebruikt.</p>
         <p xml:lang="pt-BR">Em termos de suporte à edição, o subconjunto de Markdown suportado aumentou novamente. Agora é possível adicionar e editar tabelas. Além disso, começamos a transformar o Markdown embutido diretamente em texto formatado enquanto você digita. O suporte é limitado a algumas construções de Markdown, mas provavelmente crescerá com o tempo. Agora você pode personalizar a fonte usada pelo editor.</p>
         <p xml:lang="ru">Что касается поддержки редактирования, реализован расширенный набор элементов Markdown. Добавлена возможность создания и редактирования таблиц. Кроме того, введено преобразование встроенных элементов Markdown в форматированный текст по мере ввода. Поддержка пока ограничена несколькими конструкциями, но будет расширяться. Теперь можно настроить шрифт, используемый редактором.</p>
@@ -828,6 +854,7 @@
         <p xml:lang="it">Oltre a poter modificare il testo, ora è anche possibile creare schizzi direttamente da Marknote.</p>
         <p xml:lang="ka">ტექსტის ჩასწორების შესაძლებლობის გარდა ახლა ასევე შესაძლებელია, ესკიზები პირდაპირ Marknote-დან შექმნათ.</p>
         <p xml:lang="lt">Be galimybės taisyti tekstą, dabar taip pat įmanoma kurti eskizus tiesiogiai Marknote programoje.</p>
+        <p xml:lang="lv">Papildus teksta rediģēšanai tagad „Marknote“ var tieši veidot arī skices.</p>
         <p xml:lang="nl">Naast het bewerken van tekst is het nu ook mogelijk om rechtstreeks vanuit Marknote schetsen te maken.</p>
         <p xml:lang="pt-BR">Além de poder editar texto, agora também é possível criar esboços diretamente do Marknote.</p>
         <p xml:lang="ru">Теперь в Marknote добавлена возможность создавать наброски прямо из приложения, а не только редактировать текст.</p>
@@ -854,6 +881,7 @@
         <p xml:lang="it">Infine ci siamo assicurati che Marknote fosse pienamente utilizzabile quando utilizzato con Plasma Mobile.</p>
         <p xml:lang="ka">ბოლოს და ბოლოს ჩვენ ვიზრუნეთ, რომ Marknote სრულად გამოყენებადი იყოს Plasma Mobile-ისთან ერთად.</p>
         <p xml:lang="lt">Pagaliau pasirūpinome, kad Marknote būtų visiškai tinkama naudoti Plasma Mobile aplinkoje.</p>
+        <p xml:lang="lv">Visbeidzot esam parūpējušies, lai „Marknote“ būtu pilnībā lietojama „Plasma Mobile“ vidē.</p>
         <p xml:lang="nl">Tot slot hebben we ervoor gezorgd dat Marknote volledig bruikbaar is in combinatie met Plasma Mobile.</p>
         <p xml:lang="pt-BR">Por fim, garantimos que o Marknote fosse totalmente utilizável com o Plasma Mobile.</p>
         <p xml:lang="ru">Реализована полная поддержка Plasma Mobile.</p>
@@ -882,6 +910,7 @@
         <p xml:lang="it">Corregge un bug importante</p>
         <p xml:lang="ka">გასწორდა მნიშვნელოვანი შეცდომა</p>
         <p xml:lang="lt">Pataisyta svarbi klaida</p>
+        <p xml:lang="lv">Salabota svarīga kļūda</p>
         <p xml:lang="nl">Repareer een belangrijke bug</p>
         <p xml:lang="pt-BR">Correção de um bug importante</p>
         <p xml:lang="ru">Исправлена важная ошибка.</p>
@@ -916,6 +945,7 @@
         <p xml:lang="it">Marknote 1.1.0 è disponibile! Marknote è la nuova applicazione WYSIWYG per prendere appunti di KDE. Nonostante l'ultima versione sia stata rilasciata solo pochi giorni fa, abbiamo lavorato duramente per aggiungere alcune nuove funzionalità e, soprattutto, correggere alcuni bug.</p>
         <p xml:lang="ka">გამოვიდა Marknote 1.1.0! Marknote ახალი WYSIWYG შენიშვნების ჩასაწერი აპლიკაციაა KDE-ისგან. მიუხედავად იმისა, რომ ის სულ რამდენიმე დღის წინ გამოვიდა, ჩვენ ბევრი ვიმუშავეთ და დავამატეთ რამდენიმე ახალი ფუნქცია და რაც მთავარია, გავასწორეთ რამდენიმე შეცდომა.</p>
         <p xml:lang="lt">Marknote 1.1.0 jau čia! Marknote yra nauja KDE užrašų programa, kuri remiasi principu „ką matau, tą gaunu“. Nepaisant to, kad paskutinė laida buvo vos prieš kelias dienas, mes sunkiai dirbome ir pridėjome keletą naujų ypatybių, o svarbiausia, ištaisėme kai kurias klaidas.</p>
+        <p xml:lang="lv">Ir iznākusi „Marknote“ 1.1.0! „Marknote“ ir jaunā KDE WYSIWYG piezīmju lietotne. Lai gan iepriekšējais laidiens iznāca tikai pirms dažām dienām, esam čakli strādājuši, pievienojuši dažas jaunas iespējas un, pats galvenais, salabojuši vairākas kļūdas.</p>
         <p xml:lang="nl">Marknote 1.1.0 is uit! Marknote is de nieuwe WYSIWYG-notitie-toepassing van KDE. Hoewel de nieuwste uitgave nog maar een paar dagen geleden is uitgebracht, hebben we hard gewerkt en een aantal nieuwe functies toegevoegd en, belangrijker nog, een aantal fouten opgelost.</p>
         <p xml:lang="pt-BR">O Marknote 1.1.0 já está disponível! O Marknote é o novo aplicativo WYSIWYG para anotações do KDE. Apesar do lançamento ter ocorrido há poucos dias, trabalhamos bastante para adicionar novos recursos e, o mais importante, corrigir alguns bugs.</p>
         <p xml:lang="ru">Выпущена Marknote 1.1.0! Marknote — это новое приложение KDE для создания заметок с поддержкой WYSIWYG. Несмотря на то, что предыдущий выпуск состоялся всего несколько дней назад, разработчики усердно трудились и добавили несколько новых функций, а что ещё важнее — исправили ряд ошибок.</p>
@@ -944,6 +974,7 @@
         <p xml:lang="it">Marknote ora supporta Markdown in modo più ampio e può visualizzare immagini ed elenchi di attività nell'editor. Una volta modificate le note, è possibile esportarle in vari formati, tra cui PDF, HTML e ODT.</p>
         <p xml:lang="ka">Marknote-ს ახლა Markdown-ის უკეთესი მხარდაჭერა აქვს და ახლა გამოსახულებისა და ამოცანის სიების რედაქტორში ჩვენება შეუძლია. როცა თქვენი შენიშვნის ჩასწორებას დაასრულებთ, ისინი შეგიძლიათ, სხვადასხვა ფორმატში გაიტანოთ. მაგ: PDF, HTML და ODT.</p>
         <p xml:lang="lt">Dabar Marknote programoje yra platesnis Markdown palaikymas ir dabar programa gali redaktoriuje atvaizduoti paveikslus bei užduočių sąrašus. Užbaigę taisyti užrašus, galite juos eksportuoti į įvairius formatus, įskaitant PDF, HTML ir ODT.</p>
+        <p xml:lang="lv">„Marknote“ tagad atbalsta plašāku „Markdown“ apjomu un redaktorā var attēlot attēlus un uzdevumu sarakstus. Kad piezīmju rediģēšana ir pabeigta, tās var eksportēt dažādos formātos, tostarp PDF, HTML un ODT.</p>
         <p xml:lang="nl">Marknote biedt nu bredere ondersteuning voor Markdown en kan nu afbeeldingen en takenlijsten in de bewerker weergeven. En als u klaar bent met het bewerken van uw notities, kun u ze exporteren naar verschillende formaten, waaronder PDF, HTML en ODT.</p>
         <p xml:lang="pt-BR">O Marknote agora oferece suporte mais amplo ao Markdown e pode exibir imagens e listas de tarefas no editor. E, após concluir a edição de suas notas, você pode exportá-las para diversos formatos, incluindo PDF, HTML e ODT.</p>
         <p xml:lang="ru">Расширена поддержка синтаксиса Markdown: в редакторе реализован вывод изображений и списков задач. Заметки можно экспортировать в различные форматы, включая PDF, HTML и ODT.</p>
@@ -972,6 +1003,7 @@
         <p xml:lang="it">L'interfaccia di Marknote ora integra perfettamente i colori assegnati ai tuoi taccuini, migliorandone la coerenza visiva e rendendo più facile distinguere un taccuino dall'altro. Inoltre, i tuoi taccuini ricordano l'ultima nota aperta, riaprendola automaticamente al momento della selezione.</p>
         <p xml:lang="ka">Marknote-ის ინტერფეისი ახლა შეუმჩნევლად ინტეგრირდება ფერებში, რომლებიც თქვენს ბლოკნოტებს მიანიჭეთ და ამით აფართოებს ვიზუალურ ინტეგრაციას და აადვილებს, ბლოკნოტები ერთმანეთისგან განასხვაოთ. დამატებით, თქვენი ბლოკნოტები იმახსოვრებენ ბოლოს გახსნილ შენიშვნას და ავტომატურად თავიდან ხსნიან მათ მონიშვნისას.</p>
         <p xml:lang="lt">Dabar Marknote sąsaja vientisai integruoja jūsų bloknotams priskirtas spalvas, pagerindama programos vaizdinę darną ir leisdama lengviau atskirti vieną bloknotą nuo kito. Be to, jūsų bloknotai, juos pasirinkus, prisimena paskiausiai atvertus užrašus ir juos atveria iš naujo.</p>
+        <p xml:lang="lv">„Marknote“ saskarne tagad nevainojami iekļauj piezīmju grāmatiņām piešķirtās krāsas, uzlabojot vizuālo vienotību un atvieglojot piezīmju grāmatiņu atšķiršanu. Turklāt piezīmju grāmatiņas atceras pēdējo atvērto piezīmi un, tās izvēloties, automātiski to atkal atver.</p>
         <p xml:lang="nl">De interface van Marknote integreert nu naadloos de kleuren die aan uw notitieboeken zijn toegewezen, waardoor de visuele samenhang wordt verbeterd en het gemakkelijker wordt om de notitieboeken van elkaar te onderscheiden. Bovendien onthouden uw notitieboeken de laatst geopende notitie en heropenen deze automatisch wanneer u deze selecteert.</p>
         <p xml:lang="pt-BR">A interface do Marknote agora integra perfeitamente as cores atribuídas aos seus cadernos, aprimorando sua coerência visual e facilitando a distinção entre eles. Além disso, seus cadernos se lembram da última nota aberta, reabrindo-a automaticamente ao ser selecionada.</p>
         <p xml:lang="ru">Теперь оформление Marknote использует цвета, назначенные блокнотам, что улучшает визуальное восприятие и упрощает их различение. Кроме того, реализовано автоматическое открытие последней просматривавшейся заметки при выборе блокнота.</p>
@@ -1002,6 +1034,7 @@
         <p xml:lang="it">Abbiamo anche introdotto una comoda barra dei comandi simile a quella di Merkuro. Questa fornisce un rapido accesso alle azioni essenziali all'interno di Marknote. Attualmente crea solo un nuovo taccuino e una nuova nota, ma prevediamo di rendere disponibili altre azioni in futuro. Infine, abbiamo rielaborato tutte le finestre in Markdown per utilizzare il nuovo FormCardDialog di KirigamiAddons.</p>
         <p xml:lang="ka">ჩვენ ასევე დავამატეთ მოხერხებული ბრძანებების ზოლი, რომელიც Merkuro-ში არსებულის მსგავსია. ეს უზრუნველყოფს სწრაფ წვდომას ძირითად ქმედებებთან Marknote-ში. ამჟამად, მას, მხოლოდ ახალი ბლოკნოტის და ჩანაწერის შექმნა შეუძლია, თუმცა მომავალში მეტი მოქმედების დამატებას ვგეგმავთ. საბოლოოდ, Function FormCardDialog-ის KirigamiAddons-დან გამოსაყენებლად ყველა დიალოგი Markdown-ში გადავაკეთეთ.</p>
         <p xml:lang="lt">Mes taip pat pristatėme patogią komandų juostą, panašią į tą, kuri yra programoje Merkuro. Tai suteikia greitą prieigą prie pagrindinių Marknote veiksmų. Šiuo metu joje įmanoma tik sukurti naują bloknotą ir užrašus, bet ateityje planuojame pridėti daugiau veiksmų. Galiausiai, perkūrėme visus Markdown esančius dialogus, kad jie naudotų naujai pristatytą FormCardDialog iš KirigamiAddons.</p>
+        <p xml:lang="lv">Esam ieviesuši arī ērtu komandjoslu, līdzīgu tai, kas ir „Merkuro“. Tā nodrošina ātru piekļuvi svarīgākajām „Marknote“ darbībām. Pagaidām tā tikai izveido jaunu piezīmju grāmatiņu un piezīmi, bet nākotnē plānojam pievienot vairāk darbību. Visbeidzot esam pārveidojuši visus „Marknote“ dialoglodziņus, lai tie izmantotu jauno „KirigamiAddons“ FormCardDialog.</p>
         <p xml:lang="nl">We hebben ook een handige opdrachtbalk geïntroduceerd, vergelijkbaar met die in Merkuro. Deze biedt snelle toegang tot essentiële acties binnen Marknote. Momenteel maakt deze alleen een nieuw notitieboek en een nieuwe notitie aan, maar we zijn van plan om in de toekomst meer acties beschikbaar te stellen. Tot slot hebben we alle dialoogvensters in Markdown herwerkt om gebruik te maken van de nieuw geïntroduceerde FormCardDialog van KirigamiAddons.</p>
         <p xml:lang="pt-BR">Também introduzimos uma prática barra de comandos semelhante à do Merkuro. Ela proporciona acesso rápido a ações essenciais no Marknote. Atualmente, ela só cria um novo caderno e uma nova nota, mas planejamos disponibilizar mais ações no futuro. Por fim, reformulamos todos os diálogos em Markdown para usar o novo FormCardDialog do KirigamiAddons.</p>
         <p xml:lang="ru">Также добавлена удобная панель команд, аналогичная используемой в Merkuro, которая обеспечивает быстрый доступ к основным действиям в Marknote. В настоящее время она позволяет только создавать новый блокнот и заметку, но в будущем планируется добавить и другие действия. Кроме того, все диалоговые окна в Markdown были переработаны для использования нового компонента FormCardDialog из KirigamiAddons.</p>
@@ -1034,6 +1067,7 @@
         <p xml:lang="he">Marknote, יישום עריכת הפתקיות החזותי מבית KDE מוכן סוף סוף למהדורה הראשונה. Marknote מאפשר לך ליצור פתקיות עם טקסט עשיר ולסדר אותן בקלות למחברות. אפשר להתאים את המחברות שלך באופן אישי על ידי בחירת סמל וצבע משני לכל פתקית, כך שיהיה קל להבדיל ביניהן ולהשאיר את הפתקיות שלך במקום נגיש. הפתקיות שלך נשמרות כקובצי Markdown בתיקיית המסמכים/Documents שלך כדי להקל על השימוש בפתקיות גם מחוץ ל־Marknote וגם בפנים.</p>
         <p xml:lang="it">Marknote, l'applicazione WYSIWYG di KDE per prendere appunti, è finalmente pronta per il suo primo rilascio. Marknote ti consente di creare note di testo avanzate e di organizzarle facilmente in taccuini. È possibile personalizzare i taccuini scegliendo un'icona e un colore secondario per ciascuno, rendendoli facili da distinguere e tenendoli sempre a portata di mano. Le note vengono salvate come file Markdown nella cartella Documenti, rendendole facili da utilizzare sia all'interno che all'esterno di Marknote.</p>
         <p xml:lang="ka">Marknote, KDE-ის WYSIWYG შენიშვნების ჩასაწერი აპლიკაცია როგორც იქნა, მზადაა პირველი გამოშვებისთვის. Marknote საშუალებას გაძლევთ, შექმნათ მდიდარი ტექსტის შემცველი შენიშვნები და იოლად დაალაგოთ ისინი ბლოკნოტებში. ბლოკნოტების პერსონალიზაცია თითოეული მათგანისთვის ფერისა და ხატულას არჩევით შეგიძლიათ, რითიც მათ ერთმანეთისგან იოლად გაარჩევთ. თქვენი შენიშვნები Markdown-ის ფაილების სახით ინახება თქვენი დოკუმენტების საქაღალდეში, რითიც ამ შენიშვნების მუშაობა Marknotes-ის გარეთაც იოლი ხდება.</p>
+        <p xml:lang="lv">„Marknote“, KDE WYSIWYG piezīmju lietotne, beidzot ir gatava pirmajam laidienam. „Marknote“ ļauj izveidot piezīmes formatētā tekstā un tās viegli sakārtot piezīmju grāmatiņās. Savas piezīmju grāmatiņas varat personalizēt, katrai izvēloties ikonu un akcenta krāsu. Tas atvieglo to atšķiršanu un ļauj piezīmēm vienmēr būt ātri atrodamām. Piezīmes tiek saglabātas kā „Markdown“ datnes mapē „Dokumenti“, tāpēc tām var viegli piekļūt gan no „Marknote“, gan ārpus tās.</p>
         <p xml:lang="nl">Marknote, de toepassing voor WYSIWYG notitie maken is eindelijk gereed voor zijn eerste uitgave. Marknote laat u opgemaakte tekst notities maken en ze gemakkelijk organiseren in notitieboeken. U kunt uw notitieboeken personaliseren door een pictogram te kiezen en een accentueringskleur voor elkeen, waarmee het gemakkelijk is ze te onderscheiden en uw notities binnen handbereik te houden. Uw notities worden bewaard als Markdown-bestanden in uw map Documenten, waarmee het gemakkelijk is om uw notities buiten Marknote te gebruiken evenals in de toepassing.</p>
         <p xml:lang="pt-BR">O Marknote, aplicativo de anotações WYSIWYG do KDE, está finalmente pronto para seu primeiro lançamento. O Marknote permite criar notas de rich text e organizá-las facilmente em cadernos. Você pode personalizar seus cadernos escolhendo um ícone e uma cor de destaque para cada um, facilitando a distinção entre eles e mantendo suas anotações ao seu alcance. Suas notas são salvas como arquivos Markdown na pasta documentos, facilitando o uso de suas notas fora do Marknote e dentro do aplicativo.</p>
         <p xml:lang="ru">Marknote, приложение KDE для ведения заметок в режиме WYSIWYG, наконец-то готово к первому выпуску. Marknote позволяет создавать заметки с форматированным текстом и легко распределять их по записным книжкам. Каждой записной книжке можно выбрать значок и цвет, чтобы их было легко различать, а заметки всегда были под рукой. Заметки сохраняются в файлах Markdown в папке «Документы», поэтому с ними удобно работать как в самом Marknote, так и за его пределами.</p>
@@ -1058,6 +1092,7 @@
         <p xml:lang="it">Grazie a Carl, Marknote ora non solo supporta i caratteri grassetto e corsivo, ma ti consente anche di sottolineare parti importanti, barrare parti sbagliate, organizzare i tuoi pensieri in vari tipi di elenchi e organizzare le tue note con titoli, sezioni e altro ancora.</p>
         <p xml:lang="ka">კარლის წყალობით, Marknote-ს ახლა არა მხოლოდ სქელი და კურსივი ფონტების მხარდაჭერა აქვს, არამედ საშუალებას გაძლევთ ხაზი გაუსვათ მნიშვნელოვან ნაწილებს, გადახაზოთ არასწორი მონაკვეთები, დაალაგოთ თქვენი აზრები სხვადასხვა ტიპის სიებში და მოაწყოთ თქვენი ჩანაწერები სათაურების, სექციების და სხვა ელემენტების გამოყენებით.</p>
         <p xml:lang="lt">Carl pasistengė ir jo dėka Marknote dabar ne tik palaiko pusjuodžius ir kursyvinius šriftus, bet taip pat jums leidžia pabraukti svarbias dalis, išbraukti neteisingas dalis, susisteminti mintis naudojant įvairius sąrašo tipus bei sutvarkyti užrašus naudojant antraštes, skyrius ir kt.</p>
+        <p xml:lang="lv">Pateicoties Karlam, „Marknote“ tagad atbalsta ne tikai treknrakstu un slīprakstu, bet arī ļauj pasvītrot svarīgas daļas, pārsvītrot kļūdainas daļas, sakārtot domas dažāda veida sarakstos un strukturēt piezīmes ar virsrakstiem, sadaļām un citiem elementiem.</p>
         <p xml:lang="nl">Dankzij Carl ondersteunt Marknote nu niet alleen vetgedrukte en cursieve lettertypen, maar kunt u ook belangrijke delen onderstrepen, foutieve delen doorstrepen, uw gedachten ordenen in verschillende lijsttypen en uw notities organiseren met titels, secties en meer.</p>
         <p xml:lang="pt-BR">Graças ao Carl, o Marknote agora não só suporta fontes em negrito e itálico, como também permite sublinhar partes importantes, riscar partes incorretas, organizar suas ideias em vários tipos de listas e organizar suas anotações com títulos, seções e muito mais.</p>
         <p xml:lang="ru">Благодаря Карлу в Marknote добавлена поддержка не только полужирного и курсивного начертания, но также возможность подчёркивать важные части, зачёркивать ошибочные, организовывать мысли с помощью различных типов списков и структурировать заметки с помощью заголовков, разделов и других элементов.</p>
@@ -1095,6 +1130,7 @@
       <caption xml:lang="it">Documento Markdown aperto in Marknote</caption>
       <caption xml:lang="ka">Markdown-ის დოკუმენტი გაიხსნა Markote-ში</caption>
       <caption xml:lang="lt">Marknote programoje atvertas Markdown dokumentas</caption>
+      <caption xml:lang="lv">„Markdown“ dokuments, atvērts „Marknote“</caption>
       <caption xml:lang="nl">Markdown-document geopend in Marknote</caption>
       <caption xml:lang="pt-BR">Documento Markdown aberto no Marknote</caption>
       <caption xml:lang="ru">Документ Markdown, открытый в Marknote</caption>
