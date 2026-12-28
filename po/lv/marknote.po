@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the marknote package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:00+0000\n"
-"PO-Revision-Date: 2025-07-02 17:34+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -35,12 +36,10 @@ msgid "New Notebook"
 msgstr "Jauna piezīmju grāmatiņa"
 
 #: application.cpp:43
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Notebook"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New Note or Folder"
-msgstr "Jauna piezīmju grāmatiņa"
+msgstr "Jauna piezīme vai mape"
 
 #: application.cpp:59
 #, kde-format
@@ -55,12 +54,10 @@ msgid "Import from Maildir"
 msgstr "Importēt no „Maildir“"
 
 #: maildirimport.cpp:92
-#, fuzzy, kde-format
-#| msgctxt "@status"
-#| msgid "An error occurred while writing to '%1'"
+#, kde-format
 msgctxt "@status"
 msgid "An error occurred while writing to “%1”"
-msgstr "Kļūda, rakstot uz „%1“"
+msgstr "Rakstot „%1“, gadījās kļūda"
 
 #: main.cpp:64
 #, kde-format
@@ -80,74 +77,72 @@ msgstr "Carl Schwan"
 #: main.cpp:72
 #, kde-format
 msgid "Valentyn Bondarenko"
-msgstr ""
+msgstr "Valentyn Bondarenko"
 
 #: main.cpp:81
 #, kde-format
 msgid "Justin Zobel"
-msgstr ""
+msgstr "Justin Zobel"
 
 #: main.cpp:82
 #, kde-format
 msgid "Flatpak support"
-msgstr ""
+msgstr "„Flatpak“ atbalsts"
 
 #: main.cpp:87
 #, kde-format
 msgid "Shubham Shinde"
-msgstr ""
+msgstr "Shubham Shinde"
 
 #: main.cpp:88
-#, fuzzy, kde-format
-#| msgid "Cell Contents"
+#, kde-format
 msgid "Table of Contents"
-msgstr "Šūnu saturs"
+msgstr "Satura rādītājs"
 
 #: main.cpp:93
 #, kde-format
 msgid "Siddharth Chopra"
-msgstr ""
+msgstr "Siddharth Chopra"
 
 #: main.cpp:94
-#, fuzzy, kde-format
-#| msgid "Focus Mode"
+#, kde-format
 msgid "Source Mode"
-msgstr "Fokusēšanās režīms"
+msgstr "Pirmkoda režīms"
 
 #: main.cpp:99
 #, kde-format
 msgid "Prayag Jain"
-msgstr ""
+msgstr "Prayag Jain"
 
 #: main.cpp:100
 #, kde-format
 msgid "Block Editor"
-msgstr ""
+msgstr "Bloku redaktors"
 
 #: main.cpp:105
 #, kde-format
 msgid "Joshua Goins"
-msgstr ""
+msgstr "Joshua Goins"
 
 #: main.cpp:106 main.cpp:111
 #, kde-format
 msgid "Bug fixes"
-msgstr ""
+msgstr "Kļūdu labojumi"
 
 #: main.cpp:111
 #, kde-format
 msgid "Laurent Montel"
-msgstr ""
+msgstr "Laurent Montel"
 
 #: main.cpp:113
 #, kde-format
 msgid "Divyanshu"
-msgstr ""
+msgstr "Divyanshu"
 
 #: main.cpp:113
 #, kde-format
 msgid "Mermaid diagram support"
-msgstr ""
+msgstr "„Mermaid“ diagrammu atbalsts"
 
 #: main.cpp:134 qml/Main.qml:467
 #, kde-format
@@ -158,312 +153,286 @@ msgstr "Marknote"
 #: main.cpp:136
 #, kde-format
 msgid "Note taking application"
-msgstr "Piezīmju programma"
+msgstr "Piezīmju lietotne"
 
 #: main.cpp:138
-#, fuzzy, kde-format
-#| msgid "© 2023-2024 Mathis Brüchert"
+#, kde-format
 msgid "© 2023–2026 Mathis Brüchert"
-msgstr "© 2023—2024 Mathis Brüchert"
+msgstr "© 2023–2026 Mathis Brüchert"
 
 #: main.cpp:144
 #, kde-format
 msgid "Markdown parsing library"
-msgstr ""
+msgstr "„Markdown“ parsēšanas bibliotēka"
 
 #: main.cpp:149
 #, kde-format
 msgid "Diagram rendering library"
-msgstr ""
+msgstr "Diagrammu renderēšanas bibliotēka"
 
 #: main.cpp:150
 #, kde-format
 msgid "Mathematical notation rendering library"
-msgstr ""
+msgstr "Matemātisko formulu renderēšanas bibliotēka"
 
 #: notesmodel.cpp:200
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Unable to rename note. A note already exists with the same name."
+#, kde-format
 msgctxt "@info:status"
 msgid "Unable to create note. A note already exists with the same name."
-msgstr "Neizdodas piezīmi pārdēvēt Piezīme ar šādu nosaukumu jau pastāv."
+msgstr "Neizdodas izveidot piezīmi. Piezīme ar šādu nosaukumu jau pastāv."
 
 #: notesmodel.cpp:207
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create note: %1"
-msgstr ""
+msgstr "Neizdodas izveidot piezīmi: %1"
 
 #: notesmodel.cpp:225
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Unable to rename note. A note already exists with the same name."
+#, kde-format
 msgctxt "@info:status"
 msgid "Unable to create folder. A folder already exists with the same name."
-msgstr "Neizdodas piezīmi pārdēvēt Piezīme ar šādu nosaukumu jau pastāv."
+msgstr "Neizdodas izveidot mapi. Mape ar šādu nosaukumu jau pastāv."
 
 #: notesmodel.cpp:227
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to create folder: %1"
-msgstr ""
+msgstr "Neizdodas izveidot mapi: %1"
 
 #: notesmodel.cpp:261
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid "Unable to rename note. A note already exists with the same name."
+#, kde-format
 msgctxt "@info:status"
 msgid "Unable to rename folder. A folder already exists with the same name."
-msgstr "Neizdodas piezīmi pārdēvēt Piezīme ar šādu nosaukumu jau pastāv."
+msgstr "Neizdodas pārdēvēt mapi. Mape ar šādu nosaukumu jau pastāv."
 
 #: notesmodel.cpp:266
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to rename folder."
-msgstr ""
+msgstr "Neizdevās pārdēvēt mapi."
 
 #: notesmodel.cpp:278
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to rename note. A note already exists with the same name."
-msgstr "Neizdodas piezīmi pārdēvēt Piezīme ar šādu nosaukumu jau pastāv."
+msgstr "Neizdodas pārdēvēt piezīmi. Piezīme ar šādu nosaukumu jau pastāv."
 
 #: notesmodel.cpp:282
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to rename note."
-msgstr ""
+msgstr "Neizdevās pārdēvēt piezīmi."
 
 #: notesmodel.cpp:378
 #, kde-format
 msgctxt "@info:status"
 msgid "Invalid move operation."
-msgstr ""
+msgstr "Nederīga pārvietošanas darbība."
 
 #: notesmodel.cpp:386
 #, kde-format
 msgctxt "@info:status"
 msgid "Cannot move a folder into itself."
-msgstr ""
+msgstr "Mapi nevar pārvietot pašā sevī."
 
 #: notesmodel.cpp:394
 #, kde-format
 msgctxt "@info:status"
 msgid "Failed to move file."
-msgstr ""
+msgstr "Neizdevās pārvietot datni."
 
 #: qml/BlockCode.qml:95
 #, kde-format
 msgid "Diagram rendering failed. Check Mermaid syntax."
-msgstr ""
+msgstr "Diagrammas renderēšana neizdevās. Pārbaudiet „Mermaid“ sintaksi."
 
 #: qml/BlockCode.qml:476 qml/BlockMath.qml:369
 #, kde-format
 msgid "Copied to clipboard!"
-msgstr ""
+msgstr "Nokopēts starpliktuvē!"
 
 #: qml/BlockMath.qml:90
 #, kde-format
 msgid "LaTeX rendering failed. Check equation syntax."
-msgstr ""
+msgstr "LaTeX renderēšana neizdevās. Pārbaudiet vienādojuma sintaksi."
 
 #: qml/BlockMath.qml:127
 #, kde-format
 msgid "Enter LaTeX equation…"
-msgstr ""
+msgstr "Ievadiet LaTeX vienādojumu…"
 
 #: qml/components/SlashMenuPopup.qml:20
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 1"
-msgstr "Galvene „%1“"
+msgstr "1. galvene"
 
 #: qml/components/SlashMenuPopup.qml:20
 #, kde-format
 msgid "Large section heading"
-msgstr ""
+msgstr "Lielas sadaļas galvene"
 
 #: qml/components/SlashMenuPopup.qml:21
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 2"
-msgstr "Galvene „%1“"
+msgstr "2. galvene"
 
 #: qml/components/SlashMenuPopup.qml:21
 #, kde-format
 msgid "Medium section heading"
-msgstr ""
+msgstr "Vidējas sadaļas galvene"
 
 #: qml/components/SlashMenuPopup.qml:22
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 3"
-msgstr "Galvene „%1“"
+msgstr "3. galvene"
 
 #: qml/components/SlashMenuPopup.qml:22
 #, kde-format
 msgid "Small section heading"
-msgstr ""
+msgstr "Mazas sadaļas galvene"
 
 #: qml/components/SlashMenuPopup.qml:23
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 4"
-msgstr "Galvene „%1“"
+msgstr "4. galvene"
 
 #: qml/components/SlashMenuPopup.qml:23
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Sub-heading 4"
-msgstr "Galvene „%1“"
+msgstr "4. apakšgalvene"
 
 #: qml/components/SlashMenuPopup.qml:24
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 5"
-msgstr "Galvene „%1“"
+msgstr "5. galvene"
 
 #: qml/components/SlashMenuPopup.qml:24
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Sub-heading 5"
-msgstr "Galvene „%1“"
+msgstr "5. apakšgalvene"
 
 #: qml/components/SlashMenuPopup.qml:25
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Heading 6"
-msgstr "Galvene „%1“"
+msgstr "6. galvene"
 
 #: qml/components/SlashMenuPopup.qml:25
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgid "Sub-heading 6"
-msgstr "Galvene „%1“"
+msgstr "6. apakšgalvene"
 
 #: qml/components/SlashMenuPopup.qml:26
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu heading level 5"
-#| msgid "Paragraph"
+#, kde-format
 msgid "Paragraph"
 msgstr "Rindkopa"
 
 #: qml/components/SlashMenuPopup.qml:26
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu heading level 5"
-#| msgid "Paragraph"
+#, kde-format
 msgid "Plain text paragraph"
-msgstr "Rindkopa"
+msgstr "Vienkārša teksta rindkopa"
 
 #: qml/components/SlashMenuPopup.qml:27
 #, kde-format
 msgid "Bullet List"
-msgstr ""
+msgstr "Aizzīmju saraksts"
 
 #: qml/components/SlashMenuPopup.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu unordered style"
-#| msgid "Unordered list"
+#, kde-format
 msgid "Unordered bulleted list"
-msgstr "Nekārtots saraksts"
+msgstr "Nesakārtots saraksts ar aizzīmēm"
 
 #: qml/components/SlashMenuPopup.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu ordered style"
-#| msgid "Ordered list"
+#, kde-format
 msgid "Numbered List"
-msgstr "Kārtots saraksts"
+msgstr "Numurēts saraksts"
 
 #: qml/components/SlashMenuPopup.qml:28
 #, kde-format
 msgid "Numbered sequential list"
-msgstr ""
+msgstr "Secīgi numurēts saraksts"
 
 #: qml/components/SlashMenuPopup.qml:29
 #, kde-format
 msgid "Checklist"
-msgstr ""
+msgstr "Kontrolsaraksts"
 
 #: qml/components/SlashMenuPopup.qml:29
 #, kde-format
 msgid "Task list with checkboxes"
-msgstr ""
+msgstr "Uzdevumu saraksts ar izvēles rūtiņām"
 
 #: qml/components/SlashMenuPopup.qml:30
 #, kde-format
 msgid "Quote"
-msgstr ""
+msgstr "Citāts"
 
 #: qml/components/SlashMenuPopup.qml:30
 #, kde-format
 msgid "Quote or callout block"
-msgstr ""
+msgstr "Citāta vai izceluma bloks"
 
 #: qml/components/SlashMenuPopup.qml:31
 #, kde-format
 msgid "Code Block"
-msgstr ""
+msgstr "Koda bloks"
 
 #: qml/components/SlashMenuPopup.qml:31
 #, kde-format
 msgid "Code snippet with syntax"
-msgstr ""
+msgstr "Koda fragments ar sintakses izcelšanu"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Mermaid Diagram"
-msgstr ""
+msgstr "„Mermaid“ diagramma"
 
 #: qml/components/SlashMenuPopup.qml:32
 #, kde-format
 msgid "Flowchart, sequence, or architecture diagram"
-msgstr ""
+msgstr "Blokshēma, secības vai arhitektūras diagramma"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "Math Block"
-msgstr ""
+msgstr "Matemātikas bloks"
 
 #: qml/components/SlashMenuPopup.qml:33
 #, kde-format
 msgid "LaTeX math equation block"
-msgstr ""
+msgstr "LaTeX matemātiska vienādojuma bloks"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Divider"
-msgstr ""
+msgstr "Atdalītājs"
 
 #: qml/components/SlashMenuPopup.qml:34
 #, kde-format
 msgid "Horizontal dividing line"
-msgstr ""
+msgstr "Horizontāla atdalītājlīnija"
 
 #: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Table"
-msgstr ""
+msgstr "Tabula"
 
 #: qml/components/SlashMenuPopup.qml:35
 #, kde-format
 msgid "Tabular data grid"
-msgstr ""
+msgstr "Tabulāru datu režģis"
 
 #: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Close menu"
-msgstr ""
+msgstr "Aizvērt izvēlni"
 
 #: qml/components/SlashMenuPopup.qml:36
 #, kde-format
 msgid "Dismiss this menu"
-msgstr ""
+msgstr "Nerādīt šo izvēlni"
 
 #: qml/EditorActions.qml:18
-#, fuzzy, kde-format
-#| msgctxt "text editing menu action"
-#| msgid "Delete"
+#, kde-format
 msgid "Delete"
 msgstr "Dzēst"
 
@@ -475,40 +444,36 @@ msgstr "Atsaukt"
 #: qml/EditorActions.qml:38
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: qml/EditorActions.qml:45
-#, fuzzy, kde-format
-#| msgctxt "text editing menu action"
-#| msgid "Copy"
+#, kde-format
 msgid "Copy"
 msgstr "Kopēt"
 
 #: qml/EditPage.qml:310
-#, fuzzy, kde-format
-#| msgid "Search notes (%1)"
+#, kde-format
 msgctxt "@action:button"
 msgid "Search Note"
-msgstr "Meklēt piezīmes (%1)"
+msgstr "Meklēt piezīmē"
 
 #: qml/EditPage.qml:317
-#, fuzzy, kde-format
-#| msgid "Search notes (%1)"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Search in Note"
-msgstr "Meklēt piezīmes (%1)"
+msgstr "Meklēt piezīmē"
 
 #: qml/EditPage.qml:325
 #, kde-format
 msgid "Note Style"
-msgstr ""
+msgstr "Piezīmes stils"
 
 #: qml/EditPage.qml:345
 #, kde-format
 msgid "Focus Mode"
 msgstr "Fokusēšanās režīms"
 
-#: qml/EditPage.qml:364 qml/NativeWindowMenu.qml:27 qml/NotesPage.qml:297
+#: qml/EditPage.qml:364 qml/NativeWindowMenu.qml:27 qml/NotesPage.qml:296
 #: qml/WelcomePage.qml:29
 #, kde-format
 msgctxt "@action:menu"
@@ -518,76 +483,72 @@ msgstr "Iziet no pilnekrāna"
 #: qml/EditPage.qml:379
 #, kde-format
 msgid "Switch editor mode"
-msgstr ""
+msgstr "Pārslēgt redaktora režīmu"
 
 #: qml/EditPage.qml:385
 #, kde-format
 msgid "Source View"
-msgstr ""
+msgstr "Pirmkoda skats"
 
 #: qml/EditPage.qml:444
 #, kde-format
 msgid "Find text…"
-msgstr ""
+msgstr "Meklēt tekstu…"
 
 #: qml/EditPage.qml:480
 #, kde-format
 msgid "Previous"
-msgstr ""
+msgstr "Iepriekšējais"
 
 #: qml/EditPage.qml:496
 #, kde-format
 msgid "Next"
-msgstr ""
+msgstr "Nākamais"
 
 #: qml/EditPage.qml:516 qml/EditPage.qml:622
 #, kde-format
 msgid "No matches"
-msgstr ""
+msgstr "Nav atbilstību"
 
 #: qml/EditPage.qml:518 qml/EditPage.qml:624
 #, kde-format
 msgid "%1/%2"
-msgstr ""
+msgstr "%1/%2"
 
 #: qml/EditPage.qml:530 qml/EditPage.qml:593
 #, kde-format
 msgid "Replace"
-msgstr ""
+msgstr "Aizstāt"
 
 #: qml/EditPage.qml:542
 #, kde-format
 msgid "Close"
-msgstr ""
+msgstr "Aizvērt"
 
 #: qml/EditPage.qml:564
-#, fuzzy, kde-format
-#| msgctxt "text editing menu action"
-#| msgid "Select All"
+#, kde-format
 msgid "Replace with…"
-msgstr "Atlasīt visu"
+msgstr "Aizstāt ar…"
 
 #: qml/EditPage.qml:569 qml/EditPage.qml:609
 #, kde-format
 msgctxt "@info:status"
 msgid "Replaced %1 occurrence"
 msgid_plural "Replaced %1 occurrences"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Aizstāta %1 vieta"
+msgstr[1] "Aizstātas %1 vietas"
+msgstr[2] "Aizstāts %1 vietu"
 
 #: qml/EditPage.qml:605
-#, fuzzy, kde-format
-#| msgctxt "text editing menu action"
-#| msgid "Select All"
+#, kde-format
 msgid "Replace All"
-msgstr "Atlasīt visu"
+msgstr "Aizstāt visu"
 
 #: qml/EditPage.qml:672
 #, kde-format
 msgctxt "@info:status"
 msgid "The note has been copied to the clipboard."
-msgstr ""
+msgstr "Piezīme ir nokopēta starpliktuvē."
 
 #: qml/GlobalMenuBar.qml:27
 #, kde-format
@@ -623,7 +584,7 @@ msgstr "„Maildir“ atrašanās vieta:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Select a Maildir location"
-msgstr "Norādiet „Maildir“ atrašanās cietu"
+msgstr "Norādiet „Maildir“ atrašanās vietu"
 
 #: qml/ImportMaildirDialog.qml:89
 #, kde-format
@@ -654,19 +615,19 @@ msgstr "Saites URL:"
 msgctxt "@info:status"
 msgid "Unable to create a new note, you need to create a notebook first."
 msgstr ""
-"Neizdodas pievienot jaunu piezīmi. Vispirms ir jāizveido piezīmju grāmata."
+"Neizdodas pievienot jaunu piezīmi. Vispirms ir jāizveido piezīmju grāmatiņa."
 
 #: qml/Main.qml:159
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Notebook"
-msgstr "Izveidot piezīmju grāmatu"
+msgstr "Izveidot piezīmju grāmatiņu"
 
-#: qml/Main.qml:361 qml/NotesPage.qml:901
+#: qml/Main.qml:361 qml/NotesPage.qml:879
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Menu"
-msgstr ""
+msgstr "Rādīt izvēlni"
 
 #: qml/Main.qml:406
 #, kde-format
@@ -721,7 +682,7 @@ msgstr "Atsaukt"
 #, kde-format
 msgctxt "text editing menu action"
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: qml/NativeEditMenu.qml:65
 #, kde-format
@@ -796,15 +757,12 @@ msgid "Delete Notebook"
 msgstr "Dzēst piezīmju grāmatiņu"
 
 #: qml/NotebookDeleteDialog.qml:31
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to delete the Notebook <b> %1 </b>? This will "
-#| "delete the content of <b>%2</b> definitively."
+#, kde-format
 msgid ""
 "Are you sure you want to delete the Notebook <b>%1</b>? This will delete the "
 "content of <b>%2</b> definitively."
 msgstr ""
-"Vai tiešām vēlaties dzēst piezīmju grāmatiņu <b> %1 </b>? Šī darbība "
+"Vai tiešām vēlaties dzēst piezīmju grāmatiņu <b>%1</b>? Šī darbība "
 "neatgriezeniski dzēsīs visu <b>%2</b> saturu."
 
 #: qml/NotebookMetadataDialog.qml:31
@@ -820,46 +778,40 @@ msgid "Edit Notebook"
 msgstr "Rediģēt piezīmju grāmatiņu"
 
 #: qml/NoteLinkDialog.qml:44
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Insert Link"
+#, kde-format
 msgctxt "@title:window"
 msgid "Insert Note Link"
-msgstr "Ievietot saiti"
+msgstr "Ievietot saiti uz piezīmi"
 
 #: qml/NoteLinkDialog.qml:50
-#, fuzzy, kde-format
-#| msgid "Notebook name"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Note Name:"
-msgstr "Piezīmju grāmatiņas nosaukums"
+msgstr "Piezīmes nosaukums:"
 
 #: qml/NoteLinkDialog.qml:52
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The name of the note you want to link to."
-msgstr ""
+msgstr "Tās piezīmes nosaukums, uz kuru veidot saiti."
 
 #: qml/NoteLinkDialog.qml:67
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Link Text:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Display Text:"
-msgstr "Saites teksts:"
+msgstr "Rādāmais teksts:"
 
 #: qml/NoteLinkDialog.qml:69
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Optional alternate text to display instead of the note name."
-msgstr ""
+msgstr "Neobligāts alternatīvs teksts, ko rādīt piezīmes nosaukuma vietā."
 
 #: qml/NoteMetadataDialog.qml:30
-#, fuzzy, kde-format
-#| msgid "Add note"
+#, kde-format
 msgctxt "@title:window"
 msgid "Add New"
-msgstr "Pievienot piezīmi"
+msgstr "Pievienot jaunu"
 
 #: qml/NoteMetadataDialog.qml:30
 #, kde-format
@@ -868,18 +820,16 @@ msgid "Edit Note"
 msgstr "Rediģēt piezīmi"
 
 #: qml/NoteMetadataDialog.qml:78
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Note"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Note"
-msgstr "Jauna piezīme"
+msgstr "Piezīme"
 
 #: qml/NoteMetadataDialog.qml:82
 #, kde-format
 msgctxt "@option:radio"
 msgid "Folder"
-msgstr ""
+msgstr "Mape"
 
 #: qml/NoteMetadataDialog.qml:90
 #, kde-format
@@ -891,61 +841,55 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@info"
 msgid "A note or folder with this name already exists."
-msgstr ""
+msgstr "Piezīme vai mape ar šādu nosaukumu jau pastāv."
 
-#: qml/NotesPage.qml:116
+#: qml/NotesPage.qml:115
 #, kde-format
 msgid "Add note"
 msgstr "Pievienot piezīmi"
 
-#: qml/NotesPage.qml:188
-#, fuzzy, kde-format
-#| msgid "Collapse Sidebar"
+#: qml/NotesPage.qml:187
+#, kde-format
 msgid "Collapse All"
-msgstr "Sakļaut sānu joslu"
+msgstr "Sakļaut visu"
 
-#: qml/NotesPage.qml:188
+#: qml/NotesPage.qml:187
 #, kde-format
 msgid "Expand All"
-msgstr ""
+msgstr "Izvērst visu"
 
-#: qml/NotesPage.qml:259
+#: qml/NotesPage.qml:258
 #, kde-format
 msgid "Exit Search (%1)"
 msgstr "Iziet no meklēšanas (%1)"
 
-#: qml/NotesPage.qml:259
+#: qml/NotesPage.qml:258
 #, kde-format
 msgid "Search notes (%1)"
 msgstr "Meklēt piezīmes (%1)"
 
-#: qml/NotesPage.qml:318
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Delete Note"
+#: qml/NotesPage.qml:317
+#, kde-format
 msgctxt "@title:window"
 msgid "Delete Folder"
-msgstr "Dzēst piezīmi"
+msgstr "Dzēst mapi"
 
-#: qml/NotesPage.qml:318
+#: qml/NotesPage.qml:317
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Note"
 msgstr "Dzēst piezīmi"
 
-#: qml/NotesPage.qml:348
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to delete the note <b> %1 </b>? This will delete "
-#| "the file <b>%2</b> definitively."
+#: qml/NotesPage.qml:347
+#, kde-format
 msgid ""
 "Are you sure you want to delete the folder <b> %1 </b>? This will delete all "
 "notes contained in <b>%2</b> definitively."
 msgstr ""
-"Vai tiešām vēlaties dzēst piezīmi <b> %1 </b>? Šī darbība neatgriezeniski "
-"dzēsīs datni <b>%2</b>."
+"Vai tiešām vēlaties dzēst mapi <b> %1 </b>? Šī darbība neatgriezeniski "
+"dzēsīs visas mapē <b>%2</b> esošās piezīmes."
 
-#: qml/NotesPage.qml:350
+#: qml/NotesPage.qml:349
 #, kde-format
 msgid ""
 "Are you sure you want to delete the note <b> %1 </b>? This will delete the "
@@ -954,209 +898,194 @@ msgstr ""
 "Vai tiešām vēlaties dzēst piezīmi <b> %1 </b>? Šī darbība neatgriezeniski "
 "dzēsīs datni <b>%2</b>."
 
-#: qml/NotesPage.qml:509 qml/NotesPage.qml:537
-#, fuzzy, kde-format
-#| msgctxt "Application name"
-#| msgid "Marknote"
+#: qml/NotesPage.qml:508 qml/NotesPage.qml:536
+#, kde-format
 msgctxt "@title:window"
 msgid "Marknote"
 msgstr "Marknote"
 
-#: qml/NotesPage.qml:510
+#: qml/NotesPage.qml:509
 #, kde-format
 msgctxt "@info"
 msgid "Export of “%1” was successful."
-msgstr ""
+msgstr "„%1“ eksportēšana izdevās."
 
-#: qml/NotesPage.qml:523
-#, fuzzy, kde-format
-#| msgctxt "@inmenu"
-#| msgid "Open Link"
+#: qml/NotesPage.qml:522
+#, kde-format
 msgctxt "@action:notifaction"
 msgid "Open File"
-msgstr "Atvērt saiti"
+msgstr "Atvērt datni"
 
-#: qml/NotesPage.qml:538
+#: qml/NotesPage.qml:537
 #, kde-format
 msgctxt "@info"
 msgid "Export of “%1” failed."
-msgstr ""
+msgstr "„%1“ eksportēšana neizdevās."
 
-#: qml/NotesPage.qml:549
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Rename Note"
+#: qml/NotesPage.qml:548
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename"
-msgstr "Pārdēvēt piezīmi"
+msgstr "Pārdēvēt"
 
-#: qml/NotesPage.qml:558 qml/TextFieldContextMenu.qml:323
+#: qml/NotesPage.qml:557 qml/TextFieldContextMenu.qml:323
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopēt"
 
-#: qml/NotesPage.qml:574
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Delete Note"
-msgctxt "@action:inmenu"
-msgid "Duplicate"
-msgstr "Dzēst piezīmi"
-
-#: qml/NotesPage.qml:583
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Import"
-msgctxt "@action:inmenu"
-msgid "Export"
-msgstr "Importēt"
-
-#: qml/NotesPage.qml:587
+#: qml/NotesPage.qml:573
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Duplicate"
+msgstr "Dublēt"
+
+#: qml/NotesPage.qml:582
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export"
+msgstr "Eksportēt"
+
+#: qml/NotesPage.qml:586
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export to HTML"
+msgstr "Eksportēt uz HTML"
+
+#: qml/NotesPage.qml:592
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to HTML"
 msgstr "Eksportēt uz HTML"
 
 #: qml/NotesPage.qml:593
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to HTML"
-msgstr "Eksportēt uz HTML"
-
-#: qml/NotesPage.qml:594
-#, kde-format
 msgid "HTML file (*.html)"
 msgstr "HTML datne (*.html)"
 
-#: qml/NotesPage.qml:600
+#: qml/NotesPage.qml:599
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Export to PDF"
+msgstr "Eksportēt uz PDF"
+
+#: qml/NotesPage.qml:605
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Eksportēt uz PDF"
 
 #: qml/NotesPage.qml:606
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to PDF"
-msgstr "Eksportēt uz PDF"
-
-#: qml/NotesPage.qml:607
-#, kde-format
 msgid "PDF file (*.pdf)"
 msgstr "PDF datne (*.pdf)"
 
-#: qml/NotesPage.qml:613
+#: qml/NotesPage.qml:612
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Export to ODT"
+msgstr "Eksportēt uz ODT"
+
+#: qml/NotesPage.qml:618
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to ODT"
 msgstr "Eksportēt uz ODT"
 
 #: qml/NotesPage.qml:619
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to ODT"
-msgstr "Eksportēt uz ODT"
-
-#: qml/NotesPage.qml:620
-#, kde-format
 msgid "ODF Text Document (*.odt)"
 msgstr "ODF teksta dokuments (*.odt)"
 
-#: qml/NotesPage.qml:629 qml/TextFieldContextMenu.qml:365
+#: qml/NotesPage.qml:628 qml/TextFieldContextMenu.qml:365
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "Dzēst"
 
-#: qml/NotesPage.qml:963
+#: qml/NotesPage.qml:937
 #, kde-format
 msgid "Add a note!"
 msgstr "Pievienojiet piezīmi!"
 
-#: qml/NotesPage.qml:972
+#: qml/NotesPage.qml:946
 #, kde-format
 msgid "No notes matching the search"
-msgstr ""
+msgstr "Neviena piezīme neatbilst meklētajam"
 
-#: qml/NotesPage.qml:988 qml/NotesPage.qml:996
-#, fuzzy, kde-format
-#| msgid "Add note"
+#: qml/NotesPage.qml:962 qml/NotesPage.qml:970
+#, kde-format
 msgctxt "@info:status"
 msgid "%1 note"
 msgid_plural "%1 notes"
-msgstr[0] "Pievienot piezīmi"
-msgstr[1] "Pievienot piezīmi"
-msgstr[2] "Pievienot piezīmi"
+msgstr[0] "%1 piezīme"
+msgstr[1] "%1 piezīmes"
+msgstr[2] "%1 piezīmju"
 
-#: qml/NotesPage.qml:992 qml/NotesPage.qml:995
+#: qml/NotesPage.qml:966 qml/NotesPage.qml:969
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 folder"
 msgid_plural "%1 folders"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 mape"
+msgstr[1] "%1 mapes"
+msgstr[2] "%1 mapju"
 
-#: qml/NotesPage.qml:998
+#: qml/NotesPage.qml:972
 #, kde-format
 msgctxt "@info:status"
 msgid "%1, %2"
-msgstr ""
+msgstr "%1, %2"
 
 #: qml/NoteStyleMenu.qml:24
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Font family:"
+#, kde-format
 msgid "Font Family"
-msgstr "Fontu saime:"
+msgstr "Fontu saime"
 
 #: qml/NoteStyleMenu.qml:31
 #, kde-format
 msgid "Sans"
-msgstr ""
+msgstr "Bez serifiem"
 
 #: qml/NoteStyleMenu.qml:36
 #, kde-format
 msgid "Serif"
-msgstr ""
+msgstr "Ar serifiem"
 
 #: qml/NoteStyleMenu.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Font size:"
+#, kde-format
 msgid "Font Size"
-msgstr "Fontu izmērs"
+msgstr "Fonta izmērs"
 
 #: qml/NoteStyleMenu.qml:53
 #, kde-format
 msgid "Small"
-msgstr ""
+msgstr "Mazs"
 
 #: qml/NoteStyleMenu.qml:58
 #, kde-format
 msgid "Medium"
-msgstr ""
+msgstr "Vidējs"
 
 #: qml/NoteStyleMenu.qml:63
 #, kde-format
 msgid "Large"
-msgstr ""
+msgstr "Liels"
 
 #: qml/NoteStyleMenu.qml:79
 #, kde-format
 msgid "Text Width"
-msgstr ""
+msgstr "Teksta platums"
 
 #: qml/NoteStyleMenu.qml:87
 #, kde-format
 msgid "Restricted"
-msgstr ""
+msgstr "Ierobežots"
 
 #: qml/NoteStyleMenu.qml:92
 #, kde-format
 msgid "Full"
-msgstr ""
+msgstr "Pilns"
 
 #: qml/RichEditPage.qml:239
 #, kde-format
@@ -1165,10 +1094,9 @@ msgid "Select an image"
 msgstr "Atlasiet attēlu"
 
 #: qml/RichEditPage.qml:242
-#, fuzzy, kde-format
-#| msgid "Image files (*.jpg *.jpeg *.png *.svg *.webp)"
+#, kde-format
 msgid "Image files (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
-msgstr "Attēlu datnes (*.jpg *.jpeg *.png *.svg *.webp)"
+msgstr "Attēlu datnes (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
 
 #: qml/RichEditPage.qml:242
 #, kde-format
@@ -1206,26 +1134,22 @@ msgid "Decrease List Level"
 msgstr "Nolaist saraksta līmeni"
 
 #: qml/RichEditPage.qml:970
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu unordered style"
-#| msgid "Unordered list"
+#, kde-format
 msgctxt "@action:button"
 msgid "Unordered list"
-msgstr "Nekārtots saraksts"
+msgstr "Nesakārtots saraksts"
 
 #: qml/RichEditPage.qml:989
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu ordered style"
-#| msgid "Ordered list"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ordered list"
-msgstr "Kārtots saraksts"
+msgstr "Sakārtots saraksts"
 
 #: qml/RichEditPage.qml:1008
 #, kde-format
 msgctxt "@action:button"
 msgid "Checklist"
-msgstr ""
+msgstr "Kontrolsaraksts"
 
 #: qml/RichEditPage.qml:1034
 #, kde-format
@@ -1234,12 +1158,10 @@ msgid "Insert link"
 msgstr "Ievietot saiti"
 
 #: qml/RichEditPage.qml:1053
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Insert link"
+#, kde-format
 msgctxt "@action:button"
 msgid "Insert note link"
-msgstr "Ievietot saiti"
+msgstr "Ievietot saiti uz piezīmi"
 
 #: qml/RichEditPage.qml:1072
 #, kde-format
@@ -1254,62 +1176,52 @@ msgid "Insert table"
 msgstr "Ievietot tabulu"
 
 #: qml/RichEditPage.qml:1106
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Insert link"
+#, kde-format
 msgctxt "@action:button"
 msgid "Insert sketch"
-msgstr "Ievietot saiti"
+msgstr "Ievietot skici"
 
 #: qml/RichEditPage.qml:1171
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu heading level 5"
-#| msgid "Paragraph"
+#, kde-format
 msgctxt "@item:inmenu no heading"
 msgid "Paragraph"
 msgstr "Rindkopa"
 
 #: qml/RichEditPage.qml:1182
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 1 (largest)"
 msgid "Heading 1"
-msgstr "Galvene „%1“"
+msgstr "1. galvene"
 
 #: qml/RichEditPage.qml:1193
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 2"
 msgid "Heading 2"
-msgstr "Galvene „%1“"
+msgstr "2. galvene"
 
 #: qml/RichEditPage.qml:1204
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 3"
 msgid "Heading 3"
-msgstr "Galvene „%1“"
+msgstr "3. galvene"
 
 #: qml/RichEditPage.qml:1215
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 4"
 msgid "Heading 4"
-msgstr "Galvene „%1“"
+msgstr "4. galvene"
 
 #: qml/RichEditPage.qml:1226
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 5"
 msgid "Heading 5"
-msgstr "Galvene „%1“"
+msgstr "5. galvene"
 
 #: qml/RichEditPage.qml:1237
-#, fuzzy, kde-format
-#| msgid "Heading %1"
+#, kde-format
 msgctxt "@item:inmenu heading level 6 (smallest)"
 msgid "Heading 6"
-msgstr "Galvene „%1“"
+msgstr "6. galvene"
 
 #: qml/RichEditPage.qml:1411
 #, kde-format
@@ -1319,7 +1231,7 @@ msgstr "Formāts"
 #: qml/RichEditPage.qml:1415
 #, kde-format
 msgid "Lists"
-msgstr "Saraksts"
+msgstr "Saraksti"
 
 #: qml/RichEditPage.qml:1419
 #, kde-format
@@ -1330,23 +1242,23 @@ msgstr "Ievietot"
 #, kde-format
 msgctxt "Tool that removes selected parts of image from canvas"
 msgid "Eraser"
-msgstr ""
+msgstr "Dzēšgumija"
 
 #: qml/SketchDialog.qml:308
 #, kde-format
 msgctxt "Button that clears the canvas"
 msgid "Clear Canvas"
-msgstr ""
+msgstr "Notīrīt audeklu"
 
 #: qml/SketchDialog.qml:382
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Atcelt"
 
 #: qml/SketchDialog.qml:391
 #, kde-format
 msgid "Save"
-msgstr ""
+msgstr "Saglabāt"
 
 #: qml/TableDialog.qml:21
 #, kde-format
@@ -1367,17 +1279,13 @@ msgid "Spell Check"
 msgstr "Pareizrakstības pārbaude"
 
 #: qml/TextFieldContextMenu.qml:260
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Note"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Note"
-msgstr "Jauna piezīme"
+msgstr "Atvērt piezīmi"
 
 #: qml/TextFieldContextMenu.qml:260
-#, fuzzy, kde-format
-#| msgctxt "@inmenu"
-#| msgid "Open Link"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Link"
 msgstr "Atvērt saiti"
@@ -1392,7 +1300,7 @@ msgstr "Atsaukt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: qml/TextFieldContextMenu.qml:308
 #, kde-format
@@ -1413,23 +1321,22 @@ msgid "Select All"
 msgstr "Atlasīt visu"
 
 #: qml/TocDrawer.qml:132
-#, fuzzy, kde-format
-#| msgid "Cell Contents"
+#, kde-format
 msgctxt "@title:window"
 msgid "Table of Contents"
-msgstr "Šūnu saturs"
+msgstr "Satura rādītājs"
 
 #: qml/TocDrawer.qml:143
 #, kde-format
 msgctxt "@action:button"
 msgid "pin"
-msgstr ""
+msgstr "piespraust"
 
 #: qml/TocDrawer.qml:235
 #, kde-format
 msgctxt "Is shown instead of the table of contents"
 msgid "No headings found"
-msgstr ""
+msgstr "Galvenes nav atrastas"
 
 #: qml/WelcomePage.qml:22
 #, kde-format
@@ -1440,12 +1347,12 @@ msgstr "Sāciet darbu, izveidojot pirmo piezīmju grāmatiņu!"
 #, kde-format
 msgctxt "@title:window"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: settings/MarkNoteGeneralPage.qml:21
 #, kde-format
 msgid "General theme"
-msgstr "Pamata motīvs"
+msgstr "Vispārīgais motīvs"
 
 #: settings/MarkNoteGeneralPage.qml:30
 #, kde-format
@@ -1461,7 +1368,7 @@ msgstr "Piezīmju mape:"
 #: settings/MarkNoteGeneralPage.qml:58
 #, kde-format
 msgid "Use transparent editor page"
-msgstr ""
+msgstr "Izmantot caurspīdīgu redaktora lappusi"
 
 #: settings/MarkNoteGeneralPage.qml:59
 #, kde-format
@@ -1469,24 +1376,26 @@ msgid ""
 "The background behind the content is translucent, so you can see the "
 "wallpaper and the apps behind the window"
 msgstr ""
+"Fons aiz satura ir caurspīdīgs, tāpēc var redzēt fona attēlu un lietotnes "
+"aiz loga"
 
 #: settings/MarkNoteGeneralPage.qml:81
 #, kde-format
 msgctxt "@label:slider"
 msgid "Background opacity"
-msgstr ""
+msgstr "Fona necaurspīdība"
 
 #: settings/MarkNoteGeneralPage.qml:86
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: settings/MarkNoteGeneralPage.qml:112
 #, kde-format
 msgid "Use compact notes list"
-msgstr ""
+msgstr "Izmantot kompaktu piezīmju sarakstu"
 
 #: settings/MarkNoteGeneralPage.qml:113
 #, kde-format
@@ -1494,6 +1403,8 @@ msgid ""
 "Notes are displayed only with their titles and without dates in the notes "
 "list, and the margins are reduced"
 msgstr ""
+"Piezīmju sarakstā piezīmes tiek rādītas tikai ar virsrakstiem, bez datumiem, "
+"un atstarpes ir mazākas"
 
 #: settings/MarkNoteGeneralPage.qml:127
 #, kde-format
@@ -1510,24 +1421,24 @@ msgstr "Fontu saime:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Font size:"
-msgstr "Fontu izmērs"
+msgstr "Fonta izmērs:"
 
 #: settings/MarkNoteGeneralPage.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Show line numbers in code blocks"
-msgstr ""
+msgstr "Rādīt rindu numurus koda blokos"
 
 #: settings/MarkNoteGeneralPage.qml:183
 #, kde-format
 msgctxt "@option:check"
 msgid "Show background of diagrams and math blocks"
-msgstr ""
+msgstr "Rādīt diagrammu un matemātikas bloku fonu"
 
 #: settings/MarkNoteGeneralPage.qml:194
 #, kde-format
 msgid "Use full editor width for the content"
-msgstr ""
+msgstr "Saturam izmantot visu redaktora platumu"
 
 #: settings/MarkNoteGeneralPage.qml:195
 #, kde-format
@@ -1535,25 +1446,27 @@ msgid ""
 "The entire width of the editor is used for the content of the notes, rather "
 "than limiting it to a specific width in the center"
 msgstr ""
+"Piezīmju saturam tiek izmantots viss redaktora platums, nevis tikai noteikts "
+"platums centrā"
 
 #: settings/MarkNoteGeneralPage.qml:215
 #, kde-format
 msgctxt "@label:slider"
 msgid "Text Width"
-msgstr ""
+msgstr "Teksta platums"
 
 #: settings/MarkNoteGeneralPage.qml:220
 #, kde-format
 msgctxt ""
 "@label:slider Current opacity percentage. %1 is the numeric percentage value"
 msgid "%1 gU"
-msgstr ""
+msgstr "%1 gU"
 
 #: settings/MarkNoteSettings.qml:17
 #, kde-format
 msgctxt "@action:button"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: settings/MarkNoteSettings.qml:26
 #, kde-format
@@ -1568,7 +1481,6 @@ msgid "About KDE"
 msgstr "Par KDE"
 
 #, fuzzy
-#~| msgid "Cell Contents"
 #~ msgctxt "@action:button"
 #~ msgid "Table of Contents"
 #~ msgstr "Šūnu saturs"
@@ -1614,14 +1526,11 @@ msgstr "Par KDE"
 #~ msgstr "Daļa"
 
 #, fuzzy
-#~| msgid "Insert"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Insert"
 #~ msgstr "Ievietot"
 
 #, fuzzy
-#~| msgctxt "@inmenu"
-#~| msgid "Remove"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Remove"
 #~ msgstr "Noņemt"
@@ -1648,7 +1557,6 @@ msgstr "Par KDE"
 #~ msgstr "Šūnu saturs"
 
 #, fuzzy
-#~| msgid "Cell Contents"
 #~ msgctxt "@action:button"
 #~ msgid "Table of Content"
 #~ msgstr "Šūnu saturs"
@@ -1674,8 +1582,6 @@ msgstr "Par KDE"
 #~ msgstr "Dzēst piezīmi"
 
 #, fuzzy
-#~| msgctxt "text editing menu action"
-#~| msgid "Copy"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Copy Note"
 #~ msgstr "Kopēt"
@@ -1693,7 +1599,6 @@ msgstr "Par KDE"
 #~ msgstr "Vairs nerādīt"
 
 #, fuzzy
-#~| msgid "Marknote"
 #~ msgctxt "@action:menu"
 #~ msgid "Quit Marknote"
 #~ msgstr "Marknote"

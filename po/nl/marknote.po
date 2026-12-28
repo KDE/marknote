@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: marknote\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 01:00+0000\n"
+"POT-Creation-Date: 2026-12-28 01:05+0000\n"
 "PO-Revision-Date: 2026-12-17 17:25+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -473,7 +473,7 @@ msgstr "Stijl van notitie"
 msgid "Focus Mode"
 msgstr "Focusmodus"
 
-#: qml/EditPage.qml:364 qml/NativeWindowMenu.qml:27 qml/NotesPage.qml:297
+#: qml/EditPage.qml:364 qml/NativeWindowMenu.qml:27 qml/NotesPage.qml:296
 #: qml/WelcomePage.qml:29
 #, kde-format
 msgctxt "@action:menu"
@@ -622,7 +622,7 @@ msgctxt "@action:button"
 msgid "Create Notebook"
 msgstr "Notitieboek aanmaken"
 
-#: qml/Main.qml:361 qml/NotesPage.qml:901
+#: qml/Main.qml:361 qml/NotesPage.qml:879
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Menu"
@@ -842,44 +842,44 @@ msgctxt "@info"
 msgid "A note or folder with this name already exists."
 msgstr "Er bestaat al een notitie of map met deze naam."
 
-#: qml/NotesPage.qml:116
+#: qml/NotesPage.qml:115
 #, kde-format
 msgid "Add note"
 msgstr "Noot toevoegen"
 
-#: qml/NotesPage.qml:188
+#: qml/NotesPage.qml:187
 #, kde-format
 msgid "Collapse All"
 msgstr "Alles invouwen"
 
-#: qml/NotesPage.qml:188
+#: qml/NotesPage.qml:187
 #, kde-format
 msgid "Expand All"
 msgstr "Alles uitvouwen"
 
-#: qml/NotesPage.qml:259
+#: qml/NotesPage.qml:258
 #, kde-format
 msgid "Exit Search (%1)"
 msgstr "Zoeken beëindigen (%1)"
 
-#: qml/NotesPage.qml:259
+#: qml/NotesPage.qml:258
 #, kde-format
 msgid "Search notes (%1)"
 msgstr "Notities zoeken (%1)"
 
-#: qml/NotesPage.qml:318
+#: qml/NotesPage.qml:317
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Folder"
 msgstr "Map verwijderen"
 
-#: qml/NotesPage.qml:318
+#: qml/NotesPage.qml:317
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Note"
 msgstr "Notitie verwijderen"
 
-#: qml/NotesPage.qml:348
+#: qml/NotesPage.qml:347
 #, kde-format
 msgid ""
 "Are you sure you want to delete the folder <b> %1 </b>? This will delete all "
@@ -888,7 +888,7 @@ msgstr ""
 "Wilt u de map <b> %1 </b> wissen? Dit zal alle notities in <b>%2</b> "
 "definitief verwijderen."
 
-#: qml/NotesPage.qml:350
+#: qml/NotesPage.qml:349
 #, kde-format
 msgid ""
 "Are you sure you want to delete the note <b> %1 </b>? This will delete the "
@@ -897,122 +897,122 @@ msgstr ""
 "Wilt u werkelijk de notitie <b> %1 </b> wissen? Dit zal het bestand <b>%2</"
 "b> definitief verwijderen."
 
-#: qml/NotesPage.qml:509 qml/NotesPage.qml:537
+#: qml/NotesPage.qml:508 qml/NotesPage.qml:536
 #, kde-format
 msgctxt "@title:window"
 msgid "Marknote"
 msgstr "Marknote"
 
-#: qml/NotesPage.qml:510
+#: qml/NotesPage.qml:509
 #, kde-format
 msgctxt "@info"
 msgid "Export of “%1” was successful."
 msgstr "Exporteren van “%1\" is gelukt."
 
-#: qml/NotesPage.qml:523
+#: qml/NotesPage.qml:522
 #, kde-format
 msgctxt "@action:notifaction"
 msgid "Open File"
 msgstr "Bestand openen"
 
-#: qml/NotesPage.qml:538
+#: qml/NotesPage.qml:537
 #, kde-format
 msgctxt "@info"
 msgid "Export of “%1” failed."
 msgstr "Exporteren van “%1\" is mislukt."
 
-#: qml/NotesPage.qml:549
+#: qml/NotesPage.qml:548
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "Hernoemen"
 
-#: qml/NotesPage.qml:558 qml/TextFieldContextMenu.qml:323
+#: qml/NotesPage.qml:557 qml/TextFieldContextMenu.qml:323
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy"
 msgstr "Kopiëren"
 
-#: qml/NotesPage.qml:574
+#: qml/NotesPage.qml:573
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Duplicate"
 msgstr "Dupliceren"
 
-#: qml/NotesPage.qml:583
+#: qml/NotesPage.qml:582
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export"
 msgstr "Exporteren"
 
-#: qml/NotesPage.qml:587
+#: qml/NotesPage.qml:586
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Export to HTML"
+msgstr "Exporteer naar HTML"
+
+#: qml/NotesPage.qml:592
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to HTML"
 msgstr "Exporteer naar HTML"
 
 #: qml/NotesPage.qml:593
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to HTML"
-msgstr "Exporteer naar HTML"
-
-#: qml/NotesPage.qml:594
-#, kde-format
 msgid "HTML file (*.html)"
 msgstr "HTML-bestand (*.html)"
 
-#: qml/NotesPage.qml:600
+#: qml/NotesPage.qml:599
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Export to PDF"
+msgstr "Naar PDF exporteren"
+
+#: qml/NotesPage.qml:605
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Naar PDF exporteren"
 
 #: qml/NotesPage.qml:606
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to PDF"
-msgstr "Naar PDF exporteren"
-
-#: qml/NotesPage.qml:607
-#, kde-format
 msgid "PDF file (*.pdf)"
 msgstr "PDF-bestand (*.pdf)"
 
-#: qml/NotesPage.qml:613
+#: qml/NotesPage.qml:612
 #, kde-format
 msgctxt "@action:inmenu"
+msgid "Export to ODT"
+msgstr "Naar ODT exporteren"
+
+#: qml/NotesPage.qml:618
+#, kde-format
+msgctxt "@title:window"
 msgid "Export to ODT"
 msgstr "Naar ODT exporteren"
 
 #: qml/NotesPage.qml:619
 #, kde-format
-msgctxt "@title:window"
-msgid "Export to ODT"
-msgstr "Naar ODT exporteren"
-
-#: qml/NotesPage.qml:620
-#, kde-format
 msgid "ODF Text Document (*.odt)"
 msgstr "ODF-tekstdocument (*.odt)"
 
-#: qml/NotesPage.qml:629 qml/TextFieldContextMenu.qml:365
+#: qml/NotesPage.qml:628 qml/TextFieldContextMenu.qml:365
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "Verwijderen"
 
-#: qml/NotesPage.qml:963
+#: qml/NotesPage.qml:937
 #, kde-format
 msgid "Add a note!"
 msgstr "Een notitie toevoegen!"
 
-#: qml/NotesPage.qml:972
+#: qml/NotesPage.qml:946
 #, kde-format
 msgid "No notes matching the search"
 msgstr "Geen notities die overeenkomen met de zoekopdracht"
 
-#: qml/NotesPage.qml:988 qml/NotesPage.qml:996
+#: qml/NotesPage.qml:962 qml/NotesPage.qml:970
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 note"
@@ -1020,7 +1020,7 @@ msgid_plural "%1 notes"
 msgstr[0] "Notitie"
 msgstr[1] "%1 notities"
 
-#: qml/NotesPage.qml:992 qml/NotesPage.qml:995
+#: qml/NotesPage.qml:966 qml/NotesPage.qml:969
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 folder"
@@ -1028,7 +1028,7 @@ msgid_plural "%1 folders"
 msgstr[0] "%1 map"
 msgstr[1] "%1 mappen"
 
-#: qml/NotesPage.qml:998
+#: qml/NotesPage.qml:972
 #, kde-format
 msgctxt "@info:status"
 msgid "%1, %2"
