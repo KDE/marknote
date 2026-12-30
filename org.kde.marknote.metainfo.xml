@@ -279,7 +279,7 @@
         <p xml:lang="sk">Marknote 1.5.1 obsahuje rôzne opravy chýb, vrátane opráv konkrétnych problémov pri konverzii medzi Markdown a formátovaným textom a ďalších drobných opráv.</p>
         <p xml:lang="sl">Marknote 1.5.1 vsebuje različne popravke napak, vključno s tistimi za specifične težave pri kopiranju in lepljenju. Ta izdaja dodaja tudi nekaj drobnih izboljšav, kot sta označevanje skladnje v izvornem načinu in hitrejše nalaganje slik.</p>
         <p xml:lang="sv">Marknote 1.5.1 innehåller diverse felrättningar, inklusive de som rör specifika problem vid kopiering och inklistring. Den här versionen lägger också till några små förbättringar som syntaxmarkering i källkodsläget och snabbare bildinläsning.</p>
-        <p xml:lang="tr">Marknote 1.5.1, kopyalama ve yapıştırma sırasında ortaya çıkan belirli sorunlar da dahil olmak üzere çeşitli hata düzeltmeleri içeriyor. Bu sürüm ayrıca kaynak kipinde söz dizimi vurgulaması ve daha hızlı görsel yükleme gibi bazı küçük iyileştirmeler de ekliyor.</p>
+        <p xml:lang="tr">Marknote 1.5.1, kopyalama ve yapıştırma sırasında ortaya çıkan belirli sorunlar da dâhil olmak üzere çeşitli hata düzeltmeleri içeriyor. Bu sürüm ayrıca kaynak kipinde söz dizimi vurgulaması ve daha hızlı görsel yükleme gibi bazı küçük iyileştirmeler de ekliyor.</p>
         <p xml:lang="uk">У Marknote 1.5.1 реалізовано різні виправлення помилок, зокрема ті, що стосуються конкретних проблем під час копіювання та вставлення. У цьому випуску також додано деякі незначні покращення, зокрема підсвічування синтаксису у режимі початкового коду та швидше завантаження зображень.</p>
         <p xml:lang="zh-CN">Markote 1.5.1含有各种错误修复，包括处理和粘贴时特定问题的修复。 这个版本还会增加一些小的改进，如源模式下的语法高亮和更快的图像加载等。</p>
         <p xml:lang="zh-TW">Marknote 1.5.1 包含一些錯誤修正，包含一些複製貼上的問題的修正。這個版本也進行了一些微幅改進，像是原始碼模式的語法突顯，以及讓影像能載入得更快。</p>
@@ -981,7 +981,7 @@
         <p xml:lang="sk">Marknote sa teraz môže pochváliť širšou podporou Markdown a teraz môže zobrazovať obrázky a zoznamy úloh v poznámkach.</p>
         <p xml:lang="sl">Marknote se zdaj ponaša s širšo podporo za Markdown in lahko v urejevalniku prikaže slike in sezname opravil. Ko končate z urejanjem zapiskov, jih lahko izvozite v različne oblike, vključno s PDF, HTML in ODT.</p>
         <p xml:lang="sv">Marknote har nu bredare stöd för Markdown och kan nu visa bilder och uppgiftslistor i editorn. Och när man är klar med att redigera anteckningar kan de exporteras till olika format, inklusive PDF, HTML och ODT.</p>
-        <p xml:lang="tr">Marknote artık daha geniş Markdown desteğine sahip ve düzenleyicide resimleri ve görev listelerini görüntüleyebiliyor. Notlarınızı düzenlemeyi bitirdikten sonra, PDF, HTML ve ODT dahil olmak üzere çeşitli biçimlere dışa aktarabilirsiniz.</p>
+        <p xml:lang="tr">Marknote artık daha geniş Markdown desteğine sahip ve düzenleyicide resimleri ve görev listelerini görüntüleyebiliyor. Notlarınızı düzenlemeyi bitirdikten sonra, PDF, HTML ve ODT dâhil olmak üzere çeşitli biçimlere dışa aktarabilirsiniz.</p>
         <p xml:lang="uk">Marknote тепер може похвалитися ширшою підтримкою Markdown і може показувати зображення та списки завдань у редакторі. А після завершення редагування нотаток ви можете експортувати їх у різні формати, зокрема PDF, HTML та ODT.</p>
         <p xml:lang="zh-CN">Marknote 现已支持更全面的 Markdown 语法，并在编辑器中可显示图片和任务列表。编辑完成后，您可以将笔记导出为多种格式，包括 PDF、HTML 和 ODT。</p>
         <p xml:lang="zh-TW">Marknote 現在支援更廣泛的 Markdown 功能，現在可以在編輯器裡顯示影像和工作清單。編輯完筆記之後您現在也可以把它們匯出成多種格式，包含 PDF、HTML 與 ODT。</p>
